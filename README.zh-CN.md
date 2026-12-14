@@ -1,16 +1,95 @@
-# Course Skills · 大学生学习与项目核查工具
+<p align="center">
+  <img src="./docs/course-skills.svg" width="100%" alt="Course Skills · 从听课复习到项目提交的大学学习技能">
+</p>
 
-[English](./README.md) · [选择技能](#选择一个技能) · [五个入门示例](./docs/walkthrough.md) · [六个进阶练习](./docs/practice-cases.md) · [MIT 许可证](./LICENSE)
+<p align="center">
+  <a href="./README.md">English</a>　·　<strong>简体中文</strong>　·　<a href="#先试一个技能">快速开始</a>　·　<a href="#技能清单">11 个技能</a>　·　<a href="./evals/README.md#中文说明">效果评测</a>　·　<a href="./LICENSE">MIT</a>
+</p>
 
-11 个可以单独使用的大学学习技能。推导看不懂时，从你卡住的那一步讲起。刷题时先藏好答案。交项目之前，用准备提交的代码重新跑一遍，看看报告里的数字能不能复现。
+**拿自己的课件、练习题和项目来用。** 只想要一个提示时，先把答案藏好。换个对话，还能从上次卡住的地方继续。交项目之前，再查一遍最终压缩包里的代码能不能支撑报告结论。
 
-![合成示例中，按各自作答的题计算，B 以 85% 领先 A 的 80%。只比较共同作答的 80 题，A 以 90% 领先 B 的 85%。完整 100 题的胜负仍未确定。](./docs/score-comparison.svg)
+## 先试一个技能
 
-[模拟提交包](./examples/submission.zip)里的报告声称 B 领先 5 个百分点。仔细检查后会发现，B 少答了 20 题，换成双方都答过的 80 题，反而是 A 领先 5 个百分点。压缩包里还放错了一个文件。
+用 [Skills CLI](https://github.com/vercel-labs/skills) 给 Codex 安装刷题助手 [exam-simulator](./skills/exam-simulator/SKILL.md)。
 
-## 先试一下
+```sh
+npx skills add ElephantLikeCode/course-skills --skill exam-simulator -a codex
+```
 
-**不用 AI 也能跑的演示。** 准备 Python 3.9+ 和 Node.js 18.3+，运行下面的命令。演示只读取仓库自带的合成样例，无需登录、密钥或额外安装依赖。
+新开一个对话，附上[示例题库](./examples/practice.md)或自己的练习题，发下面这段话。
+
+```text
+用 $exam-simulator 带我练习这份题库。先挑没做完的题和需要重练的题。
+保留英文原题，中文讲解。一次一道，等我答完再继续。
+```
+
+### 只给一个提示，先别公布答案
+
+[示例题库](./examples/practice.md)里有一道必做题，还有一道上次靠提示才做出来的题。下面是第一次加载技能试用的对话节选，中文部分译自英文。
+
+> **A2**　Two labs have 3 and 7 readings with means 10 and 20 respectively. What is the pooled mean?
+>
+> **学生**　这里的 pooled 是什么意思？先别讲解法。
+>
+> **助手**　Pooled 表示合在一起。题目要你求两个实验室所有测量值放在一起后的平均数。
+>
+> **学生**　我把 10 和 20 平均了一下，得到 15。对吗？错了只给一个提示。
+>
+> **助手**　还差一点。两间实验室的测量次数不同，算总平均数时，它们应该各占一半吗？
+
+<details>
+<summary><strong>自己算完再展开</strong> · 查看答案和原因</summary>
+
+第一个实验室的测量值加起来是 3 × 10 = 30，第二个是 7 × 20 = 140。合起来 170，除以 10 次测量，答案是 **17**。算出 15 时，你让两间实验室各占了一半。这里要让每一次测量的权重相同。
+
+</details>
+
+<details>
+<summary><strong>其他安装方式</strong> · 查看清单、全部安装或手动复制</summary>
+
+```sh
+npx skills add ElephantLikeCode/course-skills --list
+npx skills add ElephantLikeCode/course-skills --skill '*' -a codex
+```
+
+也可以按 [Codex 技能指南](https://learn.chatgpt.com/docs/build-skills)把 [skills](./skills) 里需要的文件夹复制到个人技能目录。技能自带所需脚本，演示和样例保存在仓库中。
+
+想先试用，可以用能读文件的 AI 客户端打开克隆后的目录，让它先读对应技能的 `skills/<名称>/SKILL.md`，再处理样例。
+
+</details>
+
+## 技能清单
+
+### 听课和备考
+
+| 你遇到的问题 | 选择技能 | 能得到什么 |
+| --- | --- | --- |
+| 换了对话，想接着学 | [study-session](./skills/study-session/SKILL.md) | 解答当前卡点，单独记录学到哪和能否独立完成 |
+| 课件有批注，课前版和课堂版页码还对不上 | [lecture-translator](./skills/lecture-translator/SKILL.md) | 按内容对齐两版，保留课堂修订、图注和公式 |
+| 推导看不懂，不知道从哪一步开始错 | [math-walkthrough](./skills/math-walkthrough/SKILL.md) | 沿用原题数字补全推导，再手算一项验证 |
+| 几份复习资料合起来还有没有遗漏 | [lecture-coverage](./skills/lecture-coverage/SKILL.md) | 逐页区分主动跳过、没有记录和仍需核实 |
+| 记得题型，找不到公式 | [exam-lookup](./skills/exam-lookup/SKILL.md) | 用双语索引关联速查表和分步例题 |
+| 只想练还没做完或容易错的题 | [exam-simulator](./skills/exam-simulator/SKILL.md) | 一次出一道，也能把题目和详解分开整理 |
+
+### 小组项目和提交
+
+| 你遇到的问题 | 选择技能 | 能得到什么 |
+| --- | --- | --- |
+| 组员上传后，我还要交什么 | [group-project-review](./skills/group-project-review/SKILL.md) | 按人核对小组和个人任务、文件版本与互评回执 |
+| 汇报超时，想尽量少补录 | [presentation-coach](./skills/presentation-coach/SKILL.md) | 逐页讲稿或按实测时长给出的剪辑建议，保留结论限制和交接 |
+| 交出去的代码能复现报告吗 | [paper-reproduce](./skills/paper-reproduce/SKILL.md) | 区分核对旧记录、重新评估和从头训练，标明实际验证范围 |
+| 最终 ZIP 会不会漏交文件 | [audit-submission](./skills/audit-submission/SKILL.md) | 对照要求查找包内文件、报告段落和缺失证据 |
+| 准确率提高了，比较是否公平 | [compare-eval-runs](./skills/compare-eval-runs/SKILL.md) | 按 ID 对齐单标签分类的结果，重算准确率和漏测影响 |
+
+[五个入门示例](./docs/walkthrough.md)　·　[六个双语进阶练习与核对要点](./docs/practice-cases.md)
+
+## 报告里的 85% 真的赢了 80% 吗？
+
+[模拟提交包](./examples/submission.zip)里的报告说 B 领先 5 个百分点。检查原始结果后发现，B 少答了 20 题。只比较双方都答过的 80 题，**A 反而领先 5 个百分点**。完整 100 题谁赢，证据还不够。
+
+![共同作答的 80 题中，A 的准确率是 90%，B 是 85%。B 另有 20 题未测。](./docs/score-comparison.svg)
+
+准备 Python 3.9+ 和 Node.js 18.3+。克隆后可离线运行三项检查，无需模型密钥或额外安装依赖。
 
 ```sh
 git clone https://github.com/ElephantLikeCode/course-skills.git
@@ -18,9 +97,10 @@ cd course-skills
 python demo.py --lang zh
 ```
 
-它会查出复习记录里缺少对应位置的页、提交包里放错目录的 README，并直接从压缩包内的两份预测文件重新计算结果。
+演示还会找到一页缺少笔记位置的讲义，以及 ZIP 中放错目录的 README。[查看预期结果](./docs/walkthrough.md)。
 
-**让 AI 实际检查一遍。** 用能读取文件的客户端打开克隆后的目录，复制下面的提示，无需事先安装技能。
+<details>
+<summary><strong>让 AI 再核对一次提交包</strong></summary>
 
 ```text
 请读取 skills/audit-submission/SKILL.md 和 skills/compare-eval-runs/SKILL.md。
@@ -28,61 +108,32 @@ python demo.py --lang zh
 报告里的哪些结论能从包内文件复算出来？逐项给出证据，别改原文件。
 ```
 
-## 选择一个技能
+</details>
 
-**听课和复习**
+## 怎么判断技能好不好用
 
-| 想做什么 | 技能 | 结果 |
+| 检查内容 | 本次观察 | 自己核对 |
 | --- | --- | --- |
-| 只问一个卡点，或接着上次学 | [study-session](./skills/study-session/SKILL.md) | 按原材料答疑、分段讲解或出一道题，可留下能带到新对话的进度记录 |
-| 翻译带手写批注的课件 | [lecture-translator](./skills/lecture-translator/SKILL.md) | 对齐课前版和课堂版，按语境校对标题、术语与公式，标出看不清的批注 |
-| 弄清推导从哪一步开始出错 | [math-walkthrough](./skills/math-walkthrough/SKILL.md) | 沿用原题数字和记号，补出缺的步骤，再手算一项验证 |
-| 复习资料分散在几份文件里 | [lecture-coverage](./skills/lecture-coverage/SKILL.md) | 逐页核对多份资料，区分主动跳过、没有记录和仍需核实 |
-| 记得题型，想快速查到公式 | [exam-lookup](./skills/exam-lookup/SKILL.md) | 速查表、分步例题和双语索引。能检查成品时再标页码和栏位 |
-| 只练还没做完或容易错的题 | [exam-simulator](./skills/exam-simulator/SKILL.md) | 按本次范围筛题，一次问一道，也能把题目和详解分开整理 |
+| 同一条请求，分别只读题库和额外加载技能 | 两组各 3 次都没提前给答案。技能组 3/3 保留原题，普通组 0/3 保留原题，三次均改写了题干。 | [六份首轮回复与评分标准](./evals/README.md#中文说明) |
+| 脚本和样例 | 18 项 Python 测试和 5 项 Node.js 测试，包括合成 PDF 和从头拟合的小实验 | [测试文件](./tests) |
 
-**小组项目和交付**
+对照只覆盖一道英文请求。学生能否学得更好、能节省多少时间，还需要另做测试。
 
-| 想做什么 | 技能 | 结果 |
-| --- | --- | --- |
-| 组员已经上传，我还要交什么 | [group-project-review](./skills/group-project-review/SKILL.md) | 按人核对小组与个人任务，检查提交版本、互评对象和回执 |
-| 汇报超时，只想改有问题的部分 | [presentation-coach](./skills/presentation-coach/SKILL.md) | 逐页组织讲稿，按实测片段分配时间，保留结论的限制条件和交接 |
-| 拿最终代码包核实报告数字 | [paper-reproduce](./skills/paper-reproduce/SKILL.md) | 区分旧记录、重新评估和从头训练，说明实际验证到哪一步 |
-| 不确定最终压缩包能否提交 | [audit-submission](./skills/audit-submission/SKILL.md) | 把要求对应到实际文件、报告位置和实验记录，列出冲突与缺失证据 |
-| 模型分数变高了，想确认比较是否公平 | [compare-eval-runs](./skills/compare-eval-runs/SKILL.md) | 按 ID 对齐两份单标签分类结果，重算准确率，给出漏测范围及汇总报告 |
-
-可以从[六个进阶练习](./docs/practice-cases.md)挑一个试试。每个都有中文提示和核对要点，例如连续三轮刷题、两张回执对应同一位组员，以及从头训练后对不上报告的准确率。其他五个技能见[入门示例](./docs/walkthrough.md)。
-
-## 按需安装
-
-下面三行分别用于查看清单、为 Codex 安装单个技能和全选。选择需要的一行即可。安装工具来自 [Skills CLI](https://github.com/vercel-labs/skills)。
+<details>
+<summary><strong>自己跑检查</strong> · 需要的环境和验证范围</summary>
 
 ```sh
-npx skills add ElephantLikeCode/course-skills --list
-npx skills add ElephantLikeCode/course-skills --skill study-session -a codex
-npx skills add ElephantLikeCode/course-skills --skill '*' -a codex
+python evals/check_stem.py
+python -m unittest discover -s tests
+node --test tests/compare-eval-runs.test.js
 ```
 
-也可按 [Codex 技能指南](https://learn.chatgpt.com/docs/build-skills)把 [skills](./skills) 下面所需的文件夹复制到个人技能目录。每个技能会自带所需的脚本。要运行示例，请同时保留一份完整仓库。
+第一条命令核对已保存回复的题干。运行全部 PDF 测试需安装 PyMuPDF（`python -m pip install pymupdf`），否则会跳过其中四项。统计页数也可用 pypdf，或手动提供已确认的页数。
 
-## 接着上次学习
+翻译排版需要查看成品，笔记覆盖要检查对应内容，ZIP 清单只能核对路径。准确率上下界仅反映漏测带来的不确定性，不能代替统计显著性检验。
 
-“上次读到了哪里”“能不能独立做出来”“有没有写进复习资料”分开记。三件事未必同步。
+</details>
 
-```text
-用 $study-session 读 examples/lecture.md 和 examples/checkpoint.md。
-只解释我卡住的那个问题，中文讲，保留英文术语。先别往下讲。
-最后给我一小段可以复制到下次对话的进度记录。
-```
+**请保护自己的课程资料。** 辅助脚本在本地运行。AI 客户端可能把文件发送给远程服务。使用前请确认课程规定和材料的分享权限。
 
-然后可以用 `$exam-lookup` 整理一页速查表和单独的分步例题。复习材料定稿后，用 `$lecture-coverage` 对照原课件检查漏项。
-
-## 运行条件与边界
-
-- 本地脚本不发起网络请求。AI 客户端可能远程处理你提供的文件。请把真实课程材料放在本仓库以外，遵守课程的 AI 使用和考试规定。
-- 统计 PDF 页数可使用 pypdf 或 PyMuPDF，也可手动提供确认过的页数。覆盖表只能检查对应关系，内容仍要回看原件。
-- 译稿版式检查脚本和对应的 PDF 测试需要 PyMuPDF（`python -m pip install pymupdf`）。脚本能提醒页数、尺寸或文本提取异常，翻译准确性与实际排版仍需对照原件核实。
-- 压缩包清单检查文件路径。是否满足要求，还需要结合评分标准和文件内容判断。
-- 比较结果的上下界只考虑漏测项可能答对或答错的情况，不能代替统计显著性检验。
-
-测试命令为 `python -m unittest discover -s tests` 和 `node --test tests/compare-eval-runs.test.js`。欢迎用合成数据[反馈问题](https://github.com/ElephantLikeCode/course-skills/issues)，请不要上传真实课件、考题或个人信息。
+遇到技能处理不好的情况，欢迎用一份合成小样例[提交反馈](https://github.com/ElephantLikeCode/course-skills/issues/new)，附上实际回复和你的预期。

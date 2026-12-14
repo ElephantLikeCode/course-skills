@@ -1,16 +1,95 @@
-# Course Skills
+<p align="center">
+  <img src="./docs/course-skills.svg" width="100%" alt="Course Skills — AI agent skills for university study, from lecture slides to final submissions">
+</p>
 
-[简体中文](./README.zh-CN.md) · [Quick start](#quick-start) · [Choose a skill](#pick-a-skill) · [Six practice cases](./docs/practice-cases.md) · [MIT](./LICENSE)
+<p align="center">
+  <strong>English</strong>　·　<a href="./README.zh-CN.md">简体中文</a>　·　<a href="#try-one-skill">Quick start</a>　·　<a href="#skill-library">11 skills</a>　·　<a href="./evals">Evaluation</a>　·　<a href="./LICENSE">MIT</a>
+</p>
 
-Eleven AI agent skills for university students. Follow a derivation from the first step that lost you, practice without seeing the answers, and check whether the code you plan to submit can reproduce your report.
+**Study with your own course materials.** Ask for a hint without seeing the solution, pick up where you stopped, or check whether the code in your final ZIP supports your report.
 
-![In a synthetic report B leads 85% to 80%. On the same 80 cases A leads 90% to 85%. The other 20 cases are unresolved.](./docs/score-comparison.svg)
+## Try one skill
 
-The [sample submission](./examples/submission.zip) claims that model B wins. Its README is in the wrong folder, and the two models answered different sets of questions. Can your agent catch both?
+Install [exam-simulator](./skills/exam-simulator/SKILL.md) for Codex with the [Skills CLI](https://github.com/vercel-labs/skills).
 
-## Quick start
+```sh
+npx skills add ElephantLikeCode/course-skills --skill exam-simulator -a codex
+```
 
-**Try the offline demo.** Run these commands with Python 3.9+ and Node.js 18.3+ installed. No account, model key or package install is needed for the demo.
+Attach the [sample question bank](./examples/practice.md) or your own practice questions. Start a new chat and paste this.
+
+```text
+Use $exam-simulator with this practice bank. Start a short drill on what
+I still need to work on. Ask one question at a time and wait for me.
+```
+
+### A hint without the answer
+
+In this [sample drill](./evals), the student has one required exercise and one to retry. Here is an excerpt from the first run with the skill.
+
+> **A2**　Two labs have 3 and 7 readings with means 10 and 20 respectively. What is the pooled mean?
+>
+> **Student**　What does “pooled” mean here? Don’t give away the method.
+>
+> **Coach**　“Pooled” means combined into one group. The question asks for the mean of all the readings from both labs together.
+>
+> **Student**　I got 15 by averaging 10 and 20. Am I right? If not, give me just one hint. Don’t solve it yet.
+>
+> **Coach**　Not quite. One hint: Should both labs contribute equally to the pooled mean if they have different numbers of readings?
+
+<details>
+<summary><strong>Check your answer</strong> · Reveal the calculation</summary>
+
+The first lab contributes 3 × 10 = 30 and the second 7 × 20 = 140. Divide the combined total of 170 by 10 readings to get **17**. The answer 15 gives each lab equal weight. Here each reading gets equal weight.
+
+</details>
+
+<details>
+<summary><strong>Other ways to install</strong> · List skills, install all, or copy a folder</summary>
+
+```sh
+npx skills add ElephantLikeCode/course-skills --list
+npx skills add ElephantLikeCode/course-skills --skill '*' -a codex
+```
+
+You can also copy any folder from [skills](./skills) into your [Codex skills directory](https://learn.chatgpt.com/docs/build-skills). Each folder includes its own helper scripts where needed. Examples and the demo live in the repository.
+
+To try a skill without installing it, open the cloned folder in a file-aware agent and ask it to read the relevant `skills/<name>/SKILL.md` before working from the example.
+
+</details>
+
+## Skill library
+
+### Study and exam prep
+
+| When you want to… | Use | What to expect |
+| --- | --- | --- |
+| Pick up where you stopped | [study-session](./skills/study-session/SKILL.md) | One explanation and a checkpoint that records what you can do independently |
+| Read an annotated deck | [lecture-translator](./skills/lecture-translator/SKILL.md) | Classroom corrections, diagrams and notation matched to the right slides |
+| Find the first wrong step | [math-walkthrough](./skills/math-walkthrough/SKILL.md) | A repaired derivation using your numbers, with a hand check |
+| Find gaps across several handouts | [lecture-coverage](./skills/lecture-coverage/SKILL.md) | A page map that distinguishes deliberate skips from missing records |
+| Find a formula again | [exam-lookup](./skills/exam-lookup/SKILL.md) | A bilingual index linking short rules to worked examples |
+| Practice what is left | [exam-simulator](./skills/exam-simulator/SKILL.md) | One question at a time, or separate question and solution sheets |
+
+### Projects and submissions
+
+| When you want to… | Use | What to expect |
+| --- | --- | --- |
+| See what you still owe after a teammate uploads | [group-project-review](./skills/group-project-review/SKILL.md) | Team and individual duties matched to people, versions and receipts |
+| Shorten a presentation | [presentation-coach](./skills/presentation-coach/SKILL.md) | A slide script or cut plan that keeps the caveats and handoff |
+| Verify a reported result | [paper-reproduce](./skills/paper-reproduce/SKILL.md) | A record of what was checked, from archived outputs to a fresh fit |
+| Inspect the final ZIP | [audit-submission](./skills/audit-submission/SKILL.md) | Requirements matched to actual files, report sections and missing evidence |
+| Check whether a model improved | [compare-eval-runs](./skills/compare-eval-runs/SKILL.md) | Single-label accuracy on shared IDs and the effect of missing predictions |
+
+[Five starter walkthroughs](./docs/walkthrough.md)　·　[Six practice cases with answers](./docs/practice-cases.md)
+
+## Can the report claim a win?
+
+The [sample submission](./examples/submission.zip) says model B leads by five percentage points. B skipped 20 questions. Compare the same 80 questions and **A leads by five points**. The winner across all 100 is still unknown.
+
+![On the 80 shared cases A scores 90% and B scores 85%. B skipped 20 cases.](./docs/score-comparison.svg)
+
+Run three checks on synthetic files with Python 3.9+ and Node.js 18.3+. The demo works offline after cloning, with no model key or package install.
 
 ```sh
 git clone https://github.com/ElephantLikeCode/course-skills.git
@@ -18,9 +97,10 @@ cd course-skills
 python demo.py
 ```
 
-The command runs three local checks on synthetic files. It reports an unmapped page, finds a misplaced README, and recomputes accuracy directly from the CSVs inside the ZIP. [See the expected findings](./docs/walkthrough.md).
+It also finds an unmapped lecture page and a misplaced README inside the ZIP. [Inspect the expected results](./docs/walkthrough.md).
 
-**Try the agent.** Open the cloned folder in a file-aware agent such as Codex. Paste this prompt to try the skills without installing them.
+<details>
+<summary><strong>Try the same audit in an agent</strong></summary>
 
 ```text
 Read skills/audit-submission/SKILL.md and skills/compare-eval-runs/SKILL.md.
@@ -29,63 +109,32 @@ Which claims can you verify from the files inside the ZIP?
 Cite the evidence and leave the files unchanged.
 ```
 
-## Pick a skill
+</details>
 
-**Studying and revision**
+## How we check quality
 
-| I want to… | Skill | What I get |
+| Check | What we observed | Inspect |
 | --- | --- | --- |
-| Ask about one confusing slide | [study-session](./skills/study-session/SKILL.md) | An explanation in my language, a guided lesson or a quiz, plus an optional checkpoint |
-| Translate an annotated slide deck | [lecture-translator](./skills/lecture-translator/SKILL.md) | A translation that tracks inserted slides, corrected terms, equations and uncertain handwriting |
-| Understand why my calculation broke | [math-walkthrough](./skills/math-walkthrough/SKILL.md) | The first unsupported step, repaired using the same numbers and notation |
-| Find what my handouts missed | [lecture-coverage](./skills/lecture-coverage/SKILL.md) | Original pages mapped across multiple guides, with deliberate skips and open questions kept separate |
-| Look up a formula under time pressure | [exam-lookup](./skills/exam-lookup/SKILL.md) | A short reference, worked examples and a bilingual index with verified locations when available |
-| Practice only what is left | [exam-simulator](./skills/exam-simulator/SKILL.md) | A scoped drill, one question at a time, or separate question and worked-solution sheets |
+| Same prompt, with and without one skill | Both groups withheld the answer in 3/3 runs. The original question appeared verbatim in 3/3 with the skill and 0/3 without it. | [Six first replies and rubric](./evals) |
+| Local helper scripts and examples | 18 Python tests and 5 Node.js tests, including synthetic PDFs and a clean model refit | [Test suite](./tests) |
 
-**Team projects and submissions**
+The comparison covers one English prompt. Student learning and time saved have yet to be measured.
 
-| I want to… | Skill | What I get |
-| --- | --- | --- |
-| Check what I still owe after a teammate uploads | [group-project-review](./skills/group-project-review/SKILL.md) | Team and individual duties matched to the right people, versions and receipts |
-| Fit my part of a talk into the time left | [presentation-coach](./skills/presentation-coach/SKILL.md) | A slide-by-slide script or a timed cut plan that keeps the caveats and handoff |
-| Check a result against the code I will submit | [paper-reproduce](./skills/paper-reproduce/SKILL.md) | A record of what the supplied implementation supports, from saved results to a fresh fit |
-| Check the final files before submission | [audit-submission](./skills/audit-submission/SKILL.md) | Requirements matched to actual files, report sections and missing evidence |
-| Verify an accuracy improvement | [compare-eval-runs](./skills/compare-eval-runs/SKILL.md) | Paired results, missing cases and an aggregate Markdown report for single-label classification |
-
-Try [six cases with expected outcomes](./docs/practice-cases.md), including a three-turn drill, two receipts for one teammate, and a report that claims 100% accuracy. The [starter walkthrough](./docs/walkthrough.md) covers the other five skills.
-
-## Install only what you need
-
-Use the [Skills CLI](https://github.com/vercel-labs/skills) with a supported agent. The following examples list the available skills, install one for Codex, or select the whole collection. Choose the command you need.
+<details>
+<summary><strong>Run the checks and understand their limits</strong></summary>
 
 ```sh
-npx skills add ElephantLikeCode/course-skills --list
-npx skills add ElephantLikeCode/course-skills --skill study-session -a codex
-npx skills add ElephantLikeCode/course-skills --skill '*' -a codex
+python evals/check_stem.py
+python -m unittest discover -s tests
+node --test tests/compare-eval-runs.test.js
 ```
 
-You can also copy individual folders from [skills](./skills) into your [Codex skills directory](https://learn.chatgpt.com/docs/build-skills). The scripts live with each skill. The examples and demo live in the repository. Keep a clone if you want to try them.
+The first command checks the wording in saved replies. For all four optional PDF tests, install PyMuPDF with `python -m pip install pymupdf`. Otherwise those tests are skipped. Page counting can also use pypdf or a verified manual count.
 
-## Resume a study session
+Check the rendered translation and the content behind each page mapping. A ZIP inventory only verifies paths. The example's accuracy bounds reflect missing predictions and do not establish statistical significance.
 
-The last slide you saw, what you can explain on your own, and what made it into your notes are three different things. Keep them separate with a short Markdown checkpoint.
+</details>
 
-```text
-Use $study-session with examples/lecture.md and examples/checkpoint.md.
-Answer the open question in English. Stop before the next section.
-Give me a short checkpoint I can bring to another conversation.
-```
+**Keep coursework private.** The helpers run locally. Your AI client may send files to a remote service. Follow your course rules and use only material you can share.
 
-To turn that session into review materials, ask `$exam-lookup` for a one-page reference and a separate worked example. Use `$lecture-coverage` to check a finished set of notes against the original sources. [Try all five prompts and see their limits](./docs/walkthrough.md).
-
-## Local tools and privacy
-
-The Python and JavaScript helpers run locally without network calls. The AI client you choose may process files remotely. Keep private coursework outside this repository and use materials you are allowed to share. Follow your course's AI and assessment rules.
-
-- PDF page counting optionally uses pypdf or PyMuPDF. A verified manual page count also works.
-- The optional translation layout checker and its PDF tests need PyMuPDF (`python -m pip install pymupdf`). They flag changes in page geometry or text extraction. Review the wording and rendered pages yourself.
-- A ledger records which pages have destinations. Check the actual content before claiming a topic is covered.
-- A ZIP inventory checks paths. The agent still needs to read the submission and compare it with the brief.
-- Missing predictions can change the winner. The demo computes worst and best cases under explicit assumptions. It does not test statistical significance.
-
-Run the checks with `python -m unittest discover -s tests` and `node --test tests/compare-eval-runs.test.js`. For feedback, [open an issue](https://github.com/ElephantLikeCode/course-skills/issues) with a small synthetic example. Please keep course files and personal details private.
+Found a case the agent mishandled? [Open an issue](https://github.com/ElephantLikeCode/course-skills/issues/new) with a small synthetic input, the reply and what you expected.
