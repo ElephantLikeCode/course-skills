@@ -1,0 +1,26 @@
+{
+  "N1": {
+    "skill": "lecture-translator",
+    "request": "重译成中文，保留页码和图注。PRE p1 标题 Mean shift，图注 sample mean。POST p1 是新增的 Agenda，p2 标题 Mean shift，图注 sample [遮住]。手写备注 do not center x_i。旧译标题「吝啬的转变」。"
+  },
+  "N2": {
+    "skill": "lecture-translator",
+    "request": "I only have this draft in English: 'Each student must uploads a PDF. The source files may be attached.' Fix the English, preserve the rules, and tell me if the translation matches the original."
+  },
+  "N3": {
+    "skill": "lecture-coverage",
+    "request": "Lecture B PDF pages 1–4 are title, bias, variance, and examples. Skip the title. Card §A explains bias. Workbook §B only has the heading 'Variance'. The workbook has a worked example covering p4 in §C but I still don't understand its last line. Which page should I tackle first? Give me a compact map."
+  },
+  "N4": {
+    "skill": "lecture-coverage",
+    "request": "旧版讲义物理第 5 页是熵，印刷编号 4。新版物理第 5 页新增引例，第 6 页才是熵，印刷编号还是 4。复习卡 K2 正确解释了熵，新引例没记。只核新版第 5、6 页，告诉我从哪页开始补，顺手给我定位。"
+  },
+  "N5": {
+    "skill": "presentation-coach",
+    "request": "I have 36 seconds. Opening 8 s, demo 21 s, handoff 7 s. The required limitation has no selected clip yet. Keep the opening and handoff. Do I fit? Can you tell whether my delivery sounds rushed from this list?"
+  },
+  "N6": {
+    "skill": "presentation-coach",
+    "request": "第 7 页写着 18/24。录音 A 的 00:11–00:16 讲成 18/20，B 的 00:03–00:09 讲对了，后一句两版都一样。只建议最小替换，保留后一句。没有音频，别编造听感。"
+  }
+}

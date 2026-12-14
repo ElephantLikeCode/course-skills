@@ -1,0 +1,34 @@
+{
+  "P1": {
+    "skill": "group-project-review",
+    "request": "我在 A、B、C、D 四人组，是 D。要求一人代表全组交报告，每人私下评价其余每位。报告已交，回执没写版本。我有三张互评回执，分别是 A、C、A（修订），B 只有草稿。现在还需要做什么？"
+  },
+  "P2": {
+    "skill": "group-project-review",
+    "request": "The project brief requires a team paper only. Our supervisor suggested a diagram. Minutes say Sam and I co-designed the survey. The paper credits me with collection and my reflection says 'I designed the survey.' Is anything inconsistent or compulsory to fix?"
+  },
+  "P3": {
+    "skill": "audit-submission",
+    "request": "Brief §2 requires a nonempty README.md at the ZIP root and src/run.py. The final index lists README.md (0 B), docs/README.md (612 B) and src/run.py (124 B). A teammate tested their own working tree. Can I submit this ZIP now?"
+  },
+  "P4": {
+    "skill": "audit-submission",
+    "request": "作业说明 §3 要求 report.pdf 和代码一起放进 ZIP。教师后续公告说「report.pdf 必须单独上传，不要放进 ZIP」。最终 ZIP 清单只有 main.py，本地有 report.pdf，没给你系统回执。请审一下，什么是现在必须确认的？"
+  },
+  "P5": {
+    "skill": "paper-reproduce",
+    "request": "论文表 4 报告 test-B 准确率 94%。旧日志写 test-A 94%。队友用已训练权重跑了 test-B，得到 92/100。我还没给你代码。我们可不可以写成「已从头复现了表 4」？"
+  },
+  "P6": {
+    "skill": "paper-reproduce",
+    "request": "A teammate says a slim archive reproduces Table 2. They ran python train.py from a full checkout yesterday with a local checkpoint. The slim archive lists train.py, config.yml and Table2.csv. No data or instructions are shown. Write a defensible one-sentence status for my report."
+  },
+  "P7": {
+    "skill": "compare-eval-runs",
+    "request": "A has 38 correct out of 50. B reports 36 correct out of 40. No row IDs are available and the test set may have changed. Is that a 14 point improvement? Draft a short review comment."
+  },
+  "P8": {
+    "skill": "compare-eval-runs",
+    "request": "这是合成测试，全量就这四个 ID。真值 a=1,b=1,c=0,d=0。A 预测 a=1,b=0,c=0,d=0，B 只预测 a=1,b=1,c=1。只给我一段不带原始 ID 的组会结论，比较共同样本和全量可能范围。"
+  }
+}

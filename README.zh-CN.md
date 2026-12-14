@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a>　·　<strong>简体中文</strong>　·　<a href="#先试一个技能">快速开始</a>　·　<a href="#技能清单">11 个技能</a>　·　<a href="./evals/README.md#中文说明">效果评测</a>　·　<a href="./LICENSE">MIT</a>
+  <a href="./README.md">English</a>　·　<strong>简体中文</strong>　·　<a href="#先试一个技能">快速开始</a>　·　<a href="#技能清单">11 个技能</a>　·　<a href="./evals/course/README.md#中文说明">效果评测</a>　·　<a href="./LICENSE">MIT</a>
 </p>
 
 **拿自己的课件、练习题和项目来用。** 只想要一个提示时，先把答案藏好。换个对话，还能从上次卡住的地方继续。交项目之前，再查一遍最终压缩包里的代码能不能支撑报告结论。
@@ -25,7 +25,12 @@ npx skills add ElephantLikeCode/course-skills --skill exam-simulator -a codex
 
 ### 只给一个提示，先别公布答案
 
-[示例题库](./examples/practice.md)里有一道必做题，还有一道上次靠提示才做出来的题。下面是第一次加载技能试用的对话节选，中文部分译自英文。
+![学生问题意、尝试回答 15，助手只提示两间实验室的权重，没有给出答案。](./docs/practice-zh.gif)
+
+*约 20 秒的[试用对话](./evals/README.md#中文说明)回放。首轮回复只展示题目，中文译自英文，画面和节奏经过重新编排。*
+
+<details>
+<summary><strong>展开文字对话</strong></summary>
 
 > **A2**　Two labs have 3 and 7 readings with means 10 and 20 respectively. What is the pooled mean?
 >
@@ -36,6 +41,8 @@ npx skills add ElephantLikeCode/course-skills --skill exam-simulator -a codex
 > **学生**　我把 10 和 20 平均了一下，得到 15。对吗？错了只给一个提示。
 >
 > **助手**　还差一点。两间实验室的测量次数不同，算总平均数时，它们应该各占一半吗？
+
+</details>
 
 <details>
 <summary><strong>自己算完再展开</strong> · 查看答案和原因</summary>
@@ -87,7 +94,9 @@ npx skills add ElephantLikeCode/course-skills --skill '*' -a codex
 
 [模拟提交包](./examples/submission.zip)里的报告说 B 领先 5 个百分点。检查原始结果后发现，B 少答了 20 题。只比较双方都答过的 80 题，**A 反而领先 5 个百分点**。完整 100 题谁赢，证据还不够。
 
-![共同作答的 80 题中，A 的准确率是 90%，B 是 85%。B 另有 20 题未测。](./docs/score-comparison.svg)
+![运行本地演示，找到缺失的笔记位置、放错目录的 README 和共同样本上的排名反转。](./docs/audit-zh.gif)
+
+*下方命令的实际输出节选，重新排版回放。[静态对比图](./docs/score-comparison.svg) · [GIF 制作方法](./tools/replays)*
 
 准备 Python 3.9+ 和 Node.js 18.3+。克隆后可离线运行三项检查，无需模型密钥或额外安装依赖。
 
@@ -114,21 +123,23 @@ python demo.py --lang zh
 
 | 检查内容 | 本次观察 | 自己核对 |
 | --- | --- | --- |
-| 同一条请求，分别只读题库和额外加载技能 | 两组各 3 次都没提前给答案。技能组 3/3 保留原题，普通组 0/3 保留原题，三次均改写了题干。 | [六份首轮回复与评分标准](./evals/README.md#中文说明) |
+| 11 个技能、22 道中英文任务 | 满足全部检查项的回答，指定技能组 **65/66**，普通组 **48/66**。9 道题技能组通过次数更多，13 道持平。 | [完整回复、评分标准和局限](./evals/course/README.md#中文说明) |
+| 最初的一道英文刷题请求 | 两组各 3 次都没提前给答案。技能组三次都保留原题，普通组三次均改写题干。 | [六份首轮回复](./evals/README.md#中文说明) |
 | 脚本和样例 | 18 项 Python 测试和 5 项 Node.js 测试，包括合成 PDF 和从头拟合的小实验 | [测试文件](./tests) |
 
-对照只覆盖一道英文请求。学生能否学得更好、能节省多少时间，还需要另做测试。
+大部分差距集中在四道涉及题数、编号和跳过页记录的任务。这里测的是重复执行文字任务的表现，由 AI 评分。尚未测量自动选用技能、学生提分或节省的时间。[数学提示的三轮复测](./evals/course/README.md#中文说明)单独计算。
 
 <details>
 <summary><strong>自己跑检查</strong> · 需要的环境和验证范围</summary>
 
 ```sh
+python evals/course/score.py --by-task
 python evals/check_stem.py
 python -m unittest discover -s tests
 node --test tests/compare-eval-runs.test.js
 ```
 
-第一条命令核对已保存回复的题干。运行全部 PDF 测试需安装 PyMuPDF（`python -m pip install pymupdf`），否则会跳过其中四项。统计页数也可用 pypdf，或手动提供已确认的页数。
+前两条命令分别复算已保存的评分、检查题干。运行全部 PDF 测试需安装 PyMuPDF（`python -m pip install pymupdf`），否则会跳过其中四项。统计页数也可用 pypdf，或手动提供已确认的页数。
 
 翻译排版需要查看成品，笔记覆盖要检查对应内容，ZIP 清单只能核对路径。准确率上下界仅反映漏测带来的不确定性，不能代替统计显著性检验。
 

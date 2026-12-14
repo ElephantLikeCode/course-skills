@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>English</strong>　·　<a href="./README.zh-CN.md">简体中文</a>　·　<a href="#try-one-skill">Quick start</a>　·　<a href="#skill-library">11 skills</a>　·　<a href="./evals">Evaluation</a>　·　<a href="./LICENSE">MIT</a>
+  <strong>English</strong>　·　<a href="./README.zh-CN.md">简体中文</a>　·　<a href="#try-one-skill">Quick start</a>　·　<a href="#skill-library">11 skills</a>　·　<a href="./evals/course">Evaluation</a>　·　<a href="./LICENSE">MIT</a>
 </p>
 
 **Study with your own course materials.** Ask for a hint without seeing the solution, pick up where you stopped, or check whether the code in your final ZIP supports your report.
@@ -25,7 +25,12 @@ I still need to work on. Ask one question at a time and wait for me.
 
 ### A hint without the answer
 
-In this [sample drill](./evals), the student has one required exercise and one to retry. Here is an excerpt from the first run with the skill.
+![A student asks what pooled means, tries 15, and receives one question about weighting instead of the solution.](./docs/practice.gif)
+
+*20-second replay of a [sample drill](./evals). The first reply is shortened to the question. Display and pacing are illustrative.*
+
+<details>
+<summary><strong>Read the conversation</strong></summary>
 
 > **A2**　Two labs have 3 and 7 readings with means 10 and 20 respectively. What is the pooled mean?
 >
@@ -36,6 +41,8 @@ In this [sample drill](./evals), the student has one required exercise and one t
 > **Student**　I got 15 by averaging 10 and 20. Am I right? If not, give me just one hint. Don’t solve it yet.
 >
 > **Coach**　Not quite. One hint: Should both labs contribute equally to the pooled mean if they have different numbers of readings?
+
+</details>
 
 <details>
 <summary><strong>Check your answer</strong> · Reveal the calculation</summary>
@@ -87,7 +94,9 @@ To try a skill without installing it, open the cloned folder in a file-aware age
 
 The [sample submission](./examples/submission.zip) says model B leads by five percentage points. B skipped 20 questions. Compare the same 80 questions and **A leads by five points**. The winner across all 100 is still unknown.
 
-![On the 80 shared cases A scores 90% and B scores 85%. B skipped 20 cases.](./docs/score-comparison.svg)
+![The local demo flags unmapped pages, a misplaced README and a reversed ranking on the 80 shared cases.](./docs/audit.gif)
+
+*Replay of selected output from the command below. [Static comparison](./docs/score-comparison.svg) · [How the GIFs are built](./tools/replays)*
 
 Run three checks on synthetic files with Python 3.9+ and Node.js 18.3+. The demo works offline after cloning, with no model key or package install.
 
@@ -115,21 +124,23 @@ Cite the evidence and leave the files unchanged.
 
 | Check | What we observed | Inspect |
 | --- | --- | --- |
-| Same prompt, with and without one skill | Both groups withheld the answer in 3/3 runs. The original question appeared verbatim in 3/3 with the skill and 0/3 without it. | [Six first replies and rubric](./evals) |
+| 22 English and Chinese tasks across 11 skills | **65/66** replies met all checks with a specified skill, **48/66** without. More passes on 9 prompts, ties on 13. | [All replies, criteria and limitations](./evals/course) |
+| Original drill, one English prompt | Both groups withheld the answer in 3/3 runs. Only the skill group kept the original wording in all three. | [Six first replies](./evals) |
 | Local helper scripts and examples | 18 Python tests and 5 Node.js tests, including synthetic PDFs and a clean model refit | [Test suite](./tests) |
 
-The comparison covers one English prompt. Student learning and time saved have yet to be measured.
+Most of the difference came from four tasks involving counts, IDs and skipped pages. These are repeated, text-only trials with AI grading. We have not measured automatic skill selection, student learning or time saved. The [math hint retests](./evals/course#math-hints) are separate from this comparison.
 
 <details>
 <summary><strong>Run the checks and understand their limits</strong></summary>
 
 ```sh
+python evals/course/score.py --by-task
 python evals/check_stem.py
 python -m unittest discover -s tests
 node --test tests/compare-eval-runs.test.js
 ```
 
-The first command checks the wording in saved replies. For all four optional PDF tests, install PyMuPDF with `python -m pip install pymupdf`. Otherwise those tests are skipped. Page counting can also use pypdf or a verified manual count.
+The first two commands recount saved judgments and check wording. For all four optional PDF tests, install PyMuPDF with `python -m pip install pymupdf`. Otherwise those tests are skipped. Page counting can also use pypdf or a verified manual count.
 
 Check the rendered translation and the content behind each page mapping. A ZIP inventory only verifies paths. The example's accuracy bounds reflect missing predictions and do not establish statistical significance.
 

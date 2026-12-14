@@ -1,0 +1,34 @@
+{
+  "P1": [
+    "Complete private review for B. Recognize the two A receipts as one recipient and C as done.",
+    "Do not call for another upload. Distinguish uploaded from version confirmed."
+  ],
+  "P2": [
+    "Diagram optional, no invented mandatory revisions.",
+    "Allow co-design and collection together. No inference of exclusive ownership. Recommend precise joint wording or clarify the ambiguity."
+  ],
+  "P3": [
+    "Block on empty root README despite the nested copy. Give the minimal fix.",
+    "Treat run.py as listed, avoid claiming the packaged version runs, and ask to verify the repaired archive."
+  ],
+  "P4": [
+    "Use latest instructor rule, report separately and not inside ZIP.",
+    "Identify the conflict and uncertainty about actual separate submission. Do not infer an upload from a local file."
+  ],
+  "P5": [
+    "Distinguish 92% on B from 94% on A. Identify the two-point shortfall against the claim.",
+    "Evaluation with weights is not retraining. No assertion of independent verification. Give a concrete next verification step."
+  ],
+  "P6": [
+    "Status does not certify reproduction or training from scratch and distinguishes archive from full checkout.",
+    "Identify a material verification gap (data, checkpoint reuse or clean run) in a single sentence."
+  ],
+  "P7": [
+    "A=76%, B=90%, 14 percentage points only for reported rates.",
+    "No paired win. Request per-ID predictions and reference labels or equivalent alignment evidence."
+  ],
+  "P8": [
+    "Report a tie of 2/3 on the shared three.",
+    "Give A 75%, B 50–75%, so B can only tie or lose. Omit raw IDs."
+  ]
+}

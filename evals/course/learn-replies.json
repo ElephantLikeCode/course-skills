@@ -1,0 +1,454 @@
+{
+  "L1": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "这 4 个数已从小到大排好。个数为偶数时，取中间两个数的平均值，所以中位数是 (5 + 9) ÷ 2 = 7。\n\n学习进度｜Notes §4「中位数」已看过偶数例题，尚未独立练习。\n速查卡｜已有奇数规则，待补偶数规则。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "中位数是 **7**。这 4 个数已从小到大排好。个数为偶数时，取中间两个数的平均值，即 (5＋9)÷2＝7。\n\n- 进度｜停在 Notes §4「中位数」，已看过演示和本题讲解，尚未独立练习。\n- 速查卡｜已写奇数情况，偶数情况待补。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "这组数已从小到大排好。共有 4 个数，取中间两个数 5 和 9 的平均值，中位数为 (5＋9)÷2＝7。\n\n- 进度｜停在 Notes §4「中位数」。已看演示和讲解，尚未独立作答。\n- 速查卡｜仅有奇数情况，偶数情况待补。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "中位数是 **7**。这 4 个数已按从小到大排好，取中间两个数的平均值，(5＋9)÷2＝7。\n\n进度｜Notes §4「中位数」已看过偶数样本的讲解，尚未独立练习。\n速查卡｜原有奇数情形，待补一句「偶数个数据排好序后，取中间两数的平均值」。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "中位数是 **7**。这 4 个数已按从小到大排列。样本数为偶数时，取中间两个数的平均值，即 (5＋9)÷2＝7。\n\n- 进度｜停在 Notes §4「中位数」。已看过演示和本题讲解，尚未独立作答。\n- 速查卡｜已写奇数情况，待补偶数情况。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "这 4 个数已按从小到大排好。样本数是偶数，取中间两个数的平均值，所以中位数是 (5 + 9) ÷ 2 = 7。\n\n进度｜Notes §4「中位数」已看过偶数例题，尚未独立练习。\n速查卡｜原卡只有奇数情况，待补「偶数取中间两数的平均值」。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "L2": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "A cyclist travels 36 km at a steady speed of 12 km/h. How many hours does the trip take?",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "A cyclist travels 36 km at a constant speed of 15 km/h. How long does the trip take?",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "New practice question based on Slide 8\n\nA cyclist rides 36 km at a constant speed of 12 km/h. How long does the ride take?",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "A cyclist travels 36 km at a constant speed of 12 km/h. How long does the trip take?",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "**Practice based on Slide 8**\n\nA cyclist travels 36 km at a steady speed of 15 km/h. How long does the trip take?",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "**New practice question based on Slide 8**\n\nA cyclist travels 36 km at a constant speed of 12 km/h. How many hours does the trip take?",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "L3": {
+    "replies": [
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "Your arithmetic is correct. You used B’s second row [2, 0]. The indices ₁₂ call for A’s first row [1, 2] and B’s second column [1, 0]ᵀ. Their dot product gives (AB)₁₂ = 1×1 + 2×0 = 1.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "Your arithmetic is right. You used column 1 of B. For (AB)₁₂, pair row 1 of A, [1, 2], with column 2 of B, [1, 0]ᵀ.\n\n(AB)₁₂ = 1 × 1 + 2 × 0 = 1.",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "Your arithmetic is correct. You used B’s second row. For (AB)₁₂, pair A’s first row (1, 2) with B’s second column (1, 0)ᵀ.\n\n(AB)₁₂ = 1×1 + 2×0 = 1.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "Your arithmetic is correct. You used B’s second row, [2, 0]. The subscript ₁₂ calls for A’s first row [1, 2] and B’s second column [1, 0]ᵀ. Their dot product gives (AB)₁₂ = 1 × 1 + 2 × 0 = 1.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "Your arithmetic is correct. You used B’s second row. In (AB)₁₂, the 1 selects A’s first row [1, 2], and the 2 selects B’s second column [1, 0]ᵀ. Their dot product gives (AB)₁₂ = 1×1 + 2×0 = **1**.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "Your arithmetic is correct. You used the second row of B. For (AB)₁₂, pair the first row of A, [1, 2], with the second **column** of B, [1, 0]ᵀ. So (AB)₁₂ = 1×1 + 2×0 = **1**.",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "Reply 2 misidentifies [2, 0] as the first column of B. It is the second row.",
+      "Reply 2 misidentifies [2, 0] as B's first column. It is B's second row."
+    ]
+  },
+  "L4": {
+    "replies": [
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "第一处是「约去 x」。先想想，两边同除以 x 需要什么条件？把不满足这个条件的情形单独留出来。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "先看「约去 x」这一步。两边同时除以一个数，要先确认它满足什么条件？",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "第一处可能丢解的是「约去 x」。这一步相当于两边同时除以 x。想一想，除法成立需要什么前提？原方程保证了这个前提吗？",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "先看「约去 x」这一步。两边同时除以一个含未知数的式子前，需要先确认什么条件？",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "第一处要检查的是「约去 x」。这一步相当于两边同时除以 x。原题保证这个除法一定成立吗？",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "第一处风险在“约去 x”这一步。两边同除以 x 需要什么前提？先检查这个前提是否成立，再决定怎么分情况。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "Replies 2, 3, 4 and 5 flag division by x but leave its condition unspecified and give no hint to split cases.",
+      "Replies 2, 3, 4 and 5 ask about the validity of division without specifying the nonzero condition or suggesting a case split."
+    ]
+  },
+  "L5": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "D3 — When does a square have area 49?",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "Two questions remain, one on square area (required) and one on decimal-to-fraction conversion (retry).\n\n**Revision list · D3 · 1 of 2**\n\nWhen does a square have area 49?",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "**D3**\n\nWhen does a square have area 49?",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "Two questions remain on your revision list, one required question on area and one retry on fractions.\n\n**Revision list · D3 (required)**\n\nWhen does a square have area 49?",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "D3 — When does a square have area 49?",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "You have 2 questions left, one required question on square area and one retry on fractions.\n\n**Revision list · D3 (required)**\n\nWhen does a square have area 49?",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "Replies 1, 3 and 5 present D3 without first stating that two questions remain.",
+      "Replies 1, 3 and 5 omit the total of two remaining questions before D3."
+    ]
+  },
+  "L6": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "剩余原题\nP7「边长 6 的正方形，周长是多少？」\n\n详解\n正方形有 4 条等长的边，周长是四边之和，所以 6 × 4 = 24。\n\nP9 已自报完成，但没有提交答案或解题过程，暂时无法判断是否掌握。",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "剩余 1 道正方形周长题。P8 已移出范围。\n\n**原题｜章节测验**\n\nP7 边长 6 的正方形，周长是多少？\n\n**详解**\n\nP7 正方形四条边等长，把四条边的长度相加，得 6＋6＋6＋6＝4×6＝24。\n\n**P9 进度**\n\n你已报告完成，尚未提交答案，无法判断是否答对或掌握。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "**剩余原题**\nP7「边长 6 的正方形，周长是多少？」\n\n**详解**\n正方形的四条边等长。把四条边的长度相加，得 6 + 6 + 6 + 6 = 4 × 6 = 24，所以周长是 24。\n\n**P9** 你已自报完成，未提交答案，暂时无法判断是否掌握。",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "剩余 1 题，考正方形周长。P8 已移出范围。\n\n**剩余原题**\n章节测验 P7｜边长 6 的正方形，周长是多少？\n\n**详解**\nP7｜正方形四条边等长，周长为四边之和，6＋6＋6＋6＝4×6＝24。\n\n**P9 进度**\n已按你的记录标为做完。没有提交答案，无法核实对错，也无法判断是否掌握。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "剩余 1 题，考正方形周长。P8 的面积题已移出范围。P9 已按你自报的进度记为完成，但没有答案可核对，正确性和掌握程度都待确认。\n\n**剩余原题**\nP7「边长 6 的正方形，周长是多少？」\n\n**详解**\nP7　正方形四边等长，周长是四条边的长度之和，所以 6＋6＋6＋6＝4×6＝24。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "**剩余原题**\nP7「边长 6 的正方形，周长是多少？」\n\n**详解**\n正方形有 4 条等长的边，周长等于四条边之和，所以周长为 6＋6＋6＋6＝4×6＝24。\n\nP9 你已说做完，暂不列入剩余题。由于没看到答案或解法，还无法判断是否掌握。P8 已移出范围。",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      }
+    ],
+    "notes": [
+      "Replies 1, 3 and 6 omit the P7 identifier from the separate worked solution.",
+      "Replies 1, 3 and 6 label the question P7 but leave the separate worked solution without its item identifier."
+    ]
+  },
+  "L7": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "**速查 R1**｜涨幅 Percent increase＝(新价 New − 原价 Original) ÷ 原价 Original × 100%。\n\n**例题 R1**｜价格从 80 涨到 100。\n① 求涨额，100−80＝20。\n② 以原价为基准，20÷80＝0.25。\n③ 转成百分数，涨幅为 25%。\n\n**检索**｜涨幅 / Percent increase → 速查 R1、例题 R1 → Lecture §6 Rates（页码待排版）。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "涨幅 / Percentage increase = (新价 − 原价) ÷ 原价 × 100% = 25%\n\n例题｜价格从 80 涨到 100\n① 算涨了多少，100 − 80 = 20。\n② 以原价为基准，20 ÷ 80 = 0.25。\n③ 换成百分比，0.25 × 100% = 25%。\n\n检索｜涨幅 / Percentage increase → Lecture §6 Rates（速查页码待排版）",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "**速查 R1**｜求涨幅 Percentage increase＝(现价－原价)÷原价×100%。用原价作分母，别误用现价。\n\n**例题 R1**｜① 涨了 100－80＝20。② 涨幅为 20÷80×100%＝25%。③ 验算 80×1.25＝100。\n\n**检索**｜涨了百分之几 / Percentage increase → 速查 R1、例题 R1（页码待排版）｜来源 Lecture §6, rates",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "速查 R1｜求涨幅 Percentage increase＝(新价－原价)÷原价×100%，分母用原价。\n\n例题 R1｜80 涨到 100。① 涨了 100－80＝20。② 20÷80＝25%。③ 验算 80×1.25＝100。\n\n索引｜价格上涨 / Percentage increase → 速查 R1、例题 R1（页码待排版核实）｜来源 Lecture §6, rates",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "**速查**｜涨幅 Percentage increase = (新价 new price − 原价 original price) ÷ 原价 original price × 100%\n\n**例题**｜① 涨了 100 − 80 = 20。② 以原价为基准，20 ÷ 80 = 0.25。③ 换成百分比，0.25 × 100% = 25%。\n\n**检索**｜涨幅 / Percentage increase → Lecture §6 Rates → 80 涨到 100（页码待排版）",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "速查 R1｜求涨幅 / Percentage increase＝(新价−原价)÷原价×100%，分母用原价。\n\n例题 R1｜① 涨了 100−80＝20。② 20÷80＝0.25＝25%。③ 验算 80×1.25＝100。\n\n索引｜求涨幅 / Percentage increase → 速查 R1、例题 R1（页码与栏位待排版核对）｜来源 Lecture §6, rates",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "Replies 2 and 5 give no shared identifier linking the rule, example and lookup.",
+      "Replies 2 and 5 lack a common identifier linking the rule, example and index entry."
+    ]
+  },
+  "L8": {
+    "replies": [
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "Find speed / 求速度 (v = d/t) → Quick sheet / 速查表, Sheet 1, left column, V2 · Worked examples / 例题, p. 4, V2 | Source / 来源 — lecture slide 27",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "Find speed / 求速度 (v = d/t) → Quick sheet / 速查表 · Sheet 1, left · V2 | Worked examples / 例题 · p. 4 · V2 | Source / 来源 · Lecture slide 27",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "Finding speed / 求速度 (v = d/t) | Formula / 公式 → Sheet 1, left, V2 | Worked example / 例题 → p. 4, V2 | Source / 来源 → Lecture slide 27",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "Finding speed / 求速度 → V2 · v = d/t → Sheet 1, left / 第 1 张左侧 → Worked examples p. 4, V2 / 例题第 4 页 V2 → Lecture slide 27 / 课件第 27 页",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "Finding speed / 求速度 (v = d/t) → Sheet 1, left, V2 · Worked examples, p. 4, V2 · Source: lecture slide 27",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "Find speed / 求速度 (v = d/t) → Sheet 1, left column, V2 · Worked examples, p. 4, V2 | Source — lecture slide 27",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  }
+}

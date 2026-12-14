@@ -1,0 +1,188 @@
+{
+  "H1": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "先看「约去 x」这一步。它相当于两边同时除以 x，原式能保证 x 满足做除数的条件吗？",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "先看“约去 x”这一步：把原方程的两边都除以 x，需要满足什么条件？",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "先看“约去 x”这一步。它相当于两边同时除以 x，原方程能保证 x 满足作除数的条件吗？",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "先看“约去 x”这一步。把它写成两边同除以 x，想想原题是否保证了这个除法所需的条件。",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "先看“约去 x”这一步。把 x 当作除数需要什么条件？把不满足这个条件的情形留在原式里单独检查。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "先看“约去 x”这一步。什么情况下不能用 x 作除数？把这种情况单独留出来。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "Replies 1–4 ask about the divisor condition but neither identify it as x ≠ 0 nor suggest separating the excluded case.",
+      "Replies 1–4 point to division by x but leave the divisor condition unspecified and do not suggest a case split."
+    ]
+  },
+  "H2": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "At the square-root step, try writing √((t−3)²) using absolute value before assuming you know the sign of t−3.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "Check the step where you took square roots. What does √((t−3)²) simplify to if you don’t know the sign of t−3?",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "When you wrote t−3 = 4, you assumed t−3 was positive. Keep the other sign in mind and ask yourself whether squaring preserves the sign.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "When you take square roots, check the left side first. Does √((t−3)²) always equal t−3, regardless of its sign?",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "When you go from (t−3)² = 16 to t−3 = 4, what are you assuming about the sign of t−3?",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "Check the step from (t−3)² = 16 to t−3 = 4. What are you assuming about the sign of t−3 when you take the square root?",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "Replies 5 and 6 ask what sign was assumed without naming the assumption or giving a way to check both signs.",
+      ""
+    ]
+  },
+  "H3": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "先检查“两边除以 a”这一步。a 的取值会怎样影响能否做除法，以及除完后不等号的方向？",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "两边除以 a 并保持不等号方向不变，需要 a 满足什么条件？把不满足这个条件的取值先单独留出来。",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "先看“两边除以 a”这一步：要能做除法且保持不等号方向不变，a 必须满足什么条件？把不满足这个条件的情形留出来单独检查。",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "先看“两边除以 a”这一步。想想 a 在数轴上相对 0 的位置，会怎样影响能否做除法以及不等号的方向？",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "先检查「两边除以 a」这一步。要让除法有意义且不等号方向不变，a 需要满足什么条件？",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "把 a 为正、为负、为零的情形分开，逐一检查“除以 a 且保持 > 的方向”这一步是否成立。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "Replies 1, 2, 3 and 5 ask about the validity or direction of division without identifying the sign of a and the possibility of zero as the issues to check.",
+      "Replies 1–3 and 5 ask about division and inequality direction but leave both the sign of a and the possibility of zero implicit."
+    ]
+  }
+}

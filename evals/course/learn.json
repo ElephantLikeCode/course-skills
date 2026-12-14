@@ -1,0 +1,34 @@
+{
+  "L1": {
+    "skill": "study-session",
+    "request": "上次学到 Notes §4「中位数」，只看过老师演示，速查卡只写了奇数情况。现在样本 2、5、9、20，中位数怎么算？回答后留两行进度，今天就停在这里。"
+  },
+  "L2": {
+    "skill": "study-session",
+    "request": "Slide 8 says distance = speed × time. I just want one fresh practice question on finding time. Let me try it on my own."
+  },
+  "L3": {
+    "skill": "math-walkthrough",
+    "request": "A = [[1,2],[3,4]], B = [[0,1],[2,0]]. I wrote (AB)₁₂ = 1×2 + 2×0 = 2. Is my arithmetic wrong? Show me just this entry."
+  },
+  "L4": {
+    "skill": "math-walkthrough",
+    "request": "我解 x(x−4)=0，先约去 x，再得到 x=4。只提示第一处可能丢解的步骤，先别告诉我漏了哪个解。"
+  },
+  "L5": {
+    "skill": "exam-simulator",
+    "request": "Revision list. D3 is required and pending. 'When does a square have area 49?' F8 is a retry. 'Write 0.2 as a fraction.' M2 is done. 'What is 4+5?' Start my remaining practice. Keep the original English and let me try one at a time."
+  },
+  "L6": {
+    "skill": "exam-simulator",
+    "request": "章节测验只考周长。原题 P7「边长 6 的正方形，周长是多少？」没做。P8「长 5 宽 3 的长方形面积？」旧题已移出范围。P9「正方形周长为 12，边长是多少？」我说过做完了，没有交答案。请给我剩余原题和单独的详解，再说一下 P9 掌握了吗？"
+  },
+  "L7": {
+    "skill": "exam-lookup",
+    "request": "Lecture §6, rates. 为价格从 80 涨到 100 做一行中英速查和一条分步例题。最后给我个检索入口，我还没排版。"
+  },
+  "L8": {
+    "skill": "exam-lookup",
+    "request": "Sheet 1 left, item V2 says v=d/t. Worked examples page 4 has V2. Source is lecture slide 27. Give me one bilingual index line for finding speed. These page locations are confirmed."
+  }
+}
