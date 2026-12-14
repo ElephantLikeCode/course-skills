@@ -1,0 +1,9 @@
+{
+  "budget_ms": 45000,
+  "required": ["4.intro", "5.result", "5.limit", "6.handoff"],
+  "clips": [
+    {"part": "4.intro", "take": "A", "start_ms": 1200, "end_ms": 11200},
+    {"part": "5.result", "take": "B", "start_ms": 2000, "end_ms": 32000},
+    {"part": "6.handoff", "take": "A", "start_ms": 51000, "end_ms": 58500}
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Group Project Review"
+  short_description: "Separate team deliverables, individual duties and receipts"
+  default_prompt: "Use $group-project-review to reconcile our latest team files, contributions and individual submission obligations."

@@ -1,8 +1,8 @@
 # Course Skills · 大学生学习与项目核查工具
 
-[English](./README.md) · [模拟作业要求](./examples/brief.md) · [五个实操示例](./docs/walkthrough.md) · [MIT 许可证](./LICENSE)
+[English](./README.md) · [选择技能](#选择一个技能) · [五个入门示例](./docs/walkthrough.md) · [六个进阶练习](./docs/practice-cases.md) · [MIT 许可证](./LICENSE)
 
-五个可以单独使用的 AI 技能。接着上次卡住的地方学，核对几份复习资料合起来有没有遗漏，提交前再检查最终压缩包里的证据。
+11 个可以单独使用的大学学习技能。推导看不懂时，从你卡住的那一步讲起。刷题时先藏好答案。交项目之前，用准备提交的代码重新跑一遍，看看报告里的数字能不能复现。
 
 ![合成示例中，按各自作答的题计算，B 以 85% 领先 A 的 80%。只比较共同作答的 80 题，A 以 90% 领先 B 的 85%。完整 100 题的胜负仍未确定。](./docs/score-comparison.svg)
 
@@ -30,13 +30,28 @@ python demo.py --lang zh
 
 ## 选择一个技能
 
+**听课和复习**
+
 | 想做什么 | 技能 | 结果 |
 | --- | --- | --- |
 | 只问一个卡点，或接着上次学 | [study-session](./skills/study-session/SKILL.md) | 按原材料答疑、分段讲解或出一道题，可留下能带到新对话的进度记录 |
+| 翻译带手写批注的课件 | [lecture-translator](./skills/lecture-translator/SKILL.md) | 对齐课前版和课堂版，按语境校对标题、术语与公式，标出看不清的批注 |
+| 弄清推导从哪一步开始出错 | [math-walkthrough](./skills/math-walkthrough/SKILL.md) | 沿用原题数字和记号，补出缺的步骤，再手算一项验证 |
 | 复习资料分散在几份文件里 | [lecture-coverage](./skills/lecture-coverage/SKILL.md) | 逐页核对多份资料，区分主动跳过、没有记录和仍需核实 |
 | 记得题型，想快速查到公式 | [exam-lookup](./skills/exam-lookup/SKILL.md) | 速查表、分步例题和双语索引。能检查成品时再标页码和栏位 |
+| 只练还没做完或容易错的题 | [exam-simulator](./skills/exam-simulator/SKILL.md) | 按本次范围筛题，一次问一道，也能把题目和详解分开整理 |
+
+**小组项目和交付**
+
+| 想做什么 | 技能 | 结果 |
+| --- | --- | --- |
+| 组员已经上传，我还要交什么 | [group-project-review](./skills/group-project-review/SKILL.md) | 按人核对小组与个人任务，检查提交版本、互评对象和回执 |
+| 汇报超时，只想改有问题的部分 | [presentation-coach](./skills/presentation-coach/SKILL.md) | 逐页组织讲稿，按实测片段分配时间，保留结论的限制条件和交接 |
+| 拿最终代码包核实报告数字 | [paper-reproduce](./skills/paper-reproduce/SKILL.md) | 区分旧记录、重新评估和从头训练，说明实际验证到哪一步 |
 | 不确定最终压缩包能否提交 | [audit-submission](./skills/audit-submission/SKILL.md) | 把要求对应到实际文件、报告位置和实验记录，列出冲突与缺失证据 |
 | 模型分数变高了，想确认比较是否公平 | [compare-eval-runs](./skills/compare-eval-runs/SKILL.md) | 按 ID 对齐两份单标签分类结果，重算准确率，给出漏测范围及汇总报告 |
+
+可以从[六个进阶练习](./docs/practice-cases.md)挑一个试试。每个都有中文提示和核对要点，例如连续三轮刷题、两张回执对应同一位组员，以及从头训练后对不上报告的准确率。其他五个技能见[入门示例](./docs/walkthrough.md)。
 
 ## 按需安装
 
@@ -66,6 +81,7 @@ npx skills add ElephantLikeCode/course-skills --skill '*' -a codex
 
 - 本地脚本不发起网络请求。AI 客户端可能远程处理你提供的文件。请把真实课程材料放在本仓库以外，遵守课程的 AI 使用和考试规定。
 - 统计 PDF 页数可使用 pypdf 或 PyMuPDF，也可手动提供确认过的页数。覆盖表只能检查对应关系，内容仍要回看原件。
+- 译稿版式检查脚本和对应的 PDF 测试需要 PyMuPDF（`python -m pip install pymupdf`）。脚本能提醒页数、尺寸或文本提取异常，翻译准确性与实际排版仍需对照原件核实。
 - 压缩包清单检查文件路径。是否满足要求，还需要结合评分标准和文件内容判断。
 - 比较结果的上下界只考虑漏测项可能答对或答错的情况，不能代替统计显著性检验。
 

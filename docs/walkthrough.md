@@ -1,6 +1,6 @@
 # Five things to try
 
-[English overview](../README.md) · [中文说明](../README.zh-CN.md)
+[English overview](../README.md) · [中文说明](../README.zh-CN.md) · [Six more practice cases](./practice-cases.md)
 
 All examples are synthetic. Open the repository root in an agent that can read local files. Use each named skill if installed, or give the agent the path to its `SKILL.md`. For a quick test without a model, run `python demo.py` or `python demo.py --lang zh`. The script checks the fixtures shown in exercises 3–5. The teaching and indexing examples need an agent.
 

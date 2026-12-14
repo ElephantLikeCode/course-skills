@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lecture Translator"
+  short_description: "Translate course materials and check PDF layout"
+  default_prompt: "Use $lecture-translator to translate these slides into Chinese, preserve the layout and flag uncertain readings."

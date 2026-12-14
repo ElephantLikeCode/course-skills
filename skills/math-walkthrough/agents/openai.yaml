@@ -1,0 +1,4 @@
+interface:
+  display_name: "Math Walkthrough"
+  short_description: "Find the first wrong step and rebuild the derivation"
+  default_prompt: "Use $math-walkthrough to check my working against the source notation and explain the first invalid step."
