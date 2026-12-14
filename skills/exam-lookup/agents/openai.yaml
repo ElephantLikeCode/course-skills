@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exam Lookup"
+  short_description: "Build a quick sheet and index worked examples for print"
+  default_prompt: "Use $exam-lookup to turn my notes and open questions into a printable quick sheet and worked examples with a bilingual index."

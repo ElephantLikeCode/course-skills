@@ -1,0 +1,10 @@
+{
+  "sources": {"Lecture A": 8, "Lecture B": 3},
+  "spans": [
+    {"source":"Lecture A","first":1,"last":1,"status":"skip","note":"Course logistics"},
+    {"source":"Lecture A","first":2,"last":4,"status":"mapped","note":"Quick sheet p1, left column"},
+    {"source":"Lecture A","first":6,"last":7,"status":"mapped","note":"Worked problems p2, §3"},
+    {"source":"Lecture A","first":8,"last":8,"status":"open","note":"Check the subscript against the clean original"},
+    {"source":"Lecture B","first":1,"last":3,"status":"mapped","note":"Quick sheet p2 and examples p3"}
+  ]
+}

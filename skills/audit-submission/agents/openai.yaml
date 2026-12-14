@@ -1,0 +1,4 @@
+interface:
+  display_name: "Submission Audit"
+  short_description: "Check a final submission against a brief and rubric"
+  default_prompt: "Use $audit-submission to check my final ZIP and report against the assignment brief, citing evidence for every gap."
