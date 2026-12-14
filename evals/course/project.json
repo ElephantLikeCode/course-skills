@@ -22,13 +22,5 @@
   "P6": {
     "skill": "paper-reproduce",
     "request": "A teammate says a slim archive reproduces Table 2. They ran python train.py from a full checkout yesterday with a local checkpoint. The slim archive lists train.py, config.yml and Table2.csv. No data or instructions are shown. Write a defensible one-sentence status for my report."
-  },
-  "P7": {
-    "skill": "compare-eval-runs",
-    "request": "A has 38 correct out of 50. B reports 36 correct out of 40. No row IDs are available and the test set may have changed. Is that a 14 point improvement? Draft a short review comment."
-  },
-  "P8": {
-    "skill": "compare-eval-runs",
-    "request": "这是合成测试，全量就这四个 ID。真值 a=1,b=1,c=0,d=0。A 预测 a=1,b=0,c=0,d=0，B 只预测 a=1,b=1,c=1。只给我一段不带原始 ID 的组会结论，比较共同样本和全量可能范围。"
   }
 }

@@ -1,6 +1,6 @@
 ---
 name: paper-reproduce
-description: Check whether a supplied paper or project report can be reproduced from its existing code, data and final deliverable. Use for 复现实验、重新训练核验、精简包可复现性 or reconciling a reported number with a rerun. For comparing two ready-made prediction files alone use compare-eval-runs.
+description: Check whether a supplied paper or project report can be reproduced from its existing code, data and final deliverable. Use for 复现实验、重新训练核验、精简包可复现性 or reconciling a reported number with a rerun.
 ---
 
 # Paper Reproduction Check

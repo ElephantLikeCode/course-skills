@@ -1,4 +1,5 @@
 """Integration tests for the offline walkthrough and its packaged data."""
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -9,20 +10,20 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class DemoTests(unittest.TestCase):
-    def test_csv_mirrors_are_identical_to_the_submitted_files(self):
+    def test_standalone_rehearsal_matches_archived_plan(self):
         with ZipFile(ROOT / "examples/submission.zip") as z:
-            for name in ("A.csv", "B.csv"):
-                self.assertEqual(z.read("results/" + name), (ROOT / "examples/predictions" / name).read_bytes())
+            self.assertCountEqual(z.namelist(), ["docs/README.md", "report.md", "rehearsal.json"])
+            self.assertEqual(z.read("rehearsal.json"), (ROOT / "examples/rehearsal.json").read_bytes())
 
     def test_end_to_end_findings_in_both_languages(self):
         for language in ("en", "zh"):
             job = subprocess.run([sys.executable, str(ROOT / "demo.py"), "--lang", language],
-                                 cwd=ROOT / "tests", capture_output=True, encoding="utf-8")
+                                 cwd=ROOT / "tests", env={**os.environ, "PATH": ""},
+                                 capture_output=True, encoding="utf-8")
             self.assertEqual(job.returncode, 0, job.stderr)
-            for expected in ("p.5", "p.8", "docs/README.md", "72/80", "68/80", "+5", "−5", "−12", "+8"):
+            for expected in ("p.5", "p.8", "docs/README.md", "47.5 s / 45 s", "2.5 s", "5.limit"):
                 self.assertIn(expected, job.stdout)
-            self.assertIn("排名反转" if language == "zh" else "ranking flips", job.stdout)
-            self.assertNotIn("Q001", job.stdout)
+            self.assertIn("超时" if language == "zh" else "Over by", job.stdout)
 
 
 if __name__ == "__main__":

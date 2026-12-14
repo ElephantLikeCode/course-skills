@@ -1,6 +1,6 @@
 # Does the agent keep the original question?
 
-**Looking for all 11 skills?** See the [22-task comparison and math follow-ups](./course). 本页保留最早的单题实验，完整对照见[新版评测](./course/README.md#中文说明)。
+**Looking for all 10 skills?** See the [20-task comparison and math follow-ups](./course). 本页保留最早的单题实验，完整对照见[新版评测](./course/README.md#中文说明)。
 
 [Course Skills](../README.md) · [中文版](#中文说明) · [All six replies](./first-turn.json) · [Scoring script](./check_stem.py)
 

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Compare Evaluation Runs"
-  short_description: "Check whether model rankings survive sample alignment"
-  default_prompt: "Use $compare-eval-runs to compare my baseline and candidate CSVs on the same IDs and draft a PR summary."

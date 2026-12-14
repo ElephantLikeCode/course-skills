@@ -105,8 +105,8 @@ function terminalScene(zh) {
   const rows=p.stdout.trim().replaceAll('\r','').split('\n')
   const command='python '+args.join(' ')
   const sections=['01  ','02  ','03  '].map(n=>rows.findIndex(row=>row.startsWith(n)))
-  if(sections.includes(-1)||!p.stdout.includes('72/80')||!p.stdout.includes('68/80')) throw new Error('Check demo output')
-  const data=rows.filter(l=>l.includes('80/100')||l.includes('72/80')).map(l=>l.split('|').slice(1,-1).map(s=>s.trim()))
+  if(sections.includes(-1)||!p.stdout.includes('47.5 s / 45 s')||!p.stdout.includes('5.limit'))
+    throw new Error('Review the demo output before rendering.')
   return (i,f)=>{
     const s=sections[i]
     const top=rows[s]
@@ -115,23 +115,25 @@ function terminalScene(zh) {
       body=lines(rows.slice(s+1,s+3).map(r=>r.trim()),44,204,34,74,pale,0,true)
       body+=rect(32,157,5,53,2,gold)+rect(32,231,5,53,2,mint)
     }else{
-      body+=label(39,168,rows[s+1].replace(/^### /,''),30,gold,1)
-      const header=rows.find(row=>row.startsWith('| ')&&row.includes('B − A')).split('|').slice(1,-1).map(s=>s.trim())
-      ;[header,...data].forEach((row,j)=>{
-        const y=227+58*j
-        row.forEach((s,k)=>{body+=label([40,290,545,800][k],y,s,j===0?23:29,j===0?subtle:j===1?pale:mint,j===2,true)})
-      })
+      const [duration, over, missing]=rows.slice(s+1,s+4).map(line=>line.trim())
+      body+=label(39,179,duration,34,pale,1,true)
+      const [used,limit]=duration.match(/[0-9]+(?:\.[0-9]+)?/g).map(Number)
+      const bar=Math.round(918*limit/used)
+      body+=rect(40,207,918,20,8,gold)+rect(40,207,bar,20,8,mint)
+      body+=rect(40+bar-2,198,4,38,2,pale)
+      body+=label(39,290,over,33,gold,1,true)
+      body+=label(39,350,missing,33,pale,0,true)
     }
     const wait=i===0?14:1
     body=clip(body,135,Math.min(264,(f-wait+1)*40))
     const title='$ '+command.slice(0,i?command.length:Math.ceil(command.length*(f+1)/12))+(f<12&&!i?'_':'')
     return frame(title,i,(!i&&f<13)?'':top,body,
-      zh?['覆盖核查   /   标出缺失和待确认的页','提交检查   /   根目录缺少 README.md','共同样本中 A 领先，全部 100 题仍未定'][i]:
-      ['Lecture coverage   /   Two pages need a look','Submission audit   /   README.md is in the wrong folder','A leads on shared cases. The full result is still open.'][i])
+      zh?['覆盖核查   /   标出缺失和待确认的页','提交检查   /   根目录缺少 README.md','汇报排练   /   要给限制条件留出时间'][i]:
+      ['Lecture coverage   /   Two pages need a look','Submission audit   /   README.md is in the wrong folder','Rehearsal   /   Leave time for the limitation'][i])
   }
 }
 for(const zh of [false,true]) {
   const suffix=zh?'-zh':''
-  makeGif('practice'+suffix,[60,63,76],drillScene(zh))
+  if(!process.argv.includes('--audit-only')) makeGif('practice'+suffix,[60,63,76],drillScene(zh))
   makeGif('audit'+suffix,[43,36,65],terminalScene(zh))
 }

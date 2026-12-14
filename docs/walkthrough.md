@@ -1,8 +1,8 @@
-# Five things to try
+# Four things to try
 
 [English overview](../README.md) · [中文说明](../README.zh-CN.md) · [Six more practice cases](./practice-cases.md)
 
-All examples are synthetic. Open the repository root in an agent that can read local files. Use each named skill if installed, or give the agent the path to its `SKILL.md`. For a quick test without a model, run `python demo.py` or `python demo.py --lang zh`. The script checks the fixtures shown in exercises 3–5. The teaching and indexing examples need an agent.
+All examples are synthetic. Open the repository root in an agent that can read local files. Use each named skill if installed, or give the agent the path to its `SKILL.md`. For a quick test without a model, run `python demo.py` or `python demo.py --lang zh`. The script checks the fixtures in exercises 3 and 4, including the presentation timing in the submission. The teaching and indexing examples need an agent.
 
 ## 1. Return to one question
 
@@ -43,48 +43,26 @@ The ledger is a separate exercise. It covers 11 source pages. Eight have destina
 python skills/lecture-coverage/scripts/pages.py check examples/review.json
 ```
 
-## 4. Inspect the exact submission
+## 4. Check the final submission and rehearsal
 
-[Submission Audit](../skills/audit-submission/SKILL.md) · [Brief](../examples/brief.md) · [Final ZIP](../examples/submission.zip)
+[Submission Audit](../skills/audit-submission/SKILL.md) · [Presentation Coach](../skills/presentation-coach/SKILL.md) · [Brief](../examples/brief.md) · [Final ZIP](../examples/submission.zip)
 
 ```text
-Use $audit-submission to compare examples/submission.zip with examples/brief.md.
-Work from the archive. Cite each blocker. Do not change files or submit anything.
+Use $audit-submission and $presentation-coach to review examples/submission.zip
+against examples/brief.md. Check the timing in the archive. Keep the opening
+and handoff. What needs to change? Leave all files intact.
 ```
 
-| Requirement | Evidence | Verdict |
+| Requirement | Evidence in the ZIP | What to do |
 | --- | --- | --- |
-| Root-level report and README | The report is present. The README is at `docs/README.md`. | Move the README to the root. |
-| Two predictions | Both CSV files are under `results/`. | Required paths present. |
-| Comparable accuracy | The report says both models answered 100 cases. Only 80 rows exist for B. | Recalculate before making a recommendation. |
-| Reproduction | The README uses each run's own denominator. | Explain how to align IDs and score the shared cases. |
+| Three nonempty root files | `report.md` and `rehearsal.json` are at the root. The README is under `docs/`. | Move the README to the root. |
+| All four parts | The report claims a complete plan, but no selected clip is assigned to `5.limit`. | Listen to the takes and choose a clip for the limitation. |
+| At most 45 seconds | The three chosen intervals total 10 + 30 + 7.5 = 47.5 seconds. | Keep the opening and handoff. Allow at most 27.5 seconds for result and limitation together. |
+| Accurate report | The report says the edit fits. | Recheck the final plan, then update the report and rebuild the ZIP. |
 
 ```sh
-python skills/audit-submission/scripts/inventory.py examples/submission.zip --require README.md --require report.md --require results/A.csv --require results/B.csv
+python skills/audit-submission/scripts/inventory.py examples/submission.zip --require README.md --require report.md --require rehearsal.json
+python skills/presentation-coach/scripts/timing.py examples/rehearsal.json
 ```
 
-The CLI checks only the paths. Both this check and the ledger check intentionally exit with code 1 to report findings. The agent inspects the report and brief for meaning.
-
-## 5. Recompute the result
-
-[Compare Evaluation Runs](../skills/compare-eval-runs/SKILL.md) · [Run A](../examples/predictions/A.csv) · [Run B](../examples/predictions/B.csv)
-
-```text
-Use $compare-eval-runs on examples/predictions/A.csv and examples/predictions/B.csv.
-Check the model claim and give my team a short summary without sample IDs.
-```
-
-The standalone prediction files match the two CSVs in the ZIP byte for byte. The demo reads the archived copies. It never runs code from the archive.
-
-| Scoring set | A | B | B minus A |
-| --- | ---: | ---: | ---: |
-| Each model's answers | 80/100 | 68/80 | +5 percentage points |
-| Same 80 answered IDs | 72/80 | 68/80 | −5 percentage points |
-
-B fixes three errors and introduces seven. To tie A on all 100 cases, B needs 12 more correct answers out of the 20 remaining. Anything from 68% to 88% is possible under this exercise's rules. No full-set winner can be established yet.
-
-```sh
-node skills/compare-eval-runs/scripts/compare.js examples/predictions/A.csv examples/predictions/B.csv --lang zh
-```
-
-For your own work, check reference labels, dataset versions, scoring rules and whether the files include every intended ID. Two runs can omit the same case, so a separate roster may be needed.
+The standalone [edit plan](../examples/rehearsal.json) is a copy of the one in the ZIP. `demo.py` reads the archived plan. These two individual commands and the ledger check above each exit with code 1 to signal findings. The combined demo prints the findings and exits successfully. Use the recording to verify what was actually said.

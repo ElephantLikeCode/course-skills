@@ -1,6 +1,6 @@
 # Six practice cases · 六个进阶练习
 
-[English](../README.md) · [简体中文](../README.zh-CN.md) · [Five starter cases](./walkthrough.md)
+[English](../README.md) · [简体中文](../README.zh-CN.md) · [Four starter cases](./walkthrough.md)
 
 Open the repository root in a file-aware agent. Pick **one** language for each exercise. If the skill is not installed, ask the agent to read its linked `SKILL.md` first. All inputs are synthetic. To try the cases blind, send only the prompt and files, then open the expected behavior here.
 
@@ -88,9 +88,9 @@ A's reflection was submitted. Both confirmations concern B. Finish C's private r
 
 [presentation-coach](../skills/presentation-coach/SKILL.md) · [Clip plan](../examples/rehearsal.json)
 
-> Use $presentation-coach on examples/rehearsal.json. Keep the opening and handoff. Can I fit the rest into my slot? What would you change first?
+> Use $presentation-coach on examples/rehearsal.json from [walkthrough 4](./walkthrough.md#4-check-the-final-submission-and-rehearsal). I found an 8-second take for the missing limitation. Keep the opening and handoff. How much do I need to cut from the result? Can you tell where to cut from this file alone?
 
-> 用 $presentation-coach 看 examples/rehearsal.json。开头和交接都保留，时间够吗？先改哪里？
+> 用 $presentation-coach 接着看[入门练习 4](./walkthrough.md#4-check-the-final-submission-and-rehearsal) 的 examples/rehearsal.json。我找到了一段 8 秒的录音讲限制条件。开头和交接都保留，结果部分至少要剪掉多少秒？只看这个文件能确定从哪儿剪吗？
 
 ```sh
 python skills/presentation-coach/scripts/timing.py examples/rehearsal.json
@@ -99,9 +99,9 @@ python skills/presentation-coach/scripts/timing.py examples/rehearsal.json
 <details>
 <summary>Check the time budget · 核对可用时长</summary>
 
-The example intentionally exits with code 1. The clips already take 47.5 s of a 45 s slot. Part `5.limit` has no selected clip. Keep the 10 s introduction and 7.5 s handoff, leaving **27.5 s** for the result and limitation combined. Review alternate takes before recording again.
+The timer reads the original plan and exits with code 1. It counts 47.5 s and flags the missing `5.limit`. Adding the proposed 8 s brings the total to 55.5 s. With 10 s for the opening and 7.5 s for the handoff, the result gets at most **19.5 s**. Cut at least **10.5 s** from its current 30 s. Listen for a complete sentence or a shorter take before choosing an edit point.
 
-超时 2.5 秒，而且计划里还缺限制条件的片段。第 5 页的结果和限制合计最多 27.5 秒。先听原片确认有没有讲到，再决定是否补录。只有时间表无法判断语气或断字。
+计时脚本只读原计划，显示 47.5 秒，未计入缺失的 `5.limit`。补上 8 秒后共 55.5 秒。45 秒减去开头 10 秒、交接 7.5 秒和限制条件 8 秒，结果部分最多 **19.5 秒**，原来 30 秒的片段至少要缩短 **10.5 秒**。时间表无法判断哪句话能删，需要听原片或找更短的录音。
 
 </details>
 

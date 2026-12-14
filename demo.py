@@ -2,7 +2,6 @@
 import argparse
 import json
 from pathlib import Path
-import shutil
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
@@ -38,7 +37,7 @@ def demo(lang):
 
     package = EX / "submission.zip"
     print(t("\n02  Does the ZIP match the brief?", "\n02  最终 ZIP 符合作业要求吗？"))
-    required = ["report.md", "README.md", "results/A.csv", "results/B.csv"]
+    required = ["report.md", "README.md", "rehearsal.json"]
     flags = [token for path in required for token in ("--require", path)]
     result = inspect("audit-submission/scripts/inventory.py", package, *flags)
     for issue in ("missing", "empty", "duplicates", "unverified"):
@@ -48,25 +47,23 @@ def demo(lang):
             for match in result["possible_matches"].get(path, []):
                 print("  " + t("found at", "实际位置") + "  " + match)
 
-    print(t("\n03  Does B really beat A by 5 points?", "\n03  B 真的领先 5 个百分点吗？"))
-    node = shutil.which("node")
-    if not node:
-        print(t("  Skipped comparison. Node.js 18.3+ is required.", "  未比较预测结果。此步需要 Node.js 18.3 或更高版本。"))
-        return 2
+    print(t("\n03  Does the presentation fit?", "\n03  汇报能在限时内讲完吗？"))
+    member = "rehearsal.json"
+    if any(member in result[k] for k in ("missing", "empty", "duplicates", "unverified")):
+        raise SystemExit("The rehearsal plan is missing or ambiguous.")
     with ZipFile(package) as archive, TemporaryDirectory() as tmp:
-        paths = []
-        for key in ("A", "B"):
-            member = f"results/{key}.csv"
-            if any(member in result[k] for k in ("missing", "empty", "duplicates", "unverified")):
-                raise SystemExit("Missing or ambiguous example data.")
-            csv = Path(tmp) / (key + ".csv")
-            csv.write_bytes(archive.read(member))
-            paths.append(str(csv))
-        job = subprocess.run([node, str(SKILLS / "compare-eval-runs/scripts/compare.js"), *paths, "--lang", lang],
-                             capture_output=True, encoding="utf-8")
-        if job.returncode:
-            raise SystemExit(job.stderr or "Could not compare the demo files.")
-        print(job.stdout.strip())
+        plan = Path(tmp) / member
+        plan.write_bytes(archive.read(member))
+        timing = inspect("presentation-coach/scripts/timing.py", plan)
+
+    selected = timing["selected_ms"] / 1000
+    budget = timing["budget_ms"] / 1000
+    balance = timing["balance_ms"] / 1000
+    status = t("Over by", "超时") if balance < 0 else t("Time left", "剩余")
+    print(f"  {t('Selected', '已选片段')}   {selected:g} s / {budget:g} s")
+    print(f"  {status}   {abs(balance):g} s")
+    missing = ", ".join(timing["missing"]) or t("none", "无")
+    print(f"  {t('Missing clip', '缺少片段')}   {missing}")
     return 0
 
 

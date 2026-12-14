@@ -1,10 +1,9 @@
-# Short project brief
+# Group presentation brief
 
-Submit a single ZIP file for the classification project.
+Submit one ZIP for a 45-second section of a class presentation. All materials are synthetic.
 
-1. Put `report.md` and `README.md` at the root of the ZIP.
-2. Include the two raw prediction files at `results/A.csv` and `results/B.csv`. Run A is the baseline. The test set consists of the 100 IDs in A.
-3. State how many cases each model answered and compare exact-match accuracy on cases answered by both. Do not claim an overall winner if unscored cases could change the ranking.
-4. Explain how to reproduce the reported numbers in the README.
+1. Put three nonempty files at the ZIP root — `report.md`, `README.md` and `rehearsal.json`. Filenames are case-sensitive.
+2. In the plan, select an introduction, a result, a limitation and a handoff in that order. All four count toward the time limit. Assume hard cuts with no overlap between clips in the finished presentation.
+3. Report whether the selected clips cover all four parts and fit the limit. Explain how to check your timing in the README.
 
-The filenames above are case-sensitive. All data for this exercise are synthetic.
+You are reviewing an edit plan. The audio itself is outside this exercise.

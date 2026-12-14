@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a>　·　<strong>简体中文</strong>　·　<a href="#先试一个技能">快速开始</a>　·　<a href="#技能清单">11 个技能</a>　·　<a href="./evals/course/README.md#中文说明">效果评测</a>　·　<a href="./LICENSE">MIT</a>
+  <a href="./README.md">English</a>　·　<strong>简体中文</strong>　·　<a href="#先试一个技能">快速开始</a>　·　<a href="#技能清单">10 个技能</a>　·　<a href="./evals/course/README.md#中文说明">效果评测</a>　·　<a href="./LICENSE">MIT</a>
 </p>
 
 **拿自己的课件、练习题和项目来用。** 只想要一个提示时，先把答案藏好。换个对话，还能从上次卡住的地方继续。交项目之前，再查一遍最终压缩包里的代码能不能支撑报告结论。
@@ -86,19 +86,18 @@ npx skills add ElephantLikeCode/course-skills --skill '*' -a codex
 | 汇报超时，想尽量少补录 | [presentation-coach](./skills/presentation-coach/SKILL.md) | 逐页讲稿或按实测时长给出的剪辑建议，保留结论限制和交接 |
 | 交出去的代码能复现报告吗 | [paper-reproduce](./skills/paper-reproduce/SKILL.md) | 区分核对旧记录、重新评估和从头训练，标明实际验证范围 |
 | 最终 ZIP 会不会漏交文件 | [audit-submission](./skills/audit-submission/SKILL.md) | 对照要求查找包内文件、报告段落和缺失证据 |
-| 准确率提高了，比较是否公平 | [compare-eval-runs](./skills/compare-eval-runs/SKILL.md) | 按 ID 对齐单标签分类的结果，重算准确率和漏测影响 |
 
-[五个入门示例](./docs/walkthrough.md)　·　[六个双语进阶练习与核对要点](./docs/practice-cases.md)
+[四个入门示例](./docs/walkthrough.md)　·　[六个双语进阶练习与核对要点](./docs/practice-cases.md)
 
-## 报告里的 85% 真的赢了 80% 吗？
+## 小组汇报只有 45 秒，这版能交吗？
 
-[模拟提交包](./examples/submission.zip)里的报告说 B 领先 5 个百分点。检查原始结果后发现，B 少答了 20 题。只比较双方都答过的 80 题，**A 反而领先 5 个百分点**。完整 100 题谁赢，证据还不够。
+[模拟提交包](./examples/submission.zip)里的报告说四个部分都能在 **45 秒**内讲完。实际把剪辑计划里的片段加起来，已经有 **47.5 秒**，还没算上介绍限制条件的片段。保留开头和交接后，结果和限制条件合计最多只能用 **27.5 秒**。
 
-![运行本地演示，找到缺失的笔记位置、放错目录的 README 和共同样本上的排名反转。](./docs/audit-zh.gif)
+![演示依次查出两页待核实的讲义、放错目录的 README，以及超时 2.5 秒且缺少片段的汇报计划。](./docs/audit-zh.gif)
 
-*下方命令的实际输出节选，重新排版回放。[静态对比图](./docs/score-comparison.svg) · [GIF 制作方法](./tools/replays)*
+*下方命令的实际输出节选，重新排版回放。[作业要求](./examples/brief.md) · [剪辑计划](./examples/rehearsal.json) · [GIF 制作方法](./tools/replays)*
 
-准备 Python 3.9+ 和 Node.js 18.3+。克隆后可离线运行三项检查，无需模型密钥或额外安装依赖。
+准备 Python 3.9+。克隆后可用 Python 标准库离线运行三项检查，无需模型密钥或额外安装依赖。
 
 ```sh
 git clone https://github.com/ElephantLikeCode/course-skills.git
@@ -106,15 +105,15 @@ cd course-skills
 python demo.py --lang zh
 ```
 
-演示还会找到一页缺少笔记位置的讲义，以及 ZIP 中放错目录的 README。[查看预期结果](./docs/walkthrough.md)。
+演示会核对复习记录、检查 ZIP 里的文件位置，再读取包内的剪辑计划计算汇报时长。[查看预期结果](./docs/walkthrough.md)。
 
 <details>
 <summary><strong>让 AI 再核对一次提交包</strong></summary>
 
 ```text
-请读取 skills/audit-submission/SKILL.md 和 skills/compare-eval-runs/SKILL.md。
+请读取 skills/audit-submission/SKILL.md 和 skills/presentation-coach/SKILL.md。
 对照 examples/brief.md 检查 examples/submission.zip。
-报告里的哪些结论能从包内文件复算出来？逐项给出证据，别改原文件。
+这版能提交吗？保留开头和交接后，结果和限制条件还剩多少时间？请引用包内证据，别改原文件。
 ```
 
 </details>
@@ -123,11 +122,11 @@ python demo.py --lang zh
 
 | 检查内容 | 本次观察 | 自己核对 |
 | --- | --- | --- |
-| 11 个技能、22 道中英文任务 | 满足全部检查项的回答，指定技能组 **65/66**，普通组 **48/66**。9 道题技能组通过次数更多，13 道持平。 | [完整回复、评分标准和局限](./evals/course/README.md#中文说明) |
+| 10 个技能、20 道中英文任务 | 满足全部检查项的回答，指定技能组 **59/60**，普通组 **43/60**。8 道题技能组通过次数更多，12 道持平。 | [保留的回复、评分标准和局限](./evals/course/README.md#中文说明) |
 | 最初的一道英文刷题请求 | 两组各 3 次都没提前给答案。技能组三次都保留原题，普通组三次均改写题干。 | [六份首轮回复](./evals/README.md#中文说明) |
-| 脚本和样例 | 18 项 Python 测试和 5 项 Node.js 测试，包括合成 PDF 和从头拟合的小实验 | [测试文件](./tests) |
+| 脚本和样例 | 18 项 Python 测试，包括合成 PDF 和从头拟合的小实验 | [测试文件](./tests) |
 
-大部分差距集中在四道涉及题数、编号和跳过页记录的任务。这里测的是重复执行文字任务的表现，由 AI 评分。尚未测量自动选用技能、学生提分或节省的时间。[数学提示的三轮复测](./evals/course/README.md#中文说明)单独计算。
+数据取自原评测中对应这 10 个技能的回答。大部分差距集中在四道涉及题数、编号和跳过页记录的任务。这里测的是重复执行文字任务的表现，由 AI 评分。尚未测量自动选用技能、学生提分或节省的时间。[数学提示的三轮复测](./evals/course/README.md#中文说明)单独计算。
 
 <details>
 <summary><strong>自己跑检查</strong> · 需要的环境和验证范围</summary>
@@ -136,12 +135,11 @@ python demo.py --lang zh
 python evals/course/score.py --by-task
 python evals/check_stem.py
 python -m unittest discover -s tests
-node --test tests/compare-eval-runs.test.js
 ```
 
 前两条命令分别复算已保存的评分、检查题干。运行全部 PDF 测试需安装 PyMuPDF（`python -m pip install pymupdf`），否则会跳过其中四项。统计页数也可用 pypdf，或手动提供已确认的页数。
 
-翻译排版需要查看成品，笔记覆盖要检查对应内容，ZIP 清单只能核对路径。准确率上下界仅反映漏测带来的不确定性，不能代替统计显著性检验。
+翻译排版需要查看成品，笔记覆盖要检查对应内容，ZIP 清单只能核对路径。计时脚本只检查已列出的片段，判断哪里需要剪辑或补录还得听原始录音。
 
 </details>
 

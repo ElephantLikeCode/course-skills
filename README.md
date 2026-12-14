@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>English</strong>　·　<a href="./README.zh-CN.md">简体中文</a>　·　<a href="#try-one-skill">Quick start</a>　·　<a href="#skill-library">11 skills</a>　·　<a href="./evals/course">Evaluation</a>　·　<a href="./LICENSE">MIT</a>
+  <strong>English</strong>　·　<a href="./README.zh-CN.md">简体中文</a>　·　<a href="#try-one-skill">Quick start</a>　·　<a href="#skill-library">10 skills</a>　·　<a href="./evals/course">Evaluation</a>　·　<a href="./LICENSE">MIT</a>
 </p>
 
 **Study with your own course materials.** Ask for a hint without seeing the solution, pick up where you stopped, or check whether the code in your final ZIP supports your report.
@@ -86,19 +86,18 @@ To try a skill without installing it, open the cloned folder in a file-aware age
 | Shorten a presentation | [presentation-coach](./skills/presentation-coach/SKILL.md) | A slide script or cut plan that keeps the caveats and handoff |
 | Verify a reported result | [paper-reproduce](./skills/paper-reproduce/SKILL.md) | A record of what was checked, from archived outputs to a fresh fit |
 | Inspect the final ZIP | [audit-submission](./skills/audit-submission/SKILL.md) | Requirements matched to actual files, report sections and missing evidence |
-| Check whether a model improved | [compare-eval-runs](./skills/compare-eval-runs/SKILL.md) | Single-label accuracy on shared IDs and the effect of missing predictions |
 
-[Five starter walkthroughs](./docs/walkthrough.md)　·　[Six practice cases with answers](./docs/practice-cases.md)
+[Four starter walkthroughs](./docs/walkthrough.md)　·　[Six practice cases with answers](./docs/practice-cases.md)
 
-## Can the report claim a win?
+## Can we submit this presentation?
 
-The [sample submission](./examples/submission.zip) says model B leads by five percentage points. B skipped 20 questions. Compare the same 80 questions and **A leads by five points**. The winner across all 100 is still unknown.
+The [team report inside the ZIP](./examples/submission.zip) says all four parts fit in **45 seconds**. The edit plan already uses **47.5 seconds**, and it has no clip for the limitation. Keep the introduction and handoff, and the result plus its caveat must fit into **27.5 seconds**.
 
-![The local demo flags unmapped pages, a misplaced README and a reversed ranking on the 80 shared cases.](./docs/audit.gif)
+![The offline demo finds two pages to review, a misplaced README and a 45-second talk that runs 2.5 seconds over budget with a clip still missing.](./docs/audit.gif)
 
-*Replay of selected output from the command below. [Static comparison](./docs/score-comparison.svg) · [How the GIFs are built](./tools/replays)*
+*Replay of the local checks below. [Project brief](./examples/brief.md) · [Edit plan](./examples/rehearsal.json) · [How the GIFs are built](./tools/replays)*
 
-Run three checks on synthetic files with Python 3.9+ and Node.js 18.3+. The demo works offline after cloning, with no model key or package install.
+Run all three checks on synthetic files with Python 3.9+. The demo works offline after cloning. It uses only the Python standard library.
 
 ```sh
 git clone https://github.com/ElephantLikeCode/course-skills.git
@@ -106,16 +105,16 @@ cd course-skills
 python demo.py
 ```
 
-It also finds an unmapped lecture page and a misplaced README inside the ZIP. [Inspect the expected results](./docs/walkthrough.md).
+The demo finds gaps in the sample review log, verifies paths in the ZIP and times the clips in the archived plan. [Inspect the expected results](./docs/walkthrough.md).
 
 <details>
 <summary><strong>Try the same audit in an agent</strong></summary>
 
 ```text
-Read skills/audit-submission/SKILL.md and skills/compare-eval-runs/SKILL.md.
+Read skills/audit-submission/SKILL.md and skills/presentation-coach/SKILL.md.
 Check examples/submission.zip against examples/brief.md.
-Which claims can you verify from the files inside the ZIP?
-Cite the evidence and leave the files unchanged.
+Can we submit it? Keep the opening and handoff. How much time is left for the result and limitation?
+Cite the files inside the ZIP and leave them unchanged.
 ```
 
 </details>
@@ -124,11 +123,11 @@ Cite the evidence and leave the files unchanged.
 
 | Check | What we observed | Inspect |
 | --- | --- | --- |
-| 22 English and Chinese tasks across 11 skills | **65/66** replies met all checks with a specified skill, **48/66** without. More passes on 9 prompts, ties on 13. | [All replies, criteria and limitations](./evals/course) |
+| 20 tasks in English and Chinese across 10 skills | **59/60** replies met all checks with a specified skill, **43/60** without. More passes on 8 prompts, ties on 12. | [Retained replies, criteria and limitations](./evals/course) |
 | Original drill, one English prompt | Both groups withheld the answer in 3/3 runs. Only the skill group kept the original wording in all three. | [Six first replies](./evals) |
-| Local helper scripts and examples | 18 Python tests and 5 Node.js tests, including synthetic PDFs and a clean model refit | [Test suite](./tests) |
+| Local helper scripts and examples | 18 Python tests, including synthetic PDFs and a clean model refit | [Test suite](./tests) |
 
-Most of the difference came from four tasks involving counts, IDs and skipped pages. These are repeated, text-only trials with AI grading. We have not measured automatic skill selection, student learning or time saved. The [math hint retests](./evals/course#math-hints) are separate from this comparison.
+We recounted the original replies for the ten skills listed above. Most of the difference came from four tasks involving counts, IDs and skipped pages. These are repeated, text-only trials with AI grading. We have not measured automatic skill selection, student learning or time saved. The [math hint retests](./evals/course#math-hints) are separate from this comparison.
 
 <details>
 <summary><strong>Run the checks and understand their limits</strong></summary>
@@ -137,12 +136,11 @@ Most of the difference came from four tasks involving counts, IDs and skipped pa
 python evals/course/score.py --by-task
 python evals/check_stem.py
 python -m unittest discover -s tests
-node --test tests/compare-eval-runs.test.js
 ```
 
 The first two commands recount saved judgments and check wording. For all four optional PDF tests, install PyMuPDF with `python -m pip install pymupdf`. Otherwise those tests are skipped. Page counting can also use pypdf or a verified manual count.
 
-Check the rendered translation and the content behind each page mapping. A ZIP inventory only verifies paths. The example's accuracy bounds reflect missing predictions and do not establish statistical significance.
+Check the rendered translation and the content behind each page mapping. A ZIP inventory only verifies paths. The rehearsal timer checks declared clip times. Listen to the recording before deciding whether to cut or rerecord a sentence.
 
 </details>
 

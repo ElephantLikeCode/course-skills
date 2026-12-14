@@ -45,7 +45,7 @@ class LocalTools(unittest.TestCase):
 
     def test_submission_has_a_misplaced_readme(self):
         code, result = run_cli(PACKAGE,ROOT/"examples/submission.zip","--require","README.md",
-                               "--require","report.md","--require","results/B.csv")
+                               "--require","report.md","--require","rehearsal.json")
         self.assertEqual(code,1)
         self.assertEqual(result["missing"],["README.md"])
         self.assertEqual(result["possible_matches"],{"README.md":["docs/README.md"]})
