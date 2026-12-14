@@ -9,6 +9,15 @@ def label(value):
     return isinstance(value, str) and value and value == value.strip()
 
 
+def unique_fields(pairs):
+    obj = {}
+    for key, value in pairs:
+        if key in obj:
+            raise ValueError(f"Duplicate timing field {key!r}.")
+        obj[key] = value
+    return obj
+
+
 def check(plan):
     if not isinstance(plan, dict):
         raise ValueError("Expected a plan object.")
@@ -65,7 +74,7 @@ def main():
     parser.add_argument("plan", type=Path)
     args = parser.parse_args()
     try:
-        result = check(json.loads(args.plan.read_text(encoding="utf-8-sig")))
+        result = check(json.loads(args.plan.read_bytes(), object_pairs_hook=unique_fields))
     except (OSError, ValueError) as error:
         parser.error(str(error))
     print(json.dumps(result, indent=2))

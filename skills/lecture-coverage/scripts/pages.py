@@ -41,11 +41,31 @@ def initialize(paths):
         if size < 1:
             raise ValueError("Empty document.")
         sources[path.name] = size
-    return {"sources": sources, "spans": []}
+    return {"sources": sources, "spans": [], "questions": []}
 
 
 def nonempty(value):
     return isinstance(value, str) and value.strip()
+
+
+def pending_questions(plan):
+    """Keep learner questions independent of how a page is accounted for."""
+    rows = plan.get("questions", [])
+    if not isinstance(rows, list):
+        raise ValueError("questions must be a list.")
+    questions = []
+    for i, row in enumerate(rows, 1):
+        if not isinstance(row, dict):
+            raise ValueError(f"Question {i} must be an object.")
+        name, page, text = row.get("source"), row.get("page"), row.get("question")
+        if not nonempty(name) or name not in plan["sources"]:
+            raise ValueError(f"Unknown source in question {i}.")
+        if type(page) is not int or not 1 <= page <= plan["sources"][name]:
+            raise ValueError(f"Invalid page in question {i}.")
+        if not nonempty(text):
+            raise ValueError(f"Provide text for question {i}.")
+        questions.append({"source": name, "page": page, "question": text})
+    return questions
 
 
 def account(plan):
@@ -85,7 +105,8 @@ def account(plan):
             if status == "open":
                 unresolved.append({"source": name, "first": start, "last": end, "status": status, "note": note})
             cursor = end + 1
-    return {"pages": sum(totals.values()), "counts": totals, "unresolved": unresolved}
+    return {"pages": sum(totals.values()), "counts": totals, "unresolved": unresolved,
+            "questions": pending_questions(plan)}
 
 
 def main():
@@ -98,7 +119,7 @@ def main():
         if args.command == "init":
             result = initialize(args.pdf)
         else:
-            data = json.loads(args.plan.read_text(encoding="utf-8-sig"), object_pairs_hook=unique_fields)
+            data = json.loads(args.plan.read_bytes(), object_pairs_hook=unique_fields)
             result = account(data)
     except (OSError, ValueError) as error:
         parser.error(str(error))
@@ -107,7 +128,7 @@ def main():
             raise
         parser.error(f"Could not count PDF pages ({type(error).__name__}). Verify the file or enter counts manually.")
     print(json.dumps(result, indent=2))
-    return int(bool(result.get("unresolved")))
+    return int(bool(result.get("unresolved") or result.get("questions")))
 
 
 if __name__ == "__main__":

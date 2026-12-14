@@ -6,28 +6,48 @@
   <strong>English</strong>　·　<a href="./README.zh-CN.md">简体中文</a>　·　<a href="#try-one-skill">Quick start</a>　·　<a href="#skill-library">10 skills</a>　·　<a href="./evals/course">Evaluation</a>　·　<a href="./LICENSE">MIT</a>
 </p>
 
-**Study with your own course materials.** Ask for a hint without seeing the solution, pick up where you stopped, or check whether the code in your final ZIP supports your report.
+**Practice from your own course materials, one question at a time.** Ask for a hint, stop for the day, then pick up in a new chat without repeating the questions you finished.
 
 ## Try one skill
 
-Install [exam-simulator](./skills/exam-simulator/SKILL.md) for Codex with the [Skills CLI](https://github.com/vercel-labs/skills).
+**[Download the prompt picker](./Course-Skills.html)** · On GitHub select **Download raw file**, open the saved HTML in a browser and choose **Copy prompt**. Paste it into a new AI chat. The page works offline and includes sample materials for all ten skills. Your AI chat handles the answers.
+
+<details>
+<summary><strong>Preview the offline picker</strong> · English and 简体中文</summary>
+
+[![Choose a study task, edit a prompt and copy it with the sample files.](./docs/starter.png)](./Course-Skills.html)
+
+</details>
+
+**Already using Codex?** Install [exam-simulator](./skills/exam-simulator/SKILL.md) with the [Skills CLI](https://github.com/vercel-labs/skills).
 
 ```sh
 npx skills add ElephantLikeCode/course-skills --skill exam-simulator -a codex
 ```
 
-Attach the [sample question bank](./examples/practice.md) or your own practice questions. Start a new chat and paste this.
+Paste this self-contained mini drill into a new chat. No file attachment needed.
 
 ```text
-Use $exam-simulator with this practice bank. Start a short drill on what
-I still need to work on. Ask one question at a time and wait for me.
+Use $exam-simulator. Only averages and sampling are in scope.
+Count unfinished and retry items. Keep the original wording.
+Ask one at a time and wait for my answer.
+A1 · done · What is the mean of 3, 5 and 7?
+A2 · required, pending
+Two labs have 3 and 7 readings with means 10 and 20 respectively.
+What is the pooled mean?
+S1 · retry
+A jar is selected uniformly from jars holding 2 and 8 marbles.
+One marble is drawn uniformly from that jar. Is every individual
+marble equally likely to be drawn? Justify.
 ```
+
+**What to expect** · Two questions remain. The first turn should show only A2 and wait. Try asking what “pooled” means before you solve it.
 
 ### A hint without the answer
 
 ![A student asks what pooled means, tries 15, and receives one question about weighting instead of the solution.](./docs/practice.gif)
 
-*20-second replay of a [sample drill](./evals). The first reply is shortened to the question. Display and pacing are illustrative.*
+*A 20-second replay of a [sample drill](./evals) with the [full practice bank](./examples/practice.md). The first reply is shortened to the question. Display and pacing are illustrative.*
 
 <details>
 <summary><strong>Read the conversation</strong></summary>
@@ -48,6 +68,27 @@ I still need to work on. Ask one question at a time and wait for me.
 <summary><strong>Check your answer</strong> · Reveal the calculation</summary>
 
 The first lab contributes 3 × 10 = 30 and the second 7 × 20 = 140. Divide the combined total of 170 by 10 readings to get **17**. The answer 15 gives each lab equal weight. Here each reading gets equal weight.
+
+</details>
+
+### Pick up in a new chat
+
+After working on A2, send this in the same chat.
+
+```text
+I finished A2 on paper. I haven't checked it. Pause here and give me
+a checkpoint to paste into a new chat, including the remaining original
+questions in order. No hints or answers.
+```
+
+Start a fresh chat with the skill available and paste the checkpoint. **S1 should be next.** A2 stays complete with correctness unknown. [Try the restart with the full bank](./docs/practice-cases.md#continue-in-a-fresh-chat).
+
+<details>
+<summary><strong>Use your own materials</strong> · How the offline page works</summary>
+
+Choose **My materials** and edit the request. In **Regular chat**, the copy includes the skill instructions as text. With **Skill installed**, it uses the short skill name. Attach your materials in your AI client. The page does not upload files or keep your edits after a reload. Save the prompt as Markdown to keep it.
+
+Text instructions alone cannot run a local PDF check or inspect an unseen ZIP. For those checks, use a file-aware agent with the installed skill or run the scripts in the repository. [See the page source](./tools/starter).
 
 </details>
 
@@ -105,7 +146,7 @@ cd course-skills
 python demo.py
 ```
 
-The demo finds gaps in the sample review log, verifies paths in the ZIP and times the clips in the archived plan. [Inspect the expected results](./docs/walkthrough.md).
+The demo distinguishes gaps in the review log from questions about pages already covered, verifies paths in the ZIP and times the clips in the archived plan. [Inspect the expected results](./docs/walkthrough.md).
 
 <details>
 <summary><strong>Try the same audit in an agent</strong></summary>
@@ -125,9 +166,9 @@ Cite the files inside the ZIP and leave them unchanged.
 | --- | --- | --- |
 | 20 tasks in English and Chinese across 10 skills | **59/60** replies met all checks with a specified skill, **43/60** without. More passes on 8 prompts, ties on 12. | [Retained replies, criteria and limitations](./evals/course) |
 | Original drill, one English prompt | Both groups withheld the answer in 3/3 runs. Only the skill group kept the original wording in all three. | [Six first replies](./evals) |
-| Local helper scripts and examples | 18 Python tests, including synthetic PDFs and a clean model refit | [Test suite](./tests) |
+| Local helper scripts and examples | 27 Python tests covering the offline page, local scripts, synthetic PDFs and a clean model refit | [Test suite](./tests) |
 
-We recounted the original replies for the ten skills listed above. Most of the difference came from four tasks involving counts, IDs and skipped pages. These are repeated, text-only trials with AI grading. We have not measured automatic skill selection, student learning or time saved. The [math hint retests](./evals/course#math-hints) are separate from this comparison.
+The comparison uses saved replies from an earlier version of the ten skills. It predates the new handoff instructions and the offline prompt picker. Most of the difference came from four tasks involving counts, IDs and skipped pages. These are repeated, text-only trials with AI grading. We have not measured automatic skill selection, student learning or time saved. The [math hint retests](./evals/course#math-hints) are separate from this comparison.
 
 <details>
 <summary><strong>Run the checks and understand their limits</strong></summary>

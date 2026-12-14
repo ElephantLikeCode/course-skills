@@ -6,28 +6,48 @@
   <a href="./README.md">English</a>　·　<strong>简体中文</strong>　·　<a href="#先试一个技能">快速开始</a>　·　<a href="#技能清单">10 个技能</a>　·　<a href="./evals/course/README.md#中文说明">效果评测</a>　·　<a href="./LICENSE">MIT</a>
 </p>
 
-**拿自己的课件、练习题和项目来用。** 只想要一个提示时，先把答案藏好。换个对话，还能从上次卡住的地方继续。交项目之前，再查一遍最终压缩包里的代码能不能支撑报告结论。
+**拿自己的课件和题库，一次练一道。** 卡住时只要一个提示。今天学到一半，明天换个对话也能接着练，做过的题不用重来。
 
 ## 先试一个技能
 
-用 [Skills CLI](https://github.com/vercel-labs/skills) 给 Codex 安装刷题助手 [exam-simulator](./skills/exam-simulator/SKILL.md)。
+**[下载中英文试用页](./Course-Skills.html)**　打开链接后点击 GitHub 的 **Download raw file**，用浏览器打开保存的 HTML。选「试用示例」和「普通对话」，点「复制完整提示」，粘贴到常用的 AI 对话里。页面能离线生成 10 个技能的提示和示例，回答由你的 AI 提供。
+
+<details>
+<summary><strong>预览离线试用页</strong>　可切换中英文</summary>
+
+[![选择技能、修改问题，再复制带示例的提示。](./docs/starter-zh.png)](./Course-Skills.html)
+
+</details>
+
+**已经在用 Codex？** 用 [Skills CLI](https://github.com/vercel-labs/skills) 安装刷题助手 [exam-simulator](./skills/exam-simulator/SKILL.md)。
 
 ```sh
 npx skills add ElephantLikeCode/course-skills --skill exam-simulator -a codex
 ```
 
-新开一个对话，附上[示例题库](./examples/practice.md)或自己的练习题，发下面这段话。
+新开一个对话，直接粘贴下面这段即可。题目都在里面，无需另附文件。
 
 ```text
-用 $exam-simulator 带我练习这份题库。先挑没做完的题和需要重练的题。
-保留英文原题，中文讲解。一次一道，等我答完再继续。
+用 $exam-simulator 带我练习。范围只有平均数和抽样。
+只练未做和需要重练的题，先报题数。保留英文原题，中文辅导。
+一次只出一道，等我回答。
+A1 · 已完成 · What is the mean of 3, 5 and 7?
+A2 · 必做，未做
+Two labs have 3 and 7 readings with means 10 and 20 respectively.
+What is the pooled mean?
+S1 · 重练
+A jar is selected uniformly from jars holding 2 and 8 marbles.
+One marble is drawn uniformly from that jar. Is every individual
+marble equally likely to be drawn? Justify.
 ```
+
+**试用时看这一点**　应该剩两题，第一轮只显示 A2。你可以先追问 pooled 是什么意思，看看它会不会提前把解法说出来。
 
 ### 只给一个提示，先别公布答案
 
 ![学生问题意、尝试回答 15，助手只提示两间实验室的权重，没有给出答案。](./docs/practice-zh.gif)
 
-*约 20 秒的[试用对话](./evals/README.md#中文说明)回放。首轮回复只展示题目，中文译自英文，画面和节奏经过重新编排。*
+*用[完整题库](./examples/practice.md)做的约 20 秒[试用对话](./evals/README.md#中文说明)回放。首轮回复只展示题目，中文译自英文，画面和节奏经过重新编排。*
 
 <details>
 <summary><strong>展开文字对话</strong></summary>
@@ -48,6 +68,27 @@ npx skills add ElephantLikeCode/course-skills --skill exam-simulator -a codex
 <summary><strong>自己算完再展开</strong> · 查看答案和原因</summary>
 
 第一个实验室的测量值加起来是 3 × 10 = 30，第二个是 7 × 20 = 140。合起来 170，除以 10 次测量，答案是 **17**。算出 15 时，你让两间实验室各占了一半。这里要让每一次测量的权重相同。
+
+</details>
+
+### 换个对话接着练
+
+在纸上做完 A2 后，在同一个对话里发这段话。
+
+```text
+A2 我已经在纸上做完了，先不对答案。今天就停在这里。
+给我一段能粘贴到新对话里的进度，带上剩余英文原题和顺序，
+不要附提示或答案。下次还是中文辅导，一次一道。
+```
+
+把进度粘贴到已安装技能的新对话里，**应该只剩 S1**。A2 记为已完成，正确性未知。[用完整题库试一次续练](./docs/practice-cases.md#continue-in-a-fresh-chat)。
+
+<details>
+<summary><strong>换成你自己的资料</strong>　试用页的两种用法</summary>
+
+选「我的资料」，改好问题。「普通对话」会复制技能说明，「已安装技能」只需复制带技能名的简短请求。再到 AI 对话里附上你自己的材料。页面本身不会上传文件，刷新后修改会清空。想保留这次的提问，可以保存为 Markdown。
+
+只粘贴文字无法直接运行 PDF 检查，也无法查看没提供的 ZIP。需要检查文件时，使用能读文件且已安装技能的 AI 客户端，或在本地运行对应脚本。[查看试用页源码](./tools/starter)。
 
 </details>
 
@@ -105,7 +146,7 @@ cd course-skills
 python demo.py --lang zh
 ```
 
-演示会核对复习记录、检查 ZIP 里的文件位置，再读取包内的剪辑计划计算汇报时长。[查看预期结果](./docs/walkthrough.md)。
+演示会区分漏记的页面和已整理但仍不懂的问题，检查 ZIP 里的文件位置，再读取包内的剪辑计划计算汇报时长。[查看预期结果](./docs/walkthrough.md)。
 
 <details>
 <summary><strong>让 AI 再核对一次提交包</strong></summary>
@@ -124,9 +165,9 @@ python demo.py --lang zh
 | --- | --- | --- |
 | 10 个技能、20 道中英文任务 | 满足全部检查项的回答，指定技能组 **59/60**，普通组 **43/60**。8 道题技能组通过次数更多，12 道持平。 | [保留的回复、评分标准和局限](./evals/course/README.md#中文说明) |
 | 最初的一道英文刷题请求 | 两组各 3 次都没提前给答案。技能组三次都保留原题，普通组三次均改写题干。 | [六份首轮回复](./evals/README.md#中文说明) |
-| 脚本和样例 | 18 项 Python 测试，包括合成 PDF 和从头拟合的小实验 | [测试文件](./tests) |
+| 脚本和样例 | 27 项 Python 测试，覆盖试用页、本地脚本、合成 PDF 和从头拟合的小实验 | [测试文件](./tests) |
 
-数据取自原评测中对应这 10 个技能的回答。大部分差距集中在四道涉及题数、编号和跳过页记录的任务。这里测的是重复执行文字任务的表现，由 AI 评分。尚未测量自动选用技能、学生提分或节省的时间。[数学提示的三轮复测](./evals/course/README.md#中文说明)单独计算。
+数据来自这 10 个技能的历史评测，早于新版续练说明和离线试用页。大部分差距集中在四道涉及题数、编号和跳过页记录的任务。这里测的是重复执行文字任务的表现，由 AI 评分。尚未测量自动选用技能、学生提分或节省的时间。[数学提示的三轮复测](./evals/course/README.md#中文说明)单独计算。
 
 <details>
 <summary><strong>自己跑检查</strong> · 需要的环境和验证范围</summary>

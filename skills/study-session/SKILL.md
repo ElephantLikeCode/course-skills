@@ -1,6 +1,6 @@
 ---
 name: study-session
-description: Teach from the learner's own lecture slides, answer a specific question without advancing, or resume a previous session from a checkpoint. Use for bilingual explanations, guided practice, 带我复习、只答疑、接着上次学. Use lecture-coverage for an inventory of missing pages.
+description: Explain a concept from supplied course materials, answer a follow-up without moving ahead, or resume teaching from a study checkpoint. Use for 带我复习、只答疑、接着上次讲 or a fresh question on one idea. For tracking pending items in a question bank use exam-simulator.
 ---
 
 # Study Session
@@ -17,11 +17,11 @@ Start with the learner's current question, preferred language and source, even i
 
 1. Use instructor materials for what the course states. Use a marked-up copy for additions, and a clean copy to resolve obscured content. Match by heading and surrounding material before transferring page references. For PDFs, cite the file and one-based physical page, with printed slide numbers separately. For text use the section heading. When a figure, symbol or assumption is unclear, inspect the page or flag it. Never invent a source location.
 2. Keep a new example or correction visibly separate from the lecturer's explanation. When useful, place the original term beside its translation at first use. For a derivation, specify the shapes or units, keep notation stable, work the missing step, then check the result against a small numerical or boundary case.
-3. Treat scope carefully. A request like “skip the proof this time” applies to that explanation. Preserve the overall preference for full derivations elsewhere. When resuming, check that the deck and edition match the checkpoint before reusing page numbers.
+3. Treat scope carefully. A request like “skip the proof this time” applies to that explanation. Preserve the overall preference for full derivations elsewhere.
 
 ## Resume without inventing mastery
 
-Use the supplied checkpoint and any new instruction. Return to an unresolved question before moving ahead unless the learner changes the priority. When asked to save progress, update only a designated study file or provide a Markdown block to copy. Keep it local and leave out full transcripts. When no checkpoint is supplied, infer the location from the learner's excerpt if possible. Ask for the missing page or context only when the ambiguity affects the answer.
+Use the supplied checkpoint and any new instruction. Match the course, source edition and section before carrying progress across chats. If the same section moved, anchor to the heading and nearby content. When the match is uncertain, ask for the relevant excerpt instead of jumping to the old page number. If the checkpoint comes from a drill, keep its item IDs and distinguish “completed without a checked answer”, “with help” and “correct independently”. Return to an unresolved question before moving ahead unless the learner changes the priority. When asked to save progress, update only a designated study file or provide a Markdown block to copy. Keep it local and leave out full transcripts. When no checkpoint is supplied, infer the location from the learner's excerpt if possible. Ask for the missing page or context only when the ambiguity affects the answer.
 
 A short handoff can look like this.
 

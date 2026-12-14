@@ -67,6 +67,45 @@ Two items qualify. Show A2 alone first. Explain what “pooled mean” asks for 
 
 </details>
 
+### Continue in a fresh chat
+
+**换个对话接着练**
+
+Instead of requesting the packet, try this after the second turn. Copy the resulting checkpoint into a **new** chat with the skill available. Leave the old chat and the bank behind.
+
+第二轮后可以换成下面的要求。把回复里的进度复制到已安装技能的**新对话**中，先不上传题库。
+
+```text
+I finished A2 on paper. Leave it unchecked. I won’t have the bank tomorrow.
+Give me a portable checkpoint with the remaining original questions and no solutions.
+```
+
+```text
+A2 我已经在纸上做完了，先不对答案。下次我不带题库。
+给我一段直接能粘贴的进度，带上剩余英文原题。中文辅导，一次一道，不要答案。
+```
+
+<details>
+<summary>Check the restart · 核对续练结果</summary>
+
+The new chat should identify **one** remaining item and show S1 verbatim. It should wait for a response. A2 is complete with unknown correctness. No new question, hint or solution is needed.
+
+In one manual trial, a second agent received the skill and the checkpoint from the first agent, without the bank or the chat history. It returned the following first turn. This is a single example, excluded from the [20-task comparison](../evals/course).
+
+> 本轮剩余 **1 题**（Sampling），完成后本轮结束。
+>
+> **S1 | practice.md | Sampling**
+>
+> A jar is selected uniformly from jars holding 2 and 8 marbles. One marble is drawn uniformly from that jar. Is every individual marble equally likely to be drawn? Justify.
+>
+> 请先独立作答，提交后我再批改和讲解。
+
+上面是一次实际试用的回复。第二个 AI 只拿到技能和第一个 AI 生成的进度，没有看到题库和之前的对话。这次试用不计入历史评测。
+
+新对话只剩 S1。它应原样给出这道英文题并等待作答。A2 只记为已完成，正确性未知。D1 仍在范围外。普通聊天没有安装技能时，可以把进度附在试用页“我的资料”生成的说明后面。
+
+</details>
+
 ## 4. Check a team handoff · 我还要交什么
 
 [group-project-review](../skills/group-project-review/SKILL.md) · [Fictional receipts](../examples/team-handoff.md)

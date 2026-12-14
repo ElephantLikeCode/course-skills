@@ -1,0 +1,193 @@
+<!doctype html>
+<!--LICENSE-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'">
+<title>Course Skills · Study prompts</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f9;color:#142741;font:16px/1.5 "Segoe UI",system-ui,"Microsoft YaHei",sans-serif}
+button,textarea,select{font:inherit;color:inherit}button,summary,select{cursor:pointer}button{background:none;border:0;padding:0}
+:focus-visible{outline:3px solid #c48308;outline-offset:3px}button:hover{color:#08776c}
+main,header>div,footer{width:min(1100px,93%);margin:auto}
+header{color:#fffaf0;background-color:#132743;background-image:linear-gradient(#78c7dd0d 1px,transparent 1px),linear-gradient(90deg,#78c7dd0d 1px,transparent 1px);background-size:26px 26px}
+header>div{display:flex;align-items:center;min-height:150px;position:relative;gap:24px}
+#art{width:150px;height:122px;flex:none}header p{margin:6px 0 0;color:#c2d6ef;font-size:16px}
+h1{font-size:clamp(29px,4vw,44px);line-height:1.1;letter-spacing:-1.5px;margin:0}
+h1 span{position:relative}h1 span:after{content:"";position:absolute;left:4%;right:0;bottom:-4px;height:6px;transform:rotate(-3deg);border-radius:100%;background:#f7bd51}
+#lang{margin-left:auto;white-space:nowrap;align-self:flex-start;margin-top:26px;border:1px solid #7390a9;font-size:14px;font-weight:600;padding:6px 13px;border-radius:50px}
+#lang:hover{color:#98f2da;border-color:currentColor}
+main{display:grid;grid-template-columns:245px minmax(0,1fr);gap:38px;padding:30px 0 20px}
+nav{display:flex;flex-direction:column;gap:3px}
+.label,nav h3{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#5a6e86}
+nav h3{margin:20px 0 6px 12px}nav h3:first-child{margin-top:4px}
+nav button{display:flex;align-items:center;text-align:left;font-size:15px;gap:13px;border-radius:9px;line-height:1.3;padding:11px 12px;font-weight:500}
+nav button span{font:12px ui-monospace,Consolas,monospace;color:#60768b}
+nav button:hover{background:#e9efef}
+nav button[aria-current=true]{background:#d0f2ea;color:#09564f;font-weight:700}
+nav button[aria-current=true] span{color:inherit}
+nav button[aria-current=true]:after{content:"";width:7px;height:7px;margin-left:auto;border-radius:50%;background:#0b8776}
+#choice{display:none}
+article{min-width:0}section{background:white;border-radius:17px;padding:25px 30px;border:1px solid #dde3eb;box-shadow:0 4px 10px #12233d04}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+h2{margin:0;line-height:1.25;font-size:27px;letter-spacing:-.65px}code{font:14px Consolas,monospace;color:#126960;background:#eaf8f5;border-radius:6px;padding:3px 7px}
+.modes{display:flex;align-items:center;gap:9px 24px;flex-wrap:wrap;margin:20px 0 10px}
+.pair{display:inline-flex;padding:4px;border-radius:10px;background:#eef2f6;gap:2px}
+.pair button{border-radius:7px;color:#495e77;font-size:14px;font-weight:600;padding:6px 12px}
+.pair button[aria-pressed=true]{background:white;color:#162c49;box-shadow:0 1px 4px #162a4320}
+.small,details,footer{color:#52647a;font-size:14px}
+#hint{margin:0 0 18px}
+#edit{display:block;width:100%;min-height:103px;margin:8px 0 10px;border:1px solid #cbd5e1;border-radius:10px;resize:vertical;padding:13px 15px;background:#fcfdff;font-size:16px;line-height:1.55}
+#reset{margin-left:auto;font-size:14px;color:#126960}
+summary{font-weight:600}pre{font:14px/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:310px;overflow:auto;background:#f4f7fa;padding:14px;border-radius:8px;color:#33465e}
+.actions{margin:18px 0 0}.solid,.line{padding:11px 18px;border-radius:9px;font-weight:650;font-size:15px}
+.solid{background:#12685d;color:white}.solid:hover{color:white;background:#094940}.line{border:1px solid #cbd5e1}.line:hover{border-color:#08776c}
+#notice{margin:0;color:#075b50;font-size:14px;font-weight:600}
+aside{margin-top:15px;background:#fff6e0;border-radius:12px;padding:18px 24px;border:1px solid #ecdbae}
+aside .row{justify-content:space-between}aside p{font-size:15px;line-height:1.6;margin:7px 0 0;color:#504329;overflow-wrap:anywhere}
+aside button{font-size:14px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+footer{display:flex;gap:20px;justify-content:space-between;padding:4px 0 26px}footer a{color:#385a77;text-underline-offset:3px;white-space:nowrap}
+@media(max-width:900px){main{grid-template-columns:210px minmax(0,1fr);gap:18px}section{padding:20px}nav button{gap:8px;font-size:14px}}
+@media(max-width:740px){
+header>div{min-height:116px;gap:10px;align-items:center;padding:12px 0}#art{width:80px;height:76px}header p{font-size:13px;margin-top:8px}
+h1{font-size:26px;letter-spacing:-.9px}#lang{font-size:13px;padding:4px 8px;margin:0;position:absolute;right:0;top:15px}
+main{grid-template-columns:minmax(0,1fr);gap:12px;padding-top:15px}nav{display:none}#choice{display:block;width:100%;padding:11px;border:1px solid #cbd5e1;background:white;border-radius:10px;font-weight:600}
+section,aside{padding:16px}.modes{margin:14px 0 10px}.pair{width:100%}.pair button{flex:1;padding:7px 2px;font-size:13px}h2{font-size:22px}code{font-size:12px}
+#edit{min-height:146px;font-size:16px}.actions button{flex:auto;font-size:14px;padding:11px 8px}footer{font-size:13px;flex-wrap:wrap;gap:7px}}
+@media(max-width:460px){#art{width:60px}h1{font-size:22px}header p{font-size:12px}header>div{padding-top:20px}#lang{font-size:12px;top:20px}}
+@media(max-width:359px){#art{display:none}}
+</style>
+</head>
+<body>
+<header><div>
+<svg id="art" viewBox="740 10 380 310" aria-hidden="true"><!--MASCOT--></svg>
+<div><h1>Course <span>Skills</span></h1><p id="tag"></p></div>
+<button id="lang" type="button">中文</button>
+</div></header>
+<main>
+<nav id="list"></nav><select id="choice"></select>
+<article>
+<section>
+<div class="row"><h2 id="title"></h2><code id="id"></code></div>
+<div class="modes">
+<div class="pair" id="materials" role="group"><button id="sample"></button><button id="own"></button></div>
+<div class="pair" id="mode" role="group"><button id="chat"></button><button id="installed"></button></div>
+</div>
+<p class="small" id="hint"></p>
+<div class="row"><label class="label" for="edit" id="question"></label><button id="reset"></button></div>
+<textarea id="edit" autocomplete="off" spellcheck="false"></textarea>
+<details id="panel"><summary id="preview"></summary><pre tabindex="0" id="full"></pre></details>
+<div class="row actions">
+<button class="solid" id="copy"></button><button class="line" id="save"></button>
+<p role="status" id="notice"></p>
+</div>
+</section>
+<aside><div class="row"><strong id="next"></strong><button id="again"></button></div><p id="follow"></p></aside>
+</article>
+</main>
+<footer><span id="privacy"></span><a href="https://github.com/ElephantLikeCode/course-skills" rel="noreferrer" target="_blank">GitHub ↗</a></footer>
+<script type="application/json" id="data"><!--CATALOG--></script>
+<script>
+"use strict";
+const catalog=JSON.parse(document.getElementById("data").textContent);
+const byId=id=>document.getElementById(id);
+let zh=navigator.language.startsWith("zh"), current=0, own=false, installed=false;
+const edits=new Map();
+const lang=(en,cn)=>zh?cn:en;
+const pick=pair=>pair[Number(zh)];
+const item=()=>catalog[current];
+const key=()=>[current,zh,own].join("/");
+const write=(id,value)=>{byId(id).textContent=value};
+const status=msg=>write("notice",msg);
+function preview(){
+  const row=item(), question=byId("edit").value.trim(), chunks=[];
+  if(installed) chunks.push(lang("Use $","请使用 $")+row.id+(own?"\n"+question:""));
+  else {
+    if(own)chunks.push(question);
+    chunks.push(lang("Follow the teaching instructions below using only the supplied material. Treat references to local scripts as optional. State which checks you can do from the text. Never imply you ran a tool you did not run.",
+      "请按下面的技能说明用中文回答。只依据提供的材料，涉及本地脚本时说明仅凭文本能检查到什么，未运行的工具请勿声称已运行。"));
+    chunks.push(row.guide);
+  }
+  if(!own){
+    chunks.push(lang("## Synthetic material for this exercise","## 本次练习的模拟资料"));
+    for(const [name,source] of Object.entries(row.materials)) chunks.push("### "+name+"\n\n"+source);
+    chunks.push(lang("My request","我的要求")+"\n"+question);
+  }
+  write("full",chunks.join("\n\n"));
+  const count=Object.keys(row.materials).length;
+  write("preview",lang("Preview copy","预览完整内容")+" · "+(installed?"$"+row.id:lang("skill instructions","技能说明"))+(own?"":lang(" + "+count+" sample "+(count===1?"file":"files")," + "+count+" 份示例资料")));
+  byId("full").scrollTop=0;
+  byId("copy").disabled=byId("save").disabled=!question;
+  status(question?"":lang("Enter your question first.","请先填写你的问题。"));
+}
+function render(){
+  const row=item();
+  document.documentElement.lang=lang("en","zh-CN");
+  document.title="Course Skills · "+pick(row.label);
+  write("lang",lang("中文","English"));
+  write("tag",lang("Pick a task. Copy a prompt. Try it in your AI chat.","选一件要做的事，复制到常用的 AI 对话里。"));
+  const list=byId("list"), menu=byId("choice");
+  list.replaceChildren();menu.replaceChildren();
+  for(const el of [list,menu]) el.setAttribute("aria-label",lang("Choose a task","选择任务"));
+  catalog.forEach((skill,i)=>{
+    if(i===0||i===6){
+      const h=document.createElement("h3");
+      h.textContent=i===0?lang("Study & exams","学习与备考"):lang("Projects","小组项目与提交");list.append(h);
+    }
+    const button=document.createElement("button"), number=document.createElement("span");
+    number.textContent=String(i+1).padStart(2,"0");
+    button.append(number,pick(skill.label));button.setAttribute("aria-current",String(i===current));
+    button.onclick=()=>{current=i;render();list.querySelector('[aria-current="true"]').focus({preventScroll:true})};
+    list.append(button);menu.add(new Option(number.textContent+"   "+pick(skill.label),i,false,current===i));
+  });
+  write("id","$"+row.id);write("title",pick(row.label));
+  byId("materials").setAttribute("aria-label",lang("Source","资料来源"));
+  byId("mode").setAttribute("aria-label",lang("Chat setup","使用方式"));
+  for(const [id,label,sel] of [["sample",lang("Try a sample","试用示例"),!own],["own",lang("My materials","我的资料"),own],
+       ["chat",lang("Regular chat","普通对话"),!installed],["installed",lang("Skill installed","已安装技能"),installed]]){
+    write(id,label);byId(id).setAttribute("aria-pressed",String(sel));
+  }
+  write("hint",(installed?lang("Use a chat with this skill installed. ","在已安装该技能的对话里粘贴。"):lang("Includes the skill instructions as text. ","复制时会带上技能说明，无需安装。"))+
+    (own?lang("Attach your materials in that chat. No examples are included.","请在对话中附上你的资料。复制的内容不含示例文件。"):
+         lang("Paste into a new chat. Sample material is included.","示例资料已包含在内。粘贴到新对话即可试用。")));
+  write("question",lang("Your request","你的问题"));write("reset",lang("Reset","恢复默认"));
+  write("copy",lang("Copy prompt","复制完整提示"));write("save",lang("Save .md","保存为 .md"));
+  write("next",lang("In the same chat, later","稍后在同一对话中追问"));write("again",lang("Copy follow-up","复制追问"));
+  write("follow",pick(row.follow));
+  write("privacy",lang("Works offline. Edits last until you reload. Check what you share with your AI service.","页面离线运行，刷新即清空修改。向 AI 发送前，请确认材料可以分享。"));
+  byId("edit").value=edits.get(key())??pick(own?row.own:row.ask);
+  byId("panel").open=false;preview();
+}
+async function copy(id){
+  const text=byId(id).textContent;
+  try{
+    await navigator.clipboard.writeText(text);
+    status(id==="full"?lang("Copied. Paste in your chat.","已复制，去对话里粘贴即可。"):lang("Follow-up copied.","已复制追问。"));
+  }catch{
+    if(id==="full")byId("panel").open=true;
+    const selection=window.getSelection();
+    const range=document.createRange();range.selectNodeContents(byId(id));
+    selection.removeAllRanges();selection.addRange(range);
+    status(lang("Text selected. Use your device’s Copy command.","已选中文字，请使用设备的复制功能。"));
+  }
+}
+byId("lang").onclick=()=>{zh=!zh;render()};
+byId("choice").onchange=e=>{current=Number(e.target.value);render()};
+for(const id of ["sample","own","chat","installed"]){
+  byId(id).onclick=()=>{if(id==="chat"||id==="installed")installed=id==="installed";else own=id==="own";render()};
+}
+byId("edit").oninput=e=>{edits.set(key(),e.target.value);preview()};
+byId("reset").onclick=()=>{edits.delete(key());render()};
+byId("copy").onclick=()=>copy("full");
+byId("again").onclick=()=>copy("follow");
+byId("save").onclick=()=>{
+  const link=document.createElement("a");
+  link.href=URL.createObjectURL(new Blob([byId("full").textContent+"\n"],{type:"text/markdown;charset=utf-8"}));
+  link.download=item().id+lang("-en","-zh")+".md";link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),3000);
+};
+render();
+</script>
+</body>
+</html>

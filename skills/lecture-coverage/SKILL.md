@@ -1,6 +1,6 @@
 ---
 name: lecture-coverage
-description: Map original lecture slides to study notes, locate missing coverage across multiple handouts, and resume a source-grounded review. Use for course revision, slide-to-note audits, or 复习查漏补缺、按课件续讲.
+description: Audit which slides are covered across study notes, account for skipped pages and track unresolved questions by page. Use for 复习查漏补缺、核对多份讲义、查漏页、按页检查覆盖率. For continuing a lesson or answering a concept question use study-session.
 ---
 
 # Lecture Coverage
@@ -14,9 +14,7 @@ Work in the learner's language. Keep technical terms in the source language alon
 - Cite a short source ID and **1-based PDF page**. Include the printed slide number separately when it differs. Inspect a rendered page for diagrams, equations and handwriting. Mark anything unreadable or unavailable as unresolved.
 - Keep instructor claims, your explanations and independent corrections distinct. Do not treat past practice questions as a promise of exam coverage.
 
-## Fit the session
-
-For a single question, locate the relevant slide, answer it, and stop. For a guided review, group complete ideas together. Explain notation, work through one representative calculation when it helps, then pause at the requested boundary. A question the learner did not ask is no evidence of mastery.
+## Map the evidence
 
 For a handout audit, map each substantive topic to a precise destination such as “quick sheet p2, right column, PCA” or “worked examples §4”. Check the **union** of all permitted handouts. Verify the destination actually explains the topic. A repeated title alone is weak evidence. Record deliberate omissions separately with reasons. A user question can be unresolved even if its page is mapped.
 
@@ -38,8 +36,11 @@ python scripts/pages.py check review.json
     {"source":"Lecture 1","first":1,"last":1,"status":"skip","note":"Title page"},
     {"source":"Lecture 1","first":2,"last":3,"status":"mapped","note":"Guide p2 §3 and Workbook p6"},
     {"source":"Lecture 1","first":4,"last":4,"status":"open","note":"Check the handwritten formula"}
+  ],
+  "questions": [
+    {"source":"Lecture 1","page":2,"question":"Why does the denominator change here?"}
   ]
 }
 ```
 
-Use one disposition per page. Split a span when the destination or status changes. If part of a page is unresolved, use `open` and name the part. Include both destinations in one note if needed. Reconcile source totals after a revised deck. Report gaps and open items before covered counts. Exit 0 means every declared page is mapped or explicitly skipped, 1 means unfinished, 2 means invalid input. Accounting never proves factual completeness. Keep a short resume pointer to the first uncertainty or next requested topic.
+Use one disposition per page. Split a span when the destination or status changes. Use `open` for unverified coverage. If the page is mapped but the learner still has a doubt, keep `mapped` and record the doubt in the optional top-level `questions` list. Use a one-based page and one entry per question. Report these separately, even when every page is accounted for. Include both destinations in one note if needed. Reconcile source totals after a revised deck. Report gaps and open items before covered counts. Exit 0 means every declared page is mapped or explicitly skipped with no pending questions. Exit 1 flags unfinished coverage or questions. Exit 2 indicates invalid input. Accounting never proves factual completeness. Keep a short resume pointer to the first uncertainty or next requested topic.

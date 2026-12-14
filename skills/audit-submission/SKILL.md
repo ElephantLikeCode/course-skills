@@ -14,7 +14,7 @@ Select the supplied brief, later official clarifications, rubric, and the exact 
 ## Reconcile requirements and evidence
 
 1. Split mandatory clauses into independently verifiable items. Keep optional advice separate. Preserve exact constraints such as file names, directory level, word limits, dataset split, metric definition and whether a team or an individual must provide evidence.
-2. For a ZIP or folder, run the local inventory helper from the skill folder. Supply the names that the brief explicitly requires as exact relative paths. Omit the flags when no names are mandated. Never invent a naming rule.
+2. For a ZIP or folder, run the local inventory helper from the skill folder. Use the required paths relative to the package root, with forward slashes and no drive letters. Omit the flags when no names are mandated. Never invent a naming rule.
 
 ```sh
 python scripts/inventory.py submission.zip --require report.pdf --require src/main.py

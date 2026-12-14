@@ -3,7 +3,7 @@ import argparse
 from collections import Counter
 import json
 import os
-from pathlib import Path, PurePosixPath
+from pathlib import Path, PurePosixPath, PureWindowsPath
 import stat
 import sys
 from zipfile import BadZipFile, ZipFile
@@ -41,7 +41,8 @@ def inspect_required(entries, required, listing=False):
     report = {"entries": len(entries), "missing": [], "empty": [], "duplicates": [],
               "unverified": [], "possible_matches": {}}
     for wanted in dict.fromkeys(required):
-        if not wanted.strip() or any(part in ("", ".", "..") for part in wanted.split("/")) or "\\" in wanted:
+        if (not wanted.strip() or PureWindowsPath(wanted).drive or "\\" in wanted
+                or any(part in ("", ".", "..") for part in wanted.split("/"))):
             raise ValueError("Use exact relative paths with / separators.")
         if not counts[wanted]:
             report["missing"].append(wanted)

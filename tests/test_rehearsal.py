@@ -11,13 +11,17 @@ SCRIPT = ROOT / "skills/presentation-coach/scripts/timing.py"
 EXAMPLE = ROOT / "examples/rehearsal.json"
 
 
-def run(plan):
+def run_json(text, encoding="utf-8"):
     with tempfile.TemporaryDirectory() as tmp:
         path = Path(tmp) / "plan.json"
-        path.write_text(json.dumps(plan), encoding="utf-8")
+        path.write_text(text, encoding=encoding)
         job = subprocess.run([sys.executable, str(SCRIPT), str(path)],
                              capture_output=True, encoding="utf-8")
         return job.returncode, json.loads(job.stdout) if job.stdout else None
+
+
+def run(plan):
+    return run_json(json.dumps(plan))
 
 
 class RehearsalTests(unittest.TestCase):
@@ -32,6 +36,22 @@ class RehearsalTests(unittest.TestCase):
         self.assertEqual(report["balance_ms"], -2500)
         self.assertEqual(report["part_ms"]["5.result"], 30000)
         self.assertFalse(report["fits"])
+
+    def test_conflicting_fields_cannot_create_a_false_pass(self):
+        plan = ('{"budget_ms":3000,"required":["A"],"clips":['
+                '{"part":"A","take":"R","start_ms":0,"end_ms":2000}]}')
+        self.assertEqual(run_json(plan)[0], 0)
+        for key, original in (("budget_ms", "1000"), ("required", '["A","B"]'),
+                              ("end_ms", "4000")):
+            with self.subTest(key=key):
+                field = f'"{key}":'
+                conflict = plan.replace(field, f"{field}{original},{field}")
+                self.assertEqual(run_json(conflict), (2, None))
+
+    def test_utf16_plan_from_windows_editor(self):
+        self.plan["clips"][0]["take"] = "第 2 次"
+        self.assertEqual(run_json(json.dumps(self.plan, ensure_ascii=False), "utf-16"),
+                         run(self.plan))
 
     def test_incomplete_even_with_time_left(self):
         self.plan["clips"] = []

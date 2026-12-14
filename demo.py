@@ -35,6 +35,10 @@ def demo(lang):
             pages += "-" + str(task["last"])
         print(f"  {task['source']} / p.{pages}   {status}")
 
+    for question in review["questions"]:
+        label = t("Student question", "仍有疑问")
+        print(f"  {question['source']} / p.{question['page']}   {label}   {question['question']}")
+
     package = EX / "submission.zip"
     print(t("\n02  Does the ZIP match the brief?", "\n02  最终 ZIP 符合作业要求吗？"))
     required = ["report.md", "README.md", "rehearsal.json"]

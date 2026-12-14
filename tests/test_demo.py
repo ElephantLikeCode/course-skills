@@ -21,7 +21,7 @@ class DemoTests(unittest.TestCase):
                                  cwd=ROOT / "tests", env={**os.environ, "PATH": ""},
                                  capture_output=True, encoding="utf-8")
             self.assertEqual(job.returncode, 0, job.stderr)
-            for expected in ("p.5", "p.8", "docs/README.md", "47.5 s / 45 s", "2.5 s", "5.limit"):
+            for expected in ("p.5", "p.8", "p.3", "larger groups", "docs/README.md", "47.5 s / 45 s", "2.5 s", "5.limit"):
                 self.assertIn(expected, job.stdout)
             self.assertIn("超时" if language == "zh" else "Over by", job.stdout)
 

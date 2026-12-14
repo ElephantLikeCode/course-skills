@@ -1,0 +1,126 @@
+"""Build the single-file study prompt picker from tracked, synthetic inputs only."""
+import argparse
+import json
+from pathlib import Path
+from zipfile import ZipFile
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+OUTPUT = ROOT / "Course-Skills.html"
+EXAMPLES = ROOT / "examples"
+
+
+def read(path):
+    return path.read_text(encoding="utf-8").strip()
+
+
+def case(skill, label, source, ask, own, follow):
+    guide = read(ROOT / "skills" / skill / "SKILL.md").split("\n---\n", 1)[1].strip()
+    materials = {}
+    for name in source:
+        if name == "submission.zip":
+            with ZipFile(EXAMPLES / name) as archive:
+                for entry in ("report.md", "docs/README.md", "rehearsal.json"):
+                    materials["submission.zip / " + entry] = archive.read(entry).decode("utf-8").strip()
+        else:
+            materials[name] = read(EXAMPLES / name)
+    return dict(id=skill, label=label, materials=materials, ask=ask, own=own, follow=follow, guide=guide)
+
+
+def catalog():
+    return [
+        case("exam-simulator", ["Practice questions", "刷题与续练"], ["practice.md"],
+             ["Count the unfinished and retry items in scope. Keep the original wording. Ask just the first question and wait for me.",
+              "只练范围内没做的题和需要重练的题。先报题数，保留英文原题，中文辅导。一次只出一道，等我作答。"],
+             ["Use my practice bank and latest progress. Count remaining and retry items. Keep the original wording and wait after each question.",
+              "根据我的题库和最新进度，只练未做和需要重练的题。先报题数，保留原文，中文辅导，一次一道，等我答完。"],
+             ["Pause here. Give me a checkpoint for a new chat with the pending stems, order and statuses. Keep unchecked and assisted attempts separate. No answers.",
+              "先停一下。给我一段下次能直接粘贴的进度，带上剩余原题、顺序和状态。区分未判对错、靠提示完成和独立做对。别附答案。"]),
+        case("study-session", ["Resume a lesson", "接着上次学"], ["lecture.md", "checkpoint.md"],
+             ["Resume at the open question. Explain just that point, then leave a two-line checkpoint. Follow the language preference in my notes.",
+              "按上次进度回答没弄懂的那一个问题。保留英文术语，不往后讲，最后给两行可带走的进度。"],
+             ["Use my notes to address the point I am stuck on. Cite the section and stop before the next idea.",
+              "对照我的材料，只讲我卡住的这一点。标出出处，中文解释，术语保留英文，不往后推进。"],
+             ["Leave a checkpoint with my location, what I did on my own, what remains open and where to start next time.",
+              "给下个对话留一份进度。注明讲到哪、哪些是我自己做出来的、还没弄懂什么、下次从哪里接上。"]),
+        case("math-walkthrough", ["Check a derivation", "推导卡点"], ["orientation.md"],
+             ["Find the first invalid step in my draft. Use the same numbers to compare my method with my partner’s.",
+              "我第一步哪里错了？沿用这组数字，对比同学和我的写法，手算一项验证。"],
+             ["Find the first risky step in my work. Give me one concrete hint using my notation. Let me try again before showing the solution.",
+              "沿用我的符号，定位最先可能出错的一步。只给一个具体提示，先别算出答案。"],
+             ["Check my revised step against the original assumptions. Explain only the first remaining issue.",
+              "按原题的假设核对我改的这一步。如果还有问题，只讲第一处。"]),
+        case("lecture-translator", ["Translate slides", "课件翻译"], ["translation.md"],
+             ["Repair the Chinese translation using the taught version. Align pages by content and flag any uncertain labels.",
+              "按课堂版的顺序修订中文翻译。按内容对齐两版，保留图中标注、手写内容和未辨明之处。"],
+             ["Translate the supplied pages into Chinese. Keep original slide references, formulae and technical terms. Mark any illegible text.",
+              "逐页译成中文，保留英文术语、页码、公式、图片标注和手写修订。看不清的地方标明位置。"],
+             ["Recheck the titles, negations, corrections and figure labels against the source.",
+              "逐项回查标题、否定词、课堂修订和图中标注，列出仍需核实的位置。"]),
+        case("lecture-coverage", ["Find gaps in notes", "复习查漏"], ["review.json"],
+             ["Reconcile the page counts from this log. Separate gaps, unresolved coverage, deliberate skips and learner questions.",
+              "核对记录里的每一页。把没记录、覆盖待核实、主动跳过和我仍有疑问的页面分开说。"],
+             ["Compare my handouts together against the source decks. List unaccounted pages separately from questions I still have.",
+              "合并检查我的多份复习资料，对照原课件逐页查漏。已经收录但我仍没弄懂的问题单独列。"],
+             ["Give me the first thing to verify and the precise source location I need next.",
+              "接下来先核对哪里？请给出资料名、具体位置和需要确认的内容。"]),
+        case("exam-lookup", ["Make a study sheet", "速查表与例题"], ["lecture.md", "checkpoint.md"],
+             ["For my open question make a bilingual study rule, one worked example and a matching lookup entry for home revision.",
+              "围绕我的疑问做一条中英速查规则、一条例题和一个检索入口。用于平时复习。"],
+             ["Organize my notes into a bilingual quick sheet and worked examples. Link them by stable IDs for review.",
+              "把材料整理成中英文速查表和分步例题。每个考点的公式、例题和索引沿用同一个编号。"],
+             ["Check that every index entry leads to the right rule and example without inventing page numbers.",
+              "检查每一条索引能否找到对应的规则和例题。还没排版时不要猜页码。"]),
+        case("group-project-review", ["Check team duties", "小组分工与互评"], ["team-handoff.md"],
+             ["I am A. What do I still owe? Separate confirmed submissions, unverified versions and optional changes.",
+              "我是 A，还需要交什么？区分已确认的回执、没核实的版本和可选建议。"],
+             ["Compare my responsibilities with the team brief and receipts. What is still mine to submit or verify?",
+              "对照小组要求、我负责的部分和已有回执，核查我本人还需要交什么、确认什么。"],
+             ["Make a short private checklist with one owner per action. Leave out peer comments.",
+              "整理成我自己核对用的清单，每项写明由谁确认，不要附上互评原文。"]),
+        case("presentation-coach", ["Time a presentation", "汇报排练"], ["rehearsal.json"],
+             ["Can the selected clips fit the time limit? Keep the introduction and handoff. How much time remains for the other required parts?",
+              "已选片段能按时讲完吗？保留开头和交接，其他必讲内容还剩多少时间？"],
+             ["Review my speaking section against my time limit. Propose the smallest cut that preserves the main result, limitation and handoff.",
+              "核对我负责的部分和时间限制，尽量少改，保留主要结果、限制条件和交接。"],
+             ["What still needs a timed read or the actual recording before I can decide where to cut?",
+              "哪些结论要重新计时或听过录音才能确定？"]),
+        case("audit-submission", ["Review the final ZIP", "提交包核查"], ["brief.md", "submission.zip"],
+             ["Review the complete text listing below against the brief. Which paths and report claims need fixing? Cite the evidence.",
+              "对照作业要求检查下方完整的包内文本清单。哪些文件路径和报告说法需要修改？列出依据。"],
+             ["Review my final ZIP against the latest instructions. Start with submission blockers and cite paths. Leave the originals intact.",
+              "对照最新作业要求检查最终提交包。先列会影响提交的问题，给出证据路径，不改原件。"],
+             ["Give me a checklist for the rebuilt ZIP. Keep unverified claims separate from confirmed errors.",
+              "列出重新打包后要复查的项目，区分已确认的错误和还缺证据的说法。"]),
+        case("paper-reproduce", ["Verify a result", "复现实验"], ["reproduction/report.md", "reproduction/saved.json", "reproduction/fit.py"],
+             ["Inspect Table 1 against the saved result and source. Trace the tiny example by hand. Do not execute code. What does the evidence establish?",
+              "对照旧记录和代码检查表 1。只阅读并手算这份小样例，不要执行代码。哪些结论有证据支持？"],
+             ["Inspect the reported result and the supplied implementation. Explain which claims I can verify without a rerun and what a clean rerun would require.",
+              "先静态核查报告结论和实现。哪些可以直接验证？要从头复现还缺什么？先不要执行。"],
+             ["Which version, split and metric should a fresh result record so it can be compared fairly?",
+              "新结果需要记录哪些版本、数据划分和指标信息才方便核对？"]),
+    ]
+
+
+def render():
+    items = catalog()
+    if sorted(i["id"] for i in items) != sorted(p.parent.name for p in (ROOT / "skills").glob("*/SKILL.md")):
+        raise ValueError("Every published skill needs one starter")
+    # Keep embedded course text inert even when a sample contains an HTML closing tag.
+    data = json.dumps(items, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    banner = read(ROOT / "docs/course-skills.svg")
+    elephant = banner.split("<!-- Reading elephant -->", 1)[1].rsplit("</g>", 1)[0].strip()
+    return (read(HERE / "template.html").replace("<!--MASCOT-->", elephant)
+            .replace("<!--LICENSE-->", "<!--\n" + read(ROOT / "LICENSE") + "\n-->")
+            .replace("<!--CATALOG-->", data) + "\n")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="detect stale examples without changing files")
+    result = render()
+    if parser.parse_args().check:
+        if OUTPUT.read_text(encoding="utf-8") != result:
+            raise SystemExit("Run python tools/starter/build.py to refresh Course-Skills.html")
+    else:
+        OUTPUT.write_bytes(result.encode("utf-8"))

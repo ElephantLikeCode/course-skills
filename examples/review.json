@@ -6,5 +6,8 @@
     {"source":"Lecture A","first":6,"last":7,"status":"mapped","note":"Worked problems p2, §3"},
     {"source":"Lecture A","first":8,"last":8,"status":"open","note":"Check the subscript against the clean original"},
     {"source":"Lecture B","first":1,"last":3,"status":"mapped","note":"Quick sheet p2 and examples p3"}
+  ],
+  "questions": [
+    {"source":"Lecture A","page":3,"question":"Why do larger groups get more weight here?"}
   ]
 }

@@ -24,7 +24,7 @@ If the user wants a video edit, keep originals and inspect the clean cut before 
 
 ## Optional timing check
 
-For measured hard cuts, run `python scripts/timing.py PLAN.json` from this skill's directory. Use a separate plan per allowance. List required parts in delivery order, including any timed transition. Split a slide into named parts to catch a missing caveat. Supply only selected clips in playback order. Each take ID identifies one recording and each interval uses start-inclusive, end-exclusive integer milliseconds on that recording.
+For measured hard cuts, run `python scripts/timing.py PLAN.json` from this skill's directory. Use a separate plan per allowance. List required parts in delivery order, including any timed transition. Split a slide into named parts to catch a missing caveat. Supply only selected clips in playback order. Use each JSON field once. A duplicate time limit or clip endpoint makes the plan ambiguous. Each take ID identifies one recording and each interval uses start-inclusive, end-exclusive integer milliseconds on that recording.
 
 ```json
 {

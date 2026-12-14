@@ -19,6 +19,54 @@ def run_cli(script, *args):
 
 
 class LocalTools(unittest.TestCase):
+    def test_mapped_page_can_have_open_questions(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "review.json"
+            questions = [
+                {"source": "Lecture 1", "page": 2, "question": "为什么要加权？"},
+                {"source": "Lecture 1", "page": 2, "question": "What if the groups are equal?"},
+            ]
+            plan = {
+                "sources": {"Lecture 1": 2},
+                "spans": [{"source": "Lecture 1", "first": 1, "last": 2,
+                           "status": "mapped", "note": "Handout §2"}],
+                "questions": questions,
+            }
+            p.write_text(json.dumps(plan, ensure_ascii=False), encoding="utf-8")
+            code, result = run_cli(PAGES, "check", p)
+            self.assertEqual(code, 1)
+            self.assertEqual(result["pages"], 2)
+            self.assertEqual(result["counts"], {"mapped": 2, "open": 0, "skip": 0, "gap": 0})
+            self.assertEqual(result["unresolved"], [])
+            self.assertEqual(result["questions"], questions)
+
+            plan["questions"] = []
+            p.write_text(json.dumps(plan), encoding="utf-8")
+            self.assertEqual(run_cli(PAGES, "check", p)[0], 0)
+
+    def test_questions_need_a_valid_source_page_and_text(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "review.json"
+            row = {"source": "A", "page": 1, "question": "Why?"}
+            for questions in (None, row, [None], [dict(row, source="B")],
+                              [dict(row, page=0)], [dict(row, page=True)],
+                              [dict(row, page=2)], [dict(row, question="  ")]):
+                with self.subTest(questions=questions):
+                    plan = {"sources": {"A": 1}, "spans": [], "questions": questions}
+                    p.write_text(json.dumps(plan), encoding="utf-8")
+                    self.assertEqual(run_cli(PAGES, "check", p), (2, None))
+
+    def test_utf16_review_from_windows_editor(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "review.json"
+            plan = {"sources": {"第 3 讲": 3}, "spans": []}
+            p.write_text(json.dumps(plan, ensure_ascii=False), encoding="utf-16")
+            code, report = run_cli(PAGES, "check", p)
+            self.assertEqual(code, 1)
+            self.assertEqual(report["unresolved"][0]["source"], "第 3 讲")
+            self.assertEqual(report["counts"]["gap"], 3)
+            self.assertEqual(report["questions"], [])
+
     def test_review_cannot_hide_unknown_pages(self):
         code, result = run_cli(PAGES, "check", ROOT / "examples/review.json")
         self.assertEqual(code, 1)
@@ -72,6 +120,12 @@ class LocalTools(unittest.TestCase):
             self.assertEqual(run_cli(PACKAGE,d,"--require","Notes.txt")[0],0)
             self.assertEqual(run_cli(PACKAGE,p)[0],2)
             self.assertEqual(run_cli(PACKAGE,d,"--require","../x")[0],2)
+
+    def test_required_paths_cannot_include_a_windows_drive(self):
+        with tempfile.TemporaryDirectory() as d:
+            for name in ("C:/report.pdf", "D:report.pdf"):
+                with self.subTest(name=name):
+                    self.assertEqual(run_cli(PACKAGE, d, "--require", name), (2, None))
 
 
 if __name__ == "__main__":
