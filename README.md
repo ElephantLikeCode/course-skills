@@ -15,7 +15,7 @@
 <details>
 <summary><strong>Preview the offline picker</strong> · English and 简体中文</summary>
 
-[![Choose a study task, edit a prompt and copy it with the sample files.](./docs/starter.png)](./Course-Skills.html)
+[![Choose a study task, edit a prompt and copy it with the sample files.](./docs/starter.png)](https://github.com/ElephantLikeCode/course-skills/releases/latest/download/Course-Skills.html)
 
 </details>
 
@@ -83,7 +83,7 @@ questions in order. No hints or answers.
 
 Start a fresh chat with the skill available and paste the checkpoint. **S1 should be next.** A2 stays complete with correctness unknown. [Try the restart with the full bank](./docs/practice-cases.md#continue-in-a-fresh-chat).
 
-**Using a course folder?** A file-aware agent can keep one `study-progress.md` per course when you ask it to save. It tracks the next lecture section, the next exercise part and points to check against your study sheet. In the [offline picker](./Course-Skills.html), select **My materials → Skill installed** for a local save prompt. [Try it in two chats](./docs/walkthrough.md#one-course-two-chats).
+**Using a course folder?** A file-aware agent can keep one `study-progress.md` per course when you ask it to save. It tracks the next lecture section, the next exercise part and points to check against your study sheet. In the [offline picker](https://github.com/ElephantLikeCode/course-skills/releases/latest/download/Course-Skills.html), select **My materials → Skill installed** for a local save prompt. [Try it in two chats](./docs/walkthrough.md#one-course-two-chats).
 
 <details>
 <summary><strong>Use your own materials</strong> · How the offline page works</summary>
@@ -102,7 +102,7 @@ npx skills add ElephantLikeCode/course-skills --list
 npx skills add ElephantLikeCode/course-skills --skill '*' -a codex
 ```
 
-You can also copy any folder from [skills](./skills) into your [Codex skills directory](https://learn.chatgpt.com/docs/build-skills). Each folder includes its own helper scripts where needed. Examples and the demo live in the repository.
+**Manual install** · Download [course-skills.zip](https://github.com/ElephantLikeCode/course-skills/releases/latest/download/course-skills.zip) and unzip it. From `course-skills/skills/`, copy the entire folder you want (for example, `exam-simulator/`) into your [Codex skills directory](https://learn.chatgpt.com/docs/build-skills). Keep any helper scripts with the skill. The [examples](./examples) and demo are in the repository.
 
 To try a skill without installing it, open the cloned folder in a file-aware agent and ask it to read the relevant `skills/<name>/SKILL.md` before working from the example.
 

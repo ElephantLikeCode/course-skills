@@ -4,7 +4,7 @@
 
 All examples are synthetic. Open the repository root in an agent that can read local files. Use each named skill if installed, or give the agent the path to its `SKILL.md`. For a quick test without a model, run `python demo.py` or `python demo.py --lang zh`. The script checks the fixtures in exercises 3 and 4, including the presentation timing in the submission. The teaching and indexing examples need an agent.
 
-从仓库根目录开始，以下每个示例任选一种语言。若没有安装技能，先让能读文件的 AI 打开对应的 `SKILL.md`。也可以下载[单文件试用页](../Course-Skills.html)，从里面选择相同的练习。
+从仓库根目录开始，以下每个示例任选一种语言。若没有安装技能，先让能读文件的 AI 打开对应的 `SKILL.md`。也可以下载[单文件试用页](https://github.com/ElephantLikeCode/course-skills/releases/latest/download/Course-Skills.html)，从里面选择相同的练习。
 
 ## 1. Return to one question · 接着上次学
 

@@ -15,7 +15,7 @@
 <details>
 <summary><strong>预览离线试用页</strong>　可切换中英文</summary>
 
-[![选择技能、修改问题，再复制带示例的提示。](./docs/starter-zh.png)](./Course-Skills.html)
+[![选择技能、修改问题，再复制带示例的提示。](./docs/starter-zh.png)](https://github.com/ElephantLikeCode/course-skills/releases/latest/download/Course-Skills.html)
 
 </details>
 
@@ -83,7 +83,7 @@ A2 我已经在纸上做完了，先不对答案。今天就停在这里。
 
 把进度粘贴到已安装技能的新对话里，**应该只剩 S1**。A2 记为已完成，正确性未知。[用完整题库试一次续练](./docs/practice-cases.md#continue-in-a-fresh-chat)。
 
-**在本地课程文件夹里学习？** 可以让能读写文件的 AI 按你的要求把进度存进本课的 `study-progress.md`。讲到哪一节、卡在哪一小问、哪些问题等学完再核对，分开记录。[试用页](./Course-Skills.html)选择「我的资料 → 已安装技能」，在刷题或续学的追问菜单中可以复制保存指令。[试一次双窗口续学](./docs/walkthrough.md#one-course-two-chats)。
+**在本地课程文件夹里学习？** 可以让能读写文件的 AI 按你的要求把进度存进本课的 `study-progress.md`。讲到哪一节、卡在哪一小问、哪些问题等学完再核对，分开记录。[试用页](https://github.com/ElephantLikeCode/course-skills/releases/latest/download/Course-Skills.html)选择「我的资料 → 已安装技能」，在刷题或续学的追问菜单中可以复制保存指令。[试一次双窗口续学](./docs/walkthrough.md#one-course-two-chats)。
 
 <details>
 <summary><strong>换成你自己的资料</strong>　试用页的两种用法</summary>
@@ -102,7 +102,7 @@ npx skills add ElephantLikeCode/course-skills --list
 npx skills add ElephantLikeCode/course-skills --skill '*' -a codex
 ```
 
-也可以按 [Codex 技能指南](https://learn.chatgpt.com/docs/build-skills)把 [skills](./skills) 里需要的文件夹复制到个人技能目录。技能自带所需脚本，演示和样例保存在仓库中。
+**手动安装**　下载并解压 [course-skills.zip](https://github.com/ElephantLikeCode/course-skills/releases/latest/download/course-skills.zip)。打开 `course-skills/skills/`，把需要的整个文件夹（如 `exam-simulator/`）复制到 [Codex 技能目录](https://learn.chatgpt.com/docs/build-skills)，保留其中的配套脚本。演示和[样例](./examples)在仓库中。
 
 想先试用，可以用能读文件的 AI 客户端打开克隆后的目录，让它先读对应技能的 `skills/<名称>/SKILL.md`，再处理样例。
 
