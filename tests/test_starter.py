@@ -1,6 +1,7 @@
 """Check the downloadable page against live skill files and synthetic examples."""
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -21,6 +22,24 @@ class StarterTests(unittest.TestCase):
     def test_download_matches_sources(self):
         subprocess.run([sys.executable, str(ROOT / "tools/starter/build.py"), "--check"],
                        cwd=ROOT / "tests", check=True)
+
+    def test_installed_skill_names_match_picker(self):
+        # The picker builds $name from the catalog ID. A renamed skill must
+        # still be callable from both the copied text and the agent shortcut.
+        for item in read_catalog():
+            name = item["id"]
+            with self.subTest(skill=name):
+                self.assertRegex(name, r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+                folder = ROOT / "skills" / name
+                guide = (folder / "SKILL.md").read_text(encoding="utf-8")
+                header = guide.split("\n---\n", 1)[0]
+                names = re.findall(r"^name:[ \t]*(.+)$", header, re.MULTILINE)
+                self.assertEqual([n.strip().strip("'\"") for n in names], [name])
+
+                agent = (folder / "agents/openai.yaml").read_text(encoding="utf-8")
+                prompts = re.findall(r"^[ \t]+default_prompt:[ \t]*(.+)$", agent, re.MULTILINE)
+                self.assertEqual(len(prompts), 1)
+                self.assertEqual(re.findall(r"\$([\w-]+)", prompts[0]), [name])
 
     def test_each_skill_has_a_usable_bilingual_case(self):
         rows = read_catalog()
