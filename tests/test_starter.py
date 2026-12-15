@@ -1,8 +1,10 @@
 """Check the downloadable page against live skill files and synthetic examples."""
 import json
 from pathlib import Path
+import shutil
 import subprocess
 import sys
+import tempfile
 import unittest
 from zipfile import ZipFile
 
@@ -29,6 +31,11 @@ class StarterTests(unittest.TestCase):
                 for key in ("label", "own", "ask", "follow"):
                     en, zh = item[key]
                     self.assertTrue(en.strip() and zh.strip() and en != zh)
+                if item["options"]:
+                    self.assertIn(item["follow"], [o["text"] for o in item["options"] if not o.get("local")])
+                    for option in item["options"]:
+                        for en, zh in (option["label"], option["text"]):
+                            self.assertTrue(en.strip() and zh.strip() and en != zh)
                 guide = skills[item["id"]].read_text(encoding="utf-8").split("\n---\n", 1)[1]
                 self.assertEqual(item["guide"], guide.strip())
                 self.assertTrue(item["materials"])
@@ -38,6 +45,27 @@ class StarterTests(unittest.TestCase):
                         path = (ROOT / "examples" / name).resolve()
                         self.assertTrue(path.is_relative_to((ROOT / "examples").resolve()))
                         self.assertEqual(text, path.read_text(encoding="utf-8").strip())
+
+    def test_course_notes_stay_out_of_the_download(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            inputs = {"LICENSE", "docs/course-skills.svg", "tools/starter/build.py",
+                      "tools/starter/template.html"}
+            for item in read_catalog():
+                inputs.update("examples/" + name.split(" / ")[0] for name in item["materials"])
+            for name in inputs:
+                (root / name).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(ROOT / name, root / name)
+            for skill in (ROOT / "skills").glob("*/SKILL.md"):
+                target = root / skill.relative_to(ROOT)
+                target.parent.mkdir(parents=True)
+                shutil.copyfile(skill, target)
+            for folder in (root, root / "examples"):
+                (folder / "study-progress.md").write_text("Private revision notes", encoding="utf-8")
+            subprocess.run([sys.executable, str(root / "tools/starter/build.py")],
+                           cwd=root, check=True)
+            self.assertEqual((root / "Course-Skills.html").read_text(encoding="utf-8"),
+                             (ROOT / "Course-Skills.html").read_text(encoding="utf-8"))
 
     def test_submission_preview_lists_exact_archive(self):
         row = next(x for x in read_catalog() if x["id"] == "audit-submission")

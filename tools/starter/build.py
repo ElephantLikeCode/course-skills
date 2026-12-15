@@ -14,6 +14,49 @@ def read(path):
     return path.read_text(encoding="utf-8").strip()
 
 
+def followups(skill, default):
+    # Each option is a message a learner can send after the first turn.
+    options = {
+        "exam-simulator": [
+            dict(label=["Clarify the question", "只解释题干"],
+                 text=["I’m stuck on the wording of this part. What am I being asked to find? Explain the key words and stop before giving a method or answer.",
+                       "我没读懂的是这一小问的题干。把关键词、已知条件和它要我求什么讲清楚，先别给思路或答案。"]),
+            dict(label=["Check one step", "只核对这一步"],
+                 text=["Check only the step I just wrote. If it is wrong, give me one hint. Leave the rest for me.",
+                       "跟着我的思路，只核对刚才这一步。错了就给一个提示，后面留给我自己算。"]),
+            dict(label=["Separate the answer key", "剩题和详解分开"],
+                 text=["Give me the unfinished parts and retries only. Keep their original wording and shared givens. Put worked answers in a separate section using the same IDs.",
+                       "只整理没做完的小问和要重练的题，保留原题和共用条件。题目单独放，答案和步骤另放一份，编号对应。"]),
+            dict(label=["Checkpoint for chat", "留一份可粘贴的进度"], text=default),
+            dict(label=["Ask to save progress", "请 AI 保存到本课目录"],
+                 text=["Pause here. Save my practice progress in the current course folder, using my existing note or study-progress.md. Include the last checked part, the next original question ID and any retries. Preserve my lesson position and points for the study sheet. If you cannot write locally, give me a note to copy.",
+                       "先停一下。请把刷题进度保存到本课目录已有的进度文件，没有就用 study-progress.md。记到具体小问，分清核对过、只问题意和需要重练。保留讲课位置和提纲待补项。不能写文件就给我可复制的文字。"], local=True),
+        ],
+        "study-session": [
+            dict(label=["Pick up the lesson", "接着往下讲"],
+                 text=["Go back to where we paused before my side question. Cover the next complete idea in the same edition, then wait for me.",
+                       "回到刚才插问前停下的地方，沿用那份课件，按内容讲完下一个完整概念就停。"]),
+            dict(label=["Keep this for later", "先记着，学完再补"],
+                 text=["Keep the point I just asked about on a list for the end of this chapter. Note the source and what needs checking. Leave the study sheet unchanged for now.",
+                       "刚才我卡住的这点先记在对话里，带上出处。等这一章学完，再核对是否需要补进提纲。现在不改文件。"]),
+            dict(label=["Checkpoint for chat", "留一份可粘贴的进度"], text=default),
+            dict(label=["Ask to save progress", "请 AI 保存到本课目录"],
+                 text=["Save my place in the current course folder, using my existing progress note or study-progress.md. Record the next section, what I did independently and what I want to add to my notes later. Preserve my practice progress. If local saving is unavailable, give me a note to copy.",
+                       "请在本课目录保存进度，沿用我原来的进度文件，没有就用 study-progress.md。写清下次从哪段讲、哪些是我自己做过的、哪些是之后要核对的提纲问题。保留刷题进度。不能写文件就给我可复制的文字。"], local=True),
+        ],
+        "exam-lookup": [
+            dict(label=["Locate past questions", "追问的内容写在哪了"],
+                 text=["Check my earlier questions against the actual sheet. Where is each one covered? Distinguish a formula from the explanation I asked for. Only check, no edits.",
+                       "我之前问的那几处，提纲里到底写了没？逐条给具体位置。只有公式、没写我问的原因要单列。现在只查，不改文件。"]),
+            dict(label=["Review gaps only", "临考只看漏项"],
+                 text=["I have very little time. Compare the supplied material with my sheet and explain only the points I cannot look up or have flagged as confusing. Keep the original terms.",
+                       "时间不多了。对照原材料和提纲，只讲我标过没懂或在提纲里查不到的地方，保留原文术语。"]),
+            dict(label=["Check the index", "核对索引"], text=default),
+        ],
+    }
+    return options.get(skill, [])
+
+
 def case(skill, label, source, ask, own, follow):
     guide = read(ROOT / "skills" / skill / "SKILL.md").split("\n---\n", 1)[1].strip()
     materials = {}
@@ -24,7 +67,8 @@ def case(skill, label, source, ask, own, follow):
                     materials["submission.zip / " + entry] = archive.read(entry).decode("utf-8").strip()
         else:
             materials[name] = read(EXAMPLES / name)
-    return dict(id=skill, label=label, materials=materials, ask=ask, own=own, follow=follow, guide=guide)
+    return dict(id=skill, label=label, materials=materials, ask=ask, own=own, follow=follow,
+                options=followups(skill, follow), guide=guide)
 
 
 def catalog():
@@ -41,8 +85,8 @@ def catalog():
               "按上次进度回答没弄懂的那一个问题。保留英文术语，不往后讲，最后给两行可带走的进度。"],
              ["Use my notes to address the point I am stuck on. Cite the section and stop before the next idea.",
               "对照我的材料，只讲我卡住的这一点。标出出处，中文解释，术语保留英文，不往后推进。"],
-             ["Leave a checkpoint with my location, what I did on my own, what remains open and where to start next time.",
-              "给下个对话留一份进度。注明讲到哪、哪些是我自己做出来的、还没弄懂什么、下次从哪里接上。"]),
+             ["Leave me a checkpoint I can paste into another chat with my place, independent work, questions to revisit and next section.",
+              "给下个对话留一份进度。分开写下一段从哪讲、哪些是我自己做的，以及学完后要核对哪些问题。"]),
         case("math-walkthrough", ["Check a derivation", "推导卡点"], ["orientation.md"],
              ["Find the first invalid step in my draft. Use the same numbers to compare my method with my partner’s.",
               "我第一步哪里错了？沿用这组数字，对比同学和我的写法，手算一项验证。"],

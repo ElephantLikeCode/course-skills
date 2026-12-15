@@ -83,6 +83,8 @@ questions in order. No hints or answers.
 
 Start a fresh chat with the skill available and paste the checkpoint. **S1 should be next.** A2 stays complete with correctness unknown. [Try the restart with the full bank](./docs/practice-cases.md#continue-in-a-fresh-chat).
 
+**Using a course folder?** A file-aware agent can keep one `study-progress.md` per course when you ask it to save. It tracks the next lecture section, the next exercise part and points to check against your study sheet. In the [offline picker](./Course-Skills.html), select **My materials → Skill installed** for a local save prompt. [Try it in two chats](./docs/walkthrough.md#one-course-two-chats).
+
 <details>
 <summary><strong>Use your own materials</strong> · How the offline page works</summary>
 
@@ -166,7 +168,7 @@ Cite the files inside the ZIP and leave them unchanged.
 | --- | --- | --- |
 | 20 tasks in English and Chinese across 10 skills | **59/60** replies met all checks with a specified skill, **43/60** without. More passes on 8 prompts, ties on 12. | [Retained replies, criteria and limitations](./evals/course) |
 | Original drill, one English prompt | Both groups withheld the answer in 3/3 runs. Only the skill group kept the original wording in all three. | [Six first replies](./evals) |
-| Local helper scripts and examples | 27 Python tests covering the offline page, local scripts, synthetic PDFs and a clean model refit | [Test suite](./tests) |
+| Local helper scripts and examples | 28 Python tests covering the offline page, local scripts, synthetic PDFs and a clean model refit | [Test suite](./tests) |
 
 The comparison uses saved replies from an earlier version of the ten skills. It predates the new handoff instructions and the offline prompt picker. Most of the difference came from four tasks involving counts, IDs and skipped pages. These are repeated, text-only trials with AI grading. We have not measured automatic skill selection, student learning or time saved. The [math hint retests](./evals/course#math-hints) are separate from this comparison.
 

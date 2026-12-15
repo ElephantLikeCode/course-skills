@@ -46,6 +46,8 @@ summary{font-weight:600}pre{font:14px/1.6 ui-monospace,Consolas,monospace;white-
 #notice{margin:0;color:#075b50;font-size:14px;font-weight:600}
 aside{margin-top:15px;background:#fff6e0;border-radius:12px;padding:18px 24px;border:1px solid #ecdbae}
 aside .row{justify-content:space-between}aside p{font-size:15px;line-height:1.6;margin:7px 0 0;color:#504329;overflow-wrap:anywhere}
+#action{max-width:100%;padding:6px 9px;background:#fffdf7;border:1px solid #d5bc85;border-radius:8px;color:#4e3a1e;font-size:14px}
+@media(max-width:560px){#action{order:3;width:100%}}
 aside button{font-size:14px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
 footer{display:flex;gap:20px;justify-content:space-between;padding:4px 0 26px}footer a{color:#385a77;text-underline-offset:3px;white-space:nowrap}
 @media(max-width:900px){main{grid-template-columns:210px minmax(0,1fr);gap:18px}section{padding:20px}nav button{gap:8px;font-size:14px}}
@@ -83,7 +85,7 @@ section,aside{padding:16px}.modes{margin:14px 0 10px}.pair{width:100%}.pair butt
 <p role="status" id="notice"></p>
 </div>
 </section>
-<aside><div class="row"><strong id="next"></strong><button id="again"></button></div><p id="follow"></p></aside>
+<aside><div class="row"><strong id="next"></strong><select id="action" aria-labelledby="next" hidden></select><button id="again"></button></div><p id="follow"></p></aside>
 </article>
 </main>
 <footer><span id="privacy"></span><a href="https://github.com/ElephantLikeCode/course-skills" rel="noreferrer" target="_blank">GitHub ↗</a></footer>
@@ -121,6 +123,16 @@ function preview(){
   byId("copy").disabled=byId("save").disabled=!question;
   status(question?"":lang("Enter your question first.","请先填写你的问题。"));
 }
+function followups(row){
+  const menu=byId("action");
+  const choices=row.options.filter(o=>!o.local || (own && installed));
+  menu.replaceChildren();
+  menu.hidden=!choices.length;
+  if(!choices.length){write("follow",pick(row.follow));return}
+  for(const option of choices) menu.add(new Option(pick(option.label)));
+  menu.onchange=()=>{write("follow",pick(choices[menu.selectedIndex].text));status("")};
+  menu.onchange();
+}
 function render(){
   const row=item();
   document.documentElement.lang=lang("en","zh-CN");
@@ -153,8 +165,8 @@ function render(){
          lang("Paste into a new chat. Sample material is included.","示例资料已包含在内。粘贴到新对话即可试用。")));
   write("question",lang("Your request","你的问题"));write("reset",lang("Reset","恢复默认"));
   write("copy",lang("Copy prompt","复制完整提示"));write("save",lang("Save .md","保存为 .md"));
-  write("next",lang("In the same chat, later","稍后在同一对话中追问"));write("again",lang("Copy follow-up","复制追问"));
-  write("follow",pick(row.follow));
+  write("next",lang("Follow up in the same chat","在同一对话中追问"));write("again",lang("Copy follow-up","复制追问"));
+  followups(row);
   write("privacy",lang("Works offline. Edits last until you reload. Check what you share with your AI service.","页面离线运行，刷新即清空修改。向 AI 发送前，请确认材料可以分享。"));
   byId("edit").value=edits.get(key())??pick(own?row.own:row.ask);
   byId("panel").open=false;preview();

@@ -86,3 +86,33 @@ python skills/presentation-coach/scripts/timing.py examples/rehearsal.json
 ```
 
 The standalone [edit plan](../examples/rehearsal.json) is a copy of the one in the ZIP. `demo.py` reads the archived plan. These two individual commands and the ledger check above each exit with code 1 to signal findings. The combined demo prints the findings and exits successfully. Use the recording to verify what was actually said.
+
+## One course, two chats
+
+**在两个对话里分别讲课和刷题。** Use a private scratch folder containing copies of [the lecture](../examples/lecture.md) and [the practice bank](../examples/practice.md). Open that folder with a file-aware agent. Use one language per turn. If you already keep a progress note, name it in the request.
+
+先把[讲义](../examples/lecture.md)和[题库](../examples/practice.md)复制到同一个练习目录。让 AI 打开这个目录。下面每一步任选一种语言。已经有进度文件时，直接告诉 AI 文件名即可。
+
+**1 · Lesson / 讲课**
+
+> Use $study-session. I've seen the demonstration through §2 of lecture.md. Before we go on, why does group size matter? Save my place in this folder. Later I want to check if my sheet explains the difference between choosing a group and choosing an observation. Leave the sheet alone for now.
+
+> 用 $study-session。lecture.md 的 §2 我看过演示了，回头问一句，组里有多少人为什么会有影响？先把进度存到这门课目录。选一组和选一个观测值的区别先记着，学完再查提纲，先别改。
+
+**2 · New chat, same course / 另开对话练题**
+
+> Use $exam-simulator with practice.md. I finished A2 on paper and haven't checked it. Save my practice progress in this course folder. Keep the original questions and give me just one at a time when I return.
+
+> 用 $exam-simulator 看 practice.md。A2 我在纸上做完了，还没核对。把刷题进度也存在本课目录。下次保留英文原题，一次一道。
+
+**3 · Reopen the folder / 换个对话接着学**
+
+| Ask / 你可以说 | Check / 应该看到 |
+| --- | --- |
+| `$study-session` Continue the lesson. / 接着讲课。 | §3 on changing the sampling rule. Watching §2 alone leaves independent work untested. / 接着讲 §3，§2 只看过演示。 |
+| `$exam-simulator` Resume my drill. / 接着刷题。 | S1 alone, no answer. A2 remains unchecked. / 只出 S1。A2 仍是未核对。 |
+| `$exam-lookup` Did that point make it into my sheet? / 之前的问题写进提纲了吗？ | No sheet was supplied, so coverage is unverified. With a sheet, look for a precise location or the missing distinction. / 这里只有待核对记录，没提供提纲时不能断言已写。 |
+
+The shared note is optional. Save in one chat before resuming in another. The page only copies instructions. In a text-only chat, paste the handoff and attach any referenced material again. Keep personal notes out of public repositories.
+
+进度文件按需保存。等一个窗口保存完，再到另一个窗口读取。网页只负责复制指令。普通对话可以粘贴进度，并补上需要的材料。个人记录请留在私有目录。

@@ -16,22 +16,22 @@ Build practice from the learner's materials and confirmed scope. Treat generated
 
 ## Run the requested mode
 
-**Drill.** Present one question with a stable ID and source label. Quote the selected original stem verbatim, including units and subparts, unless the learner requested an adaptation. Stop for an attempt. Avoid answer hints through titles, response examples, worked substitutions, future questions or the checkpoint. If asked to unpack the stem, clarify the vocabulary, givens and target without solving it. If the learner asks for a full solution, give it without requiring a guess.
+**Drill.** When asked to prepare silently for later questions, confirm readiness and wait. Otherwise present one question with a stable ID and source label. Quote the selected original stem verbatim, including units and subparts, unless the learner requested an adaptation. Stop for an attempt. Avoid answer hints through titles, response examples, worked substitutions, future questions or the checkpoint. When the learner says “题干读不懂”, explain the wording, givens and requested output for that part only. A vocabulary question leaves the part pending. If the learner asks for a full solution, give it without requiring a guess.
 
 **Review.** Compare an attempt with the rubric or a checked solution. Identify the first mistaken step, preserve correct reasoning and explain the repair. Distinguish an assisted solution from an independent success. Use one changed condition to retest a persistent misconception. Move on when the learner asks to continue. If the official answer appears inconsistent, surface the discrepancy and verify before marking.
 
-**Packet.** For a mock paper, follow the supplied structure. For remaining practice, exclude completed work unless the learner asks for a retry. Keep question text and source labels in one artifact and answers **with** explanations in another. Match IDs and order exactly. Keep solutions, answer cues and solution-bearing filenames out of the question artifact. Use separately titled sections if the delivery medium is chat and the user wants both now. If the user asks for questions only, withhold all answers.
+**Packet.** For a mock paper, follow the supplied structure. For remaining practice, exclude completed work unless the learner asks for a retry. Preserve shared givens for a pending subpart without exposing earlier solutions. Keep question text and source labels in one artifact and answers **with** explanations in another. Match IDs and order exactly. Keep solutions, answer cues and solution-bearing filenames out of the question artifact. Use separately titled sections if the delivery medium is chat and the user wants both now. If the user asks for questions only, withhold all answers.
 
 ## Preserve progress
 
-When pausing, offer a handoff the learner can paste into a new chat. Include the source and edition, scope, current item, status by ID, remaining order, relevant preferences and any unresolved terms. Keep answers and hints out of the handoff. If the learner asks for a portable copy, include the remaining original stems when permitted, or say which bank to attach. Write a file only when requested.
-
-Example of a compact handoff for a synthetic bank:
+On pause, offer a short handoff with source and edition, scope, status by ID, pending order and preferences. Track an unfinished subpart under its original label. Keep clues and answers out. For a portable copy, include remaining original stems and shared givens when permitted, or say what to attach.
 
 ```text
-Week 3 · bank v2 · sections 1–2 only · keep original wording
-K1 correct without help · K2 marked done, unchecked · K3 needs retry after a hint
-Queue  K4 (required, not started), then K3 · next K4 · wait for my answer
+Algebra practice, spring set · original English, coach in Chinese · one at a time
+K7(i) checked correct independently · K7(ii) wording clarified, still pending
+Next K7(ii), then J2 (retry after help) · J3 marked done, unchecked
 ```
 
-On resume, match the bank and actual stems before merging statuses. A newer explicit update overrides an older status for the same item. If an ID was reused for a different question, do not carry its old completion across. Preserve valid pending order and recompute the remaining count after scope changes. Keep a question pending after a vocabulary clarification. A request to skip for now defers it without marking it complete. A learner can mark an item done without a checked answer. Exclude it from unfinished work but leave correctness unknown. Count an assisted attempt as a retry when requested. If the queue is empty, say so and stop. If the next stem is unavailable, ask for just that question or its source.
+On resume, use the latest explicit correction. Match the bank and stems before reusing IDs. Never transfer completion to a different question that reused an ID. A temporary skip defers an item. Self-reported completion removes it from unfinished work but does not establish correctness. Preserve mandatory order and recalculate the remaining count after scope changes. If nothing remains, stop. If the next question is unavailable, ask for just that source.
+
+In a course folder, use the designated note or look for `study-progress.md` there when resuming. Only save to disk on request. Reuse the note or create it in the chosen course folder. Reread it immediately before updating just the practice record. Preserve the lecture position and deferred questions, then check the result. If the course cannot be matched or writing is unavailable, return a copyable handoff instead.

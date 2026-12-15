@@ -1,11 +1,17 @@
 ---
 name: exam-lookup
-description: Build a printable quick reference, worked examples and a bilingual lookup index from course notes and unresolved questions. Use for formula sheets, 期末速查表、双语考点索引、分步推导手册 or print layout requests. For an audit of existing slide coverage alone, use lecture-coverage.
+description: Create or check a quick sheet, worked examples and bilingual index. Use for 期末速查表、双语索引、分步例题、之前的疑问补进提纲了吗、具体在哪页 or print layout requests. For an audit of existing slide coverage alone, use lecture-coverage.
 ---
 
 # Exam Lookup
 
 Design for a learner who remembers a question or a symbol but has forgotten the chapter. Work in their preferred language. Use the supplied lectures, notes and questions. If only a page inventory is available, ask for the relevant content before drafting explanations.
+
+## Check earlier questions
+
+When asked “之前问的写进去了吗？”, start with the learner's list, a supplied checkpoint or the designated course note (by default `study-progress.md` in the selected course folder). Use only matching course records. For a lookup, check the current handout and report the location or gap first. A note to add something later does not prove it was added.
+
+Check each point against the exact doubt. A formula may be present while the reason it works is missing. Distinguish an explicit explanation from something the learner could infer. Cite the actual sheet ID, heading or verified page. If the handout is unavailable, leave coverage unverified. A lookup alone makes no edits. When asked to fill gaps, keep the short cue in the quick sheet and put long reasoning in the worked examples. Recheck changed locations before marking anything complete.
 
 ## Set the constraints
 
