@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a>　·　<strong>简体中文</strong>　·　<a href="#先试一个技能">快速开始</a>　·　<a href="#技能清单">10 个技能</a>　·　<a href="./evals/course/README.md#中文说明">效果评测</a>　·　<a href="./LICENSE">MIT</a>
+  <a href="./README.md">English</a>　·　<strong>简体中文</strong>　·　<a href="#先试一个技能">快速开始</a>　·　<a href="#技能清单">10 个技能</a>　·　<a href="./evals/course/README.md#中文说明">效果评测</a>　·　<a href="https://github.com/ElephantLikeCode/course-skills/releases/latest">最新版本</a>　·　<a href="./LICENSE">MIT</a>
 </p>
 
 **拿自己的课件和题库，一次练一道。** 卡住时只要一个提示。今天学到一半，明天换个对话也能接着练，做过的题不用重来。
 
 ## 先试一个技能
 
-**[下载中英文试用页](./Course-Skills.html)**　打开链接后点击 GitHub 的 **Download raw file**，用浏览器打开保存的 HTML。选「试用示例」和「普通对话」，点「复制完整提示」，粘贴到常用的 AI 对话里。页面能离线生成 10 个技能的提示和示例，回答由你的 AI 提供。
+**[下载中英文试用页](https://github.com/ElephantLikeCode/course-skills/releases/latest/download/Course-Skills.html)**　用浏览器打开下载的 HTML。选「试用示例」和「普通对话」，点「复制完整提示」，粘贴到常用的 AI 对话里。页面能离线生成 10 个技能的提示和示例，回答由你的 AI 提供。
 
 <details>
 <summary><strong>预览离线试用页</strong>　可切换中英文</summary>
@@ -162,6 +162,10 @@ python demo.py --lang zh
 </details>
 
 ## 怎么判断技能好不好用
+
+[![自动测试](https://github.com/ElephantLikeCode/course-skills/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ElephantLikeCode/course-skills/actions/workflows/ci.yml)
+
+每次向 `main` 提交合并请求或更新主分支，GitHub 都会在 Linux 和 Windows 上运行测试，包括 PDF 检查。发布新版本前，版本标签对应的代码也要通过相同的测试。
 
 | 检查内容 | 本次观察 | 自己核对 |
 | --- | --- | --- |

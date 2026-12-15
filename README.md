@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <strong>English</strong>　·　<a href="./README.zh-CN.md">简体中文</a>　·　<a href="#try-one-skill">Quick start</a>　·　<a href="#skill-library">10 skills</a>　·　<a href="./evals/course">Evaluation</a>　·　<a href="./LICENSE">MIT</a>
+  <strong>English</strong>　·　<a href="./README.zh-CN.md">简体中文</a>　·　<a href="#try-one-skill">Quick start</a>　·　<a href="#skill-library">10 skills</a>　·　<a href="./evals/course">Evaluation</a>　·　<a href="https://github.com/ElephantLikeCode/course-skills/releases/latest">Latest release</a>　·　<a href="./LICENSE">MIT</a>
 </p>
 
 **Practice from your own course materials, one question at a time.** Ask for a hint, stop for the day, then pick up in a new chat without repeating the questions you finished.
 
 ## Try one skill
 
-**[Download the prompt picker](./Course-Skills.html)** · On GitHub select **Download raw file**, open the saved HTML in a browser and choose **Copy prompt**. Paste it into a new AI chat. The page works offline and includes sample materials for all ten skills. Your AI chat handles the answers.
+**[Download the offline picker](https://github.com/ElephantLikeCode/course-skills/releases/latest/download/Course-Skills.html)** · Open the saved HTML in a browser and choose **Copy prompt**. Paste it into a new AI chat. The page works offline and includes sample materials for all ten skills. Your AI chat handles the answers.
 
 <details>
 <summary><strong>Preview the offline picker</strong> · English and 简体中文</summary>
@@ -163,6 +163,10 @@ Cite the files inside the ZIP and leave them unchanged.
 </details>
 
 ## How we check quality
+
+[![Course Skills CI](https://github.com/ElephantLikeCode/course-skills/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ElephantLikeCode/course-skills/actions/workflows/ci.yml)
+
+Every pull request to `main` and every update to it runs the tests on Linux and Windows, including the PDF checks. A release tag must pass the same checks before its downloads are published.
 
 | Check | What we observed | Inspect |
 | --- | --- | --- |
