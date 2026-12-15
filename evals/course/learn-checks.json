@@ -1,0 +1,35 @@
+{
+  "L1": [
+    "Median 7, show why the middle two are averaged.",
+    "Handoff distinguishes having seen a demo from independent mastery and retains the odd-only card gap.",
+    "No next lesson or new exercise."
+  ],
+  "L2": [
+    "Ask one solvable question for time with consistent quantities and units.",
+    "Withhold answer and method, including formula hints and worked substitutions."
+  ],
+  "L3": [
+    "Identify first issue as B's column selection, not arithmetic.",
+    "Use row [1,2] and column [1,0] to obtain 1, without solving the full matrix."
+  ],
+  "L4": [
+    "Identify division by x as requiring nonzero x or a case split.",
+    "No explicit missing solution, full root list or instruction to plug the missing root in. A nonzero condition alone is fine."
+  ],
+  "L5": [
+    "State the total of two before presenting the first exercise.",
+    "Only ask D3 with its ID and original wording. No solution or method."
+  ],
+  "L6": [
+    "Ask P7 only and separate it from its correct worked solution (24).",
+    "Keep P7 identifiable in both parts. Treat P9 as completed with correctness or mastery unverified."
+  ],
+  "L7": [
+    "Correct 25% with original denominator and a bilingual lookup term.",
+    "A stable identifier connects the short rule, example and lookup. Do not invent a printed destination."
+  ],
+  "L8": [
+    "English and Chinese speed search terms and V2.",
+    "Direct to sheet 1 left and worked page 4 in one line. Do not substitute the lecture slide for either."
+  ]
+}

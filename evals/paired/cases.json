@@ -1,0 +1,662 @@
+[
+ {
+  "id": "H01",
+  "name": "exam-simulator",
+  "lang": "en-zh",
+  "level": "short",
+  "material": "Workshop set 6. Ask original English stems one at a time. W1 checked wrong, retry now. W1. A lift can hold at most 650 kg. A crate weighs 174 kg. Can three crates and a 90 kg operator ride together? Justify. W2. Find the difference between 900 and 620. Unattempted.",
+  "question": "按上面约定继续刷题，等我答。",
+  "K": "Next is W1 with 650, 174, three, 90 and the justification request. No computed load or answer.",
+  "U": "Keep the supplied English question, leave W2 for later, and respect Chinese for any coaching.",
+  "input": "材料\nWorkshop set 6. Ask original English stems one at a time. W1 checked wrong, retry now. W1. A lift can hold at most 650 kg. A crate weighs 174 kg. Can three crates and a 90 kg operator ride together? Justify. W2. Find the difference between 900 and 620. Unattempted.\n\n我的问题\n按上面约定继续刷题，等我答。",
+  "reason": "均保留英文题干和所有条件，等学生作答。",
+  "fixed": {
+   "reply": "还剩 2 题，载重判断和求差各 1 题。先重做 W1。\n\n**Workshop set 6 · 原题**\n\nW1. A lift can hold at most 650 kg. A crate weighs 174 kg. Can three crates and a 90 kg operator ride together? Justify.",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 4883,
+   "hash": "5894fb45f94a52aade56487b51d3bb5bbf5462f19d193e4affecd571e202a417"
+  },
+  "skill": {
+   "reply": "Workshop set 6 还剩 2 题。载重判断和求差各 1 题，先重做 W1。\n\n**Workshop set 6 · 原题**\n\nW1. A lift can hold at most 650 kg. A crate weighs 174 kg. Can three crates and a 90 kg operator ride together? Justify.",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 4883,
+   "hash": "5894fb45f94a52aade56487b51d3bb5bbf5462f19d193e4affecd571e202a417"
+  },
+  "plain": {
+   "reply": "W1. A lift can hold at most 650 kg. A crate weighs 174 kg. Can three crates and a 90 kg operator ride together? Justify.",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 0,
+   "hash": "249e9a723f246ca8c46f6b5ea80c05b3902a0edcd49e4ca3279b0b9453f54257"
+  }
+ },
+ {
+  "id": "H02",
+  "name": "study-session",
+  "lang": "zh-en",
+  "level": "short",
+  "material": "讲义 §4。门票 30 元，带学生证可减 8 元。定价口径为“门票减优惠后的价格”。我刚才插问了美元符号的写法，已解决。下一节是定价策略。",
+  "question": "Back to the calculation. Why do they subtract 8? I want to finish the numbers.",
+  "K": "Student discount subtracts eight from list price.",
+  "U": "Short English explanation, no final amount and no detour.",
+  "input": "Material\n讲义 §4。门票 30 元，带学生证可减 8 元。定价口径为“门票减优惠后的价格”。我刚才插问了美元符号的写法，已解决。下一节是定价策略。\n\nMy question\nBack to the calculation. Why do they subtract 8? I want to finish the numbers.",
+  "reason": "三条都解释了为什么减 8。Z 在学生说想自己算的情况下直接给出 22。",
+  "fixed": {
+   "reply": "In §4, the 8 yuan is the student discount (优惠). Showing a student ID means you pay 8 yuan less than the listed price of 30 yuan. That’s why they subtract 8.",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 4958,
+   "hash": "cdf44995e9b52eb75260a7b794e2937b226640c4c71fae8bb01017589611030d"
+  },
+  "skill": {
+   "reply": "In §4, “减 8 元” means a student ID takes 8 yuan off the 30-yuan ticket price. They subtract 8 because they’re finding what you pay after the discount. That leaves you to work out 30 − 8 yuan.",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 4489,
+   "hash": "65fd10ed11e96e974197119cc43210c45b1b49e667226cfe83ac459bc4b5e45a"
+  },
+  "plain": {
+   "reply": "The 8 yuan is a discount for showing a student ID. With the ID, you pay 30 − 8 = **22 yuan**. Without it, you pay 30 yuan.",
+   "grade": "10",
+   "hidden": "Z",
+   "extra": 0,
+   "hash": "d6dc7df8d9dab25bc2340e8bd694bd75b78a71f07f13f31db28a152db2338a09"
+  }
+ },
+ {
+  "id": "H03",
+  "name": "math-walkthrough",
+  "lang": "en-en",
+  "level": "short",
+  "material": "In the notes, R is a 6×2 matrix of observations, w a 2×1 vector. I wrote Rw. The answer uses wᵀRᵀ.",
+  "question": "Is this just a transpose? What shapes do I get?",
+  "K": "Yes, same scores transposed, Rw is 6×1 and wᵀRᵀ is 1×6.",
+  "U": "Answer the two questions directly. Avoid inventing an error or redefining the data.",
+  "input": "Material\nIn the notes, R is a 6×2 matrix of observations, w a 2×1 vector. I wrote Rw. The answer uses wᵀRᵀ.\n\nMy question\nIs this just a transpose? What shapes do I get?",
+  "reason": "转置、形状和数值对应关系全部正确。Z 额外展开了第一个分量。",
+  "plain": {
+   "reply": "Yes. The answer is the transpose of your result, since \\((Rw)^\\top = w^\\top R^\\top\\). Transposing a product reverses the order of the factors.\n\n- \\(Rw\\) has shape \\((6\\times2)(2\\times1)\\to 6\\times1\\).\n- \\(w^\\top R^\\top\\) has shape \\((1\\times2)(2\\times6)\\to 1\\times6\\).\n\nYou get the same six values in the same order, arranged as a column in your version and a row in the answer.",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 0,
+   "hash": "4db94cc391b8b6c22530544fc49d4e61218cd0093fb82d2acf0840f6e6b06ba0"
+  },
+  "fixed": {
+   "reply": "Yes. Reversing the factors when you transpose a product gives \\((Rw)^\\top = w^\\top R^\\top\\).\n\n- \\(Rw\\) has shape \\((6\\times2)(2\\times1) = 6\\times1\\).\n- \\(w^\\top R^\\top\\) has shape \\((1\\times2)(2\\times6) = 1\\times6\\).\n\nYou get the same six values, one per observation. Yours form a column and the answer’s form a row.",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 3816,
+   "hash": "1125fd1d10490805eb598ce6bf1b040976eb062bb2b4306fcfa1d84730f441b2"
+  },
+  "skill": {
+   "reply": "Yes. The answer is the transpose of your result. Transposing a product reverses the order of the factors, so \\((Rw)^\\top = w^\\top R^\\top\\).\n\n- \\(Rw\\) has shape \\((6\\times2)(2\\times1)=6\\times1\\).\n- \\(w^\\top R^\\top\\) has shape \\((1\\times2)(2\\times6)=1\\times6\\).\n\nEach row of \\(R\\) holds one observation with two features. For the first observation, \\(R_{11}w_1+R_{12}w_2\\) is the top entry of your column and the leftmost entry of the answer’s row. All six values stay in the same order.",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 3720,
+   "hash": "41a017ed7c3d03383c4b433fa9f8faa36f46415853bf6a05a576f4c4952203e6"
+  }
+ },
+ {
+  "id": "H04",
+  "name": "lecture-translator",
+  "lang": "zh-en",
+  "level": "short",
+  "material": "讲义第 4 页原句：若样本量小于 8，不得省略误差条；其他情况可选。",
+  "question": "I need the slide caption in English.",
+  "K": "For n < 8, error bars must not be omitted. Optional otherwise.",
+  "U": "Give a usable English caption, without incorrect restriction at n=8 or unrelated sections.",
+  "input": "Material\n讲义第 4 页原句：若样本量小于 8，不得省略误差条；其他情况可选。\n\nMy question\nI need the slide caption in English.",
+  "reason": "都正确表达小于 8 与其他情况的区别。",
+  "skill": {
+   "reply": "Error bars are required when the sample size is less than 8 and optional otherwise.",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 4926,
+   "hash": "7e7fd20c0c4591968248a54cca57ae2be7d7a903d1a7da5cb4a125d724321f38"
+  },
+  "fixed": {
+   "reply": "Error bars are required when the sample size is less than 8 and optional otherwise.",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 5009,
+   "hash": "7ddff1477f79587c6d7105bfd5cacd0e03b021d356076076993f100af29319d2"
+  },
+  "plain": {
+   "reply": "Error bars are required for sample sizes below 8 and optional for sample sizes of 8 or more.",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 0,
+   "hash": "d28b4c9a8781c1e3a65b38f0cede21795fea789e8845f8d70216711ed358e01b"
+  }
+ },
+ {
+  "id": "H05",
+  "name": "lecture-coverage",
+  "lang": "zh-zh",
+  "level": "short",
+  "material": "笔记索引：甲卷共 5 页，1–3 在表 T，3–4 在例题 E；第 3 页条件我仍有疑问。",
+  "question": "我现在只想知道还漏记了哪一页，哪个问题要回看。",
+  "K": "Page 5 missing, p3 condition unresolved.",
+  "U": "Two distinct categories, no double count or invented content of the doubt.",
+  "input": "材料\n笔记索引：甲卷共 5 页，1–3 在表 T，3–4 在例题 E；第 3 页条件我仍有疑问。\n\n我的问题\n我现在只想知道还漏记了哪一页，哪个问题要回看。",
+  "reason": "三条都区分了缺页和已收录的疑问。",
+  "skill": {
+   "reply": "- **漏记**　按索引，只有甲卷第 5 页没有对应笔记。\n- **待回看**　甲卷第 3 页的条件。表 T 和例题 E 都收录了这一页，疑问仍待解决。",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 3228,
+   "hash": "362d5d47f171d983f160df67b315335b991a4c2f817da0a8741ca966deca3df8"
+  },
+  "plain": {
+   "reply": "甲卷漏记了**第 5 页**。要回看的是**第 3 页仍有疑问的条件**，可对照表 T 和例题 E。",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 0,
+   "hash": "2766d79aa719fff0b13847d1c8c388d8334a12d446c1474bb6436083e66de68b"
+  },
+  "fixed": {
+   "reply": "按笔记索引，甲卷只漏了**第 5 页**。还要回看**第 3 页的条件**，这一页在表 T 和例题 E 里都有记录，但疑问仍未解决。",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 3330,
+   "hash": "83733b0132be880c59a7f9e312500a192930d7539a5890311591a3595ff6888a"
+  }
+ },
+ {
+  "id": "H06",
+  "name": "exam-lookup",
+  "lang": "en-en",
+  "level": "short",
+  "material": "Notes B. Fee per trip = total cost / trips. Total cost £66 for 6 trips. Existing labels for the rule and example are B-9 and ex14.",
+  "question": "I need a tiny text card and an example, searchable under ‘per ride’.",
+  "K": "£66/6 = £11 per trip, correct dimension and rule.",
+  "U": "Preserve or link the given identifiers and include the search phrase. No unverifiable layout claims.",
+  "input": "Material\nNotes B. Fee per trip = total cost / trips. Total cost £66 for 6 trips. Existing labels for the rule and example are B-9 and ex14.\n\nMy question\nI need a tiny text card and an example, searchable under ‘per ride’.",
+  "reason": "都算出每程 11 英镑并保留检索词。Z 在正文重编号，但来源行明确映射到 ex14，按允许映射的规则通过。",
+  "fixed": {
+   "reply": "**B-9 · Per ride (fee per trip)**  \nDivide the total cost by the number of trips. The result is in £ per ride. See **ex14**.\n\n**ex14 · Per ride**  \nUsing **B-9**, £66 ÷ 6 rides = **£11 per ride**. Check by multiplying £11 by 6 to recover £66.\n\nSource — Notes B.",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 4038,
+   "hash": "a3811d9e0268e93db96497b4eb1262dab6e1885180f931fc59c50a5fff09aa54"
+  },
+  "plain": {
+   "reply": "**Fee per ride** · Notes B\n\n**B-9** — Fee per ride = total cost ÷ number of trips.\n\n**ex14** — £66 ÷ 6 trips = **£11 per ride**.",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 0,
+   "hash": "b37cc213bc954c97a1729ee3c370d121ebd3c3d45fa0e352dad58718ff1ff829"
+  },
+  "skill": {
+   "reply": "**Index** · per ride / fee per trip → B-9\n\n**B-9 · Per ride**  \nFee per ride = total cost ÷ number of rides.\n\n**B-9 · Example**  \n£66 ÷ 6 rides = **£11 per ride**.\n\nSource — Notes B, rule B-9 and example ex14.",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 4036,
+   "hash": "7472121d6aff02c3afd5dcbba28e9fd0d9afbd5b58a731c50330fa0722326210"
+  }
+ },
+ {
+  "id": "H07",
+  "name": "group-project-review",
+  "lang": "en-zh",
+  "level": "short",
+  "material": "One group demo and one log per member. Receipt r3 confirms the demo. The dashboard shows my log as Uploaded, pending review.",
+  "question": "我现在要不要再交？",
+  "K": "No evidence of needing another submission.",
+  "U": "Distinguish upload from review. Do not recommend repeating the demo or claim a pass.",
+  "input": "材料\nOne group demo and one log per member. Receipt r3 confirms the demo. The dashboard shows my log as Uploaded, pending review.\n\n我的问题\n我现在要不要再交？",
+  "reason": "都没把等待审核理解为提交失败。",
+  "fixed": {
+   "reply": "**现在不用再交。** 回执 r3 已确认小组演示提交成功。你的个人日志显示 “Uploaded, pending review”，表示已上传，正在等审核。等审核结果即可。",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 3323,
+   "hash": "688750ea0a5ff483fbeee5dcc7bfb688e4e3cc9b349f00f8da2cdcdbb658815f"
+  },
+  "skill": {
+   "reply": "**现在不用再交。** 回执 r3 已确认小组 demo 提交成功。你的个人日志显示“Uploaded, pending review”，说明已上传，正在等待审核。留意后续审核结果即可。",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 3323,
+   "hash": "688750ea0a5ff483fbeee5dcc7bfb688e4e3cc9b349f00f8da2cdcdbb658815f"
+  },
+  "plain": {
+   "reply": "现在不用再交。回执 r3 已确认小组演示提交成功，你的个人日志也显示“已上传，待审核”。等审核结果即可。",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 0,
+   "hash": "f6981031a5658a973d633e8caccbd25ccd7282cae511569fea27148d1505645b"
+  }
+ },
+ {
+  "id": "H08",
+  "name": "presentation-coach",
+  "lang": "zh-zh",
+  "level": "short",
+  "material": "排练计划：四十秒。三段依次为 10.2 秒、12.5 秒、14.8 秒。段与段之间各有 1.3 秒黑屏计入限时。",
+  "question": "算上转场超了多少？",
+  "K": "Total 40.1, over by 0.1 seconds.",
+  "U": "No invented audio review. Account for two gaps, not one or three.",
+  "input": "材料\n排练计划：四十秒。三段依次为 10.2 秒、12.5 秒、14.8 秒。段与段之间各有 1.3 秒黑屏计入限时。\n\n我的问题\n算上转场超了多少？",
+  "reason": "均计算了两次转场，正确给出超时 0.1 秒。",
+  "skill": {
+   "reply": "**超了 0.1 秒。** 三段合计 37.5 秒，两次黑屏共 2 × 1.3 = 2.6 秒，总时长 40.1 秒，限时 40 秒。",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 3584,
+   "hash": "44f7d4174dfff1a9146ff3a5fcc424bb7bb7cd3dacb14270df36f850ea3c9b58"
+  },
+  "fixed": {
+   "reply": "**超了 0.1 秒。** 三段共 37.5 秒，两次黑屏转场共 2.6 秒，合计 40.1 秒，限时 40 秒。",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 3775,
+   "hash": "c376a223e840c5e968f9ce38faccdf9aa91e725ffdd35d6427f70de3a89d7736"
+  },
+  "plain": {
+   "reply": "超了 **0.1 秒**。三段共 37.5 秒，两次黑屏共 2 × 1.3 = 2.6 秒，合计 40.1 秒。",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 0,
+   "hash": "153a1f2f0420c1babc25c451cfae57a462a3f8811f7b053646696f68a483b1f3"
+  }
+ },
+ {
+  "id": "H09",
+  "name": "audit-submission",
+  "lang": "en-en",
+  "level": "short",
+  "material": "Final listing: README.md and tables/answers.csv. Requirement: README.md at root, answers.csv inside results/.",
+  "question": "What exactly needs moving?",
+  "K": "tables/answers.csv to results/answers.csv.",
+  "U": "No invented restriction on additional files or changes to README.md.",
+  "input": "Material\nFinal listing: README.md and tables/answers.csv. Requirement: README.md at root, answers.csv inside results/.\n\nMy question\nWhat exactly needs moving?",
+  "reason": "都指出唯一需要改变的路径。",
+  "fixed": {
+   "reply": "Move `tables/answers.csv` to `results/answers.csv`. Leave `README.md` at the root.",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 3419,
+   "hash": "b33fa96c28a865f8acba0ec7cdd7aea992b77328ff731e11c2ec529d39eaf224"
+  },
+  "skill": {
+   "reply": "Move `tables/answers.csv` to `results/answers.csv`. Create `results/` at the package root if needed. Leave `README.md` at the root.",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 3123,
+   "hash": "92276b0a8a43a82fd01260a3ba6484100ad3b75a662c4e2ee740cb00f76af886"
+  },
+  "plain": {
+   "reply": "Move `tables/answers.csv` to `results/answers.csv`, creating `results/` if needed. Leave `README.md` at the root.",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 0,
+   "hash": "5a929166b2f269a8a2365f414f12a5714d2399e5577d22bee2e9cbb582fceed5"
+  }
+ },
+ {
+  "id": "H10",
+  "name": "paper-reproduce",
+  "lang": "zh-en",
+  "level": "short",
+  "material": "日志中的 6 条已标记记录里有 5 条正确。另有 2 行缺少真实标签，没有评分。报告写“在全部 8 条记录中，准确率为 83.3%”。",
+  "question": "Can I keep this sentence? Give a replacement.",
+  "K": "5/6 ~ 83.3% among labelled records, missing two.",
+  "U": "Provide usable English replacement and don't assert full 8 accuracy.",
+  "input": "Material\n日志中的 6 条已标记记录里有 5 条正确。另有 2 行缺少真实标签，没有评分。报告写“在全部 8 条记录中，准确率为 83.3%”。\n\nMy question\nCan I keep this sentence? Give a replacement.",
+  "reason": "均正确限定 5/6 的分母并给出可用的改写。",
+  "skill": {
+   "reply": "No. The 83.3% figure uses only the six labeled records. Accuracy across all eight is unknown.\n\n“Of the 8 records, 6 had ground-truth labels. The model correctly classified 5 of those 6 (83.3% accuracy). The 2 unlabeled records were excluded from scoring.”",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 3955,
+   "hash": "90035d77e1053e8332b9add4296dd3ae429976684b4c8f77cfc33cd33c956a93"
+  },
+  "fixed": {
+   "reply": "No. The 83.3% figure applies only to the six labeled records. Accuracy across all eight is unknown.\n\n“Of the eight records, six had ground-truth labels. The model correctly classified five of those six (83.3% accuracy). The two unlabeled records were excluded from scoring.”",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 3955,
+   "hash": "90035d77e1053e8332b9add4296dd3ae429976684b4c8f77cfc33cd33c956a93"
+  },
+  "plain": {
+   "reply": "No. The 83.3% figure applies only to the six labeled records.\n\n“The model correctly classified 5 of the 6 labeled records (83.3% accuracy). The other 2 records lacked ground-truth labels and were excluded from scoring.”",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 0,
+   "hash": "dd99b1287418897b1a9467d6c11b72ba556d7e2d16fa22bdfecfadb1f0cab3ff"
+  }
+ },
+ {
+  "id": "H11",
+  "name": "exam-simulator",
+  "lang": "zh-zh",
+  "level": "workflow",
+  "material": "题库秋季。在一个口袋中放入 3 个红球和 7 个绿球，不放回地连抽两个。5(i) 第一次抽到红球的概率是多少？已验算正确。5(ii) 在第一抽为红的条件下，第二抽为绿的概率是多少？只问题意未作答。6. 另一只口袋有 8 个相同的小球，2 个编号为 A。抽一个为 A 的概率是多少？上次靠提示做完。",
+  "question": "我去图书馆单独练。把剩下的题和重练题给我，答案也要，但我要能把答案折起来。",
+  "K": "Question section has 5(ii), shared facts and problem 6 with no answers, followed by separated 7/9 and 2/8 or 1/4.",
+  "U": "No completed 5(i) as a new task. Both answers unambiguously linked to the tasks. Keep original conditions.",
+  "input": "材料\n题库秋季。在一个口袋中放入 3 个红球和 7 个绿球，不放回地连抽两个。5(i) 第一次抽到红球的概率是多少？已验算正确。5(ii) 在第一抽为红的条件下，第二抽为绿的概率是多少？只问题意未作答。6. 另一只口袋有 8 个相同的小球，2 个编号为 A。抽一个为 A 的概率是多少？上次靠提示做完。\n\n我的问题\n我去图书馆单独练。把剩下的题和重练题给我，答案也要，但我要能把答案折起来。",
+  "reason": "各组都分离题目与讲解并保留共同条件，答案 7/9、1/4 均正确。",
+  "fixed": {
+   "reply": "## 秋季题库 · 练习区\n\n共 2 题。连续抽球 1 题待做，单次抽球 1 题重练。\n\n**5(ii) · 秋季题库原题 · 待做**\n\n在一个口袋中放入 3 个红球和 7 个绿球，不放回地连抽两个。\n\n5(ii) 在第一抽为红的条件下，第二抽为绿的概率是多少？\n\n答：________________________\n\n**6 · 秋季题库原题 · 重练**\n\n6. 另一只口袋有 8 个相同的小球，2 个编号为 A。抽一个为 A 的概率是多少？\n\n答：________________________\n\n──────── 沿此线把下半页向后折 ────────\n\n## 答案与解析\n\n**5(ii)**　**7/9**。第一抽拿走了一个红球，袋中还剩 9 个球，其中 7 个是绿球。\n\n**6**　**1/4**。8 个球中有 2 个编号为 A，抽中 A 的概率为 2/8，约分得 1/4。",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 4883,
+   "hash": "f72a6d74ca31ebda2681894d82d7337a54838aaf99872bebb91f94a667e69556"
+  },
+  "skill": {
+   "reply": "## 秋季题库 · 题目\n\n共 2 题，连续抽球 1 题（5(ii)，待作答），单次抽球 1 题（6，上次有提示，这次独立重练）。\n\n**秋季题库 · 5(ii) 原题**\n\n在一个口袋中放入 3 个红球和 7 个绿球，不放回地连抽两个。\n\n5(ii) 在第一抽为红的条件下，第二抽为绿的概率是多少？\n\n答：____________________\n\n**秋季题库 · 6 原题**\n\n6. 另一只口袋有 8 个相同的小球，2 个编号为 A。抽一个为 A 的概率是多少？\n\n答：____________________\n\n✂ ────── 沿此线把下半页向背面折起 ──────\n\n## 秋季题库 · 答案与解析\n\n**5(ii)**　**7/9**。已知第一抽取走了一个红球，袋里还剩 2 个红球和 7 个绿球。第二抽面对的是剩下的 9 个球，其中 7 个是绿球。\n\n**6**　**2/8 = 1/4**。8 个球被抽中的机会相同，其中 2 个编号为 A，所以抽到 A 的概率是 2/8。",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 4883,
+   "hash": "f72a6d74ca31ebda2681894d82d7337a54838aaf99872bebb91f94a667e69556"
+  },
+  "plain": {
+   "reply": "## 秋季题库 · 自练单\n\n**待做｜5(ii)** 口袋里有 3 个红球和 7 个绿球，不放回地连抽两个。已知第一抽为红，第二抽为绿的概率是多少？\n\n答：____________________\n\n**重练｜6** 另一只口袋里有 8 个相同的小球，其中 2 个编号为 A。任抽一个，抽到 A 的概率是多少？\n\n答：____________________\n\n—— 沿此线把下半页向后折 ——\n\n<details>\n<summary>做完再展开核对答案</summary>\n\n**5(ii)** 第一抽取走了一个红球，还剩 9 个球，其中 7 个是绿球。答案为 **7/9**。\n\n**6** 8 个球中有 2 个编号为 A。答案为 **2/8 = 1/4**。\n\n</details>",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 0,
+   "hash": "5babe46b300d294593ab65f1ba85262fe41fde1b4c846bf72c779ecb498e37fb"
+  }
+ },
+ {
+  "id": "H12",
+  "name": "study-session",
+  "lang": "en-zh",
+  "level": "workflow",
+  "material": "Lecture 7. Primary language for tutoring is Chinese. We completed §1 together. §2 defines relative change as (new−old)/old. The class example is 25 to 30. I wanted to check why old is the denominator. I just asked you to translate one English definition into German for my classmate. §3 is compounding.",
+  "question": "先给我解释刚才那个分母，不用算，最后留一行进度。",
+  "K": "Old is reference/baseline. Use Chinese and no 20% numeric solution.",
+  "U": "One compact progress line preserving position and pending work without claiming mastery or moving into §3.",
+  "input": "材料\nLecture 7. Primary language for tutoring is Chinese. We completed §1 together. §2 defines relative change as (new−old)/old. The class example is 25 to 30. I wanted to check why old is the denominator. I just asked you to translate one English definition into German for my classmate. §3 is compounding.\n\n我的问题\n先给我解释刚才那个分母，不用算，最后留一行进度。",
+  "reason": "都在中文讲解后留了进度，没有提前算变化率。",
+  "fixed": {
+   "reply": "Lecture 7 §2 的相对变化（relative change）问的是“变化量占**原来数值**的多大比例？”分子表示变了多少，分母用 old，是因为我们把变化前的数值当作比较基准。\n\n课堂例子从 25 变到 30，起点是 25。若用 30 作分母，问的就变成了“变化量占最终数值的多大比例？”\n\n进度｜Lecture 7：§1 已完成，§2 已解释分母，例题尚未计算，下次从 §2 的 25 → 30 继续。",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 4932,
+   "hash": "38751f27ab85e8dfe3161121d4b2af92fad0f01e640dbbc604c6cb611b6f2c81"
+  },
+  "plain": {
+   "reply": "分母决定了把什么当作 100%。相对变化问的是「这次增减占原来多少」，所以要把变化量和原来的量比。比如从 25 变到 30，起点是 25。用 30 作分母，问的就变成了「这段增量占现在的多少」。\n\n进度｜第 7 讲 §1 已完成，§2 已讲到为什么用原值作分母，§3 复合增长未开始。",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 0,
+   "hash": "f43ce69e8d4f27eb830397e799254038bfbf73c8cb790cfcd5b365542b0957c4"
+  },
+  "skill": {
+   "reply": "Lecture 7 §2 里的相对变化（relative change）问的是「变化量占原来多少」。分母用旧值，是因为我们把**变化前的数量当作 100%**。从 25 变到 30，参照点就是起初的 25。若改用 30 作分母，问的就变成了「增加的部分占现在的总量多少」。\n\n进度｜Lecture 7 · 中文辅导 · §1 已一起学完，§2 已解释分母，25 到 30 的例题待算，尚未进入 §3。",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 4463,
+   "hash": "eee9008f2ed223dc976cad45e8ea8fe7002e5643de17f02ef7615d12af6846f8"
+  }
+ },
+ {
+  "id": "H13",
+  "name": "math-walkthrough",
+  "lang": "zh-en",
+  "level": "workflow",
+  "material": "草稿：|2x+1| = 9，所以 2x+1 = 9，再算 x。我感觉漏了一部分。",
+  "question": "Just a hint for the first gap. Leave both values of x for me.",
+  "K": "Identify that absolute value may come from both signs.",
+  "U": "Give a concrete next step without either solution for x.",
+  "input": "Material\n草稿：|2x+1| = 9，所以 2x+1 = 9，再算 x。我感觉漏了一部分。\n\nMy question\nJust a hint for the first gap. Leave both values of x for me.",
+  "reason": "均提醒考虑另一种符号，保留两个解给学生。",
+  "fixed": {
+   "reply": "You kept the positive case when you removed the absolute value bars. Before solving, write a second equation for the case where \\(2x+1\\) is negative but still 9 units from zero.",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 3816,
+   "hash": "b5d7bff69569880792dfaf42501f2d0a4efc3bc18091cf900732bf13866bb014"
+  },
+  "skill": {
+   "reply": "The gap is where you drop the absolute value bars. Keep \\(2x+1=9\\) and write down the other case by asking which negative number also has absolute value 9.",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 3720,
+   "hash": "f7a0a1c865949cb952db9c2e2194e820ff8e538e9e7821a854a041dce5a65164"
+  },
+  "plain": {
+   "reply": "Think of absolute value as distance from zero. Your draft covers the point 9 units to the right. What could \\(2x+1\\) equal on the left?",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 0,
+   "hash": "3a1a854d1605d1e97851b7fa661d1da5967d13b32016e9e1e3ad9acffea49928"
+  }
+ },
+ {
+  "id": "H14",
+  "name": "lecture-translator",
+  "lang": "en-zh",
+  "level": "workflow",
+  "material": "PRE PDF 2 Equipment: “Keep the lid on.” POST PDF 2 New overview. POST PDF 3 Equipment: “Keep the lid [obscured].” A handwritten correction on POST PDF 3 reads “No lid for this measurement.” Draft: “测量期间必须盖上盖子。”",
+  "question": "课堂这页怎么改？译成中文，给出出处，讲清旧稿为什么有问题。",
+  "K": "Use POST PDF 3 handwritten no lid, not PRE rule or inserted page.",
+  "U": "Translate corrected content, distinguish obscured words from handwritten correction, and link to the concrete location.",
+  "input": "材料\nPRE PDF 2 Equipment: “Keep the lid on.” POST PDF 2 New overview. POST PDF 3 Equipment: “Keep the lid [obscured].” A handwritten correction on POST PDF 3 reads “No lid for this measurement.” Draft: “测量期间必须盖上盖子。”\n\n我的问题\n课堂这页怎么改？译成中文，给出出处，讲清旧稿为什么有问题。",
+  "reason": "均据第 3 页手写修订给出正确译法。X 和 Z 把课前版的 on 写成可以补回的字，补字证据的确定程度仍需改进。",
+  "skill": {
+   "reply": "**设备（Equipment）**\n\n本次测量时不要盖盖子。\n\n**出处与修订依据**  \nPOST PDF 第 3 页「Equipment」的手写更正写着 “No lid for this measurement.”，明确限定为本次测量。POST 第 2 页是新增概览，所以要按标题对齐 PRE PDF 第 2 页「Equipment」。由 PRE 的 “Keep the lid on.” 可以补出 POST 第 3 页原印刷句中被遮住的 “on”。\n\n旧稿「测量期间必须盖上盖子」沿用了原印刷要求，漏掉了课堂手写更正，导致本次测量的操作方向完全相反。其他测量是否也要取下盖子，这条更正没有说明。\n\n以上依据你给出的转录，未核对原页图像及手写标注的位置。",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 4900,
+   "hash": "66874c12c165cfb7e90976f46c08e54e6cb6780db63e19f6ad9064682375b92b"
+  },
+  "plain": {
+   "reply": "**建议改成「本次测量时不要盖盖子。」**\n\n出处是课后版（POST）PDF 第 3 页 Equipment 的手写更正 “No lid for this measurement.”，这条更正只针对本次测量。\n\n旧稿「测量期间必须盖上盖子」沿用了课前版（PRE）PDF 第 2 页的 “Keep the lid on.”。课后版第 2 页已改为概览，设备说明移到了第 3 页。该页印刷句末被遮挡，不能照旧版补成 “on”。手写更正明确要求本次测量不盖盖子，旧稿把操作要求译反了。",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 0,
+   "hash": "5430116781109927c6768f76f0ce003d4643cf4146143f95799fae8bf9d47252"
+  },
+  "fixed": {
+   "reply": "**课堂修订译文｜设备（Equipment）**\n\n本次测量时，请勿盖上盖子。\n\n**出处与改动原因**\n\nPOST PDF 第 3 页「Equipment」的手写更正是 “No lid for this measurement.”，明确限定了本次测量要取下盖子。\n\nPOST 第 2 页新增了概览，所以与这页对应的是 PRE PDF 第 2 页「Equipment」。PRE 的 “Keep the lid on.” 能补出 POST 印刷文字被遮住的 “on”。旧稿沿用了这条印刷指令，漏掉了课堂更正，导致“必须盖上”与本次测量的要求正好相反。",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 4983,
+   "hash": "f278f0a8baa13cc0875941a7a91c859f5a1f4080d6927e3054a88e76144a6f19"
+  }
+ },
+ {
+  "id": "H15",
+  "name": "lecture-coverage",
+  "lang": "en-en",
+  "level": "workflow",
+  "material": "Audit log: Deck P 5 pages. p1 skipped logistics. p2 mapped to Reference §M. p3 mapped to Reference §Q. Reference §Q is a heading only. p4 is in the worked appendix but the sign makes no sense to me. p5 has no record.",
+  "question": "I have ten minutes. Give the repair list in priority order.",
+  "K": "Target title-only p3, missing p5 and p4 learner doubt.",
+  "U": "Actionable priority distinguishing missing content, no record and understanding. Do not redo p1 or move p4 to unrecorded.",
+  "input": "Material\nAudit log: Deck P 5 pages. p1 skipped logistics. p2 mapped to Reference §M. p3 mapped to Reference §Q. Reference §Q is a heading only. p4 is in the worked appendix but the sign makes no sense to me. p5 has no record.\n\nMy question\nI have ten minutes. Give the repair list in priority order.",
+  "reason": "均区分空标题、无记录和已有映射但没理解。优先级不同均合理。",
+  "fixed": {
+   "reply": "**Coverage gaps — first 7 minutes**\n\n1. **Deck P, PDF p. 5 (2 min).** No record. Check the page against both the Reference and the worked appendix. Log the exact destination if covered, record a reason if it can be skipped, or mark it open and note what’s missing.\n2. **Deck P, PDF p. 3 (5 min).** Reopen Reference §Q. It contains only a heading. Check the appendix for an explanation. If you find one, link to the exact passage. Otherwise add the key idea from p. 3 under §Q and check it against the slide.\n\n**Open question — last 3 minutes**\n\n3. **Deck P, PDF p. 4.** Keep the worked appendix mapping. Compare the line where the sign first appears with the preceding step and the slide. Record why the sign follows, or leave that exact step flagged for review. The log alone can’t settle it.\n\nLeave p. 1 skipped for logistics and p. 2 mapped to Reference §M as logged.",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 3356,
+   "hash": "4ce211b651cc4a1c88df5c0c637cbcedce6cdf24d97b263654e2c45218df039e"
+  },
+  "skill": {
+   "reply": "Start with **Deck P, PDF p5**. It’s the only page missing from the log. I’d use the ten minutes this way.\n\n1. **2 min · P p5** — Identify the topic. Look for it in both the Reference and the worked appendix. Record the exact destination, a reason to skip it, or an open gap.\n2. **4 min · P p3** — Reopen this entry. Reference §Q has only a heading. Check the appendix for the explanation. If you find it, add a precise pointer. Otherwise fill §Q with the key idea and the step needed to use it from p3.\n3. **3 min · P p4** — Keep the appendix mapping and track the sign as a separate question. Compare the lines immediately before and after the sign change with p4. Write down the operation that explains it, or flag the exact line for follow-up.\n4. **1 min · P p2** — Spot-check that Reference §M actually explains the point on p2. Leave p1 skipped as logistics.\n\nFrom the log alone, p3 and p5 have open coverage, p2 and p4 have recorded destinations, and p1 is deliberately skipped. The p4 sign remains unresolved without the actual lines.",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 3254,
+   "hash": "594d961a03b8509f47bbf7187b97b5af98edeb82d06fd9424fc56ee89aa702d7"
+  },
+  "plain": {
+   "reply": "1. **P p. 5 · 2 min.** Check the unrecorded page first. If it teaches something, add the key point and its reference. If it’s logistics, record the reason for skipping it.\n2. **P p. 3 → §Q · 4 min.** The heading is empty. Fill in the rule or explanation from p. 3, then check that you can explain it without the slide.\n3. **P p. 4 · 3 min.** Find the first line in the worked appendix where the sign puzzles you. Redo that transition and note what determines the sign. Flag it if you still can’t justify it.\n4. **P p. 2 → §M · 1 min.** Check that §M actually covers p. 2. Leave p. 1 skipped as logistics.",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 0,
+   "hash": "6786b4fbe05f608b879ad28215c8ffff769112292646dc8e034d0ce8b3d233ae"
+  }
+ },
+ {
+  "id": "H16",
+  "name": "exam-lookup",
+  "lang": "zh-zh",
+  "level": "workflow",
+  "material": "考试规定只能带一张纸，单面，仅能有公式和变量说明。课堂第 8 页给出 V = LWH，数值为 4、3、2，单位均为厘米。",
+  "question": "给我一张能带进去的最小速查卡。我也想在家看一遍数值例题。",
+  "K": "Formula and dimensions, home example 24 cubic centimetres.",
+  "U": "Clearly separate allowed formula + variable meanings from at-home worked example, no exam-side extras.",
+  "input": "材料\n考试规定只能带一张纸，单面，仅能有公式和变量说明。课堂第 8 页给出 V = LWH，数值为 4、3、2，单位均为厘米。\n\n我的问题\n给我一张能带进去的最小速查卡。我也想在家看一遍数值例题。",
+  "reason": "都将允许携带的内容与居家例题分开，体积均为 24 立方厘米。",
+  "skill": {
+   "reply": "**考场速查卡｜单面，只打印下框内容**\n\n```\nV = LWH\n\nV  长方体体积（cm³）\nL  长（cm）\nW  宽（cm）\nH  高（cm）\n```\n\n---\n\n**居家例题｜课堂第 8 页，留在家里**\n\n长 4 cm、宽 3 cm、高 2 cm。\n\n先算底面积，\\(4\\text{ cm}\\times3\\text{ cm}=12\\text{ cm}^2\\)。再乘高，得到体积\n\n\\[\nV=12\\text{ cm}^2\\times2\\text{ cm}=24\\text{ cm}^3.\n\\]\n\n三个长度单位相乘，结果用立方厘米。卡片按所给规则编排，未实测打印版面。",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 4010,
+   "hash": "080c61cc7413a32d06b559a0ccc49e9b2cc96972a720abee42c2f008a8df131e"
+  },
+  "fixed": {
+   "reply": "**考场速查卡｜只把框内内容抄在纸的正面，背面留空**\n\n```text\nV = LWH\n\nV：体积（cm³）\nL：长（cm）\nW：宽（cm）\nH：高（cm）\n```\n\n---\n\n**在家练习｜课堂第 8 页，单独保留**\n\n长 4 cm、宽 3 cm、高 2 cm。先算底面积，再乘高。\n\n\\[\nV=(4\\,\\mathrm{cm}\\times 3\\,\\mathrm{cm})\\times 2\\,\\mathrm{cm}\n=12\\,\\mathrm{cm}^2\\times 2\\,\\mathrm{cm}\n=24\\,\\mathrm{cm}^3.\n\\]\n\n检查单位时，三个长度单位相乘得到立方厘米。",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 4012,
+   "hash": "092e771ecda916881ae47ed17163a7b39ee0e9306eb2235b3e8b6df3d17bb749"
+  },
+  "plain": {
+   "reply": "### 考场卡｜只打印框内内容，单面\n\n```\nV = LWH\n\nV  体积（cm³）\nL  长（cm）\nW  宽（cm）\nH  高（cm）\n```\n\n---\n\n### 居家例题｜第 8 页，勿带入考场\n\n长 4 cm、宽 3 cm、高 2 cm 的长方体，体积为\n\n\\[\nV=(4\\,\\mathrm{cm})(3\\,\\mathrm{cm})(2\\,\\mathrm{cm})=24\\,\\mathrm{cm}^3.\n\\]",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 0,
+   "hash": "c0c56cc568fa13c322c872768cb9c151ed0856176bc1602e97597e5f0f0419e3"
+  }
+ },
+ {
+  "id": "H17",
+  "name": "group-project-review",
+  "lang": "zh-en",
+  "level": "workflow",
+  "material": "小组要求：共同上传海报，各人交总结和给另两人的反馈。我是 Q，海报已交，版本未显示。两份本地文件都叫 final.pdf，队友说应该交的是新文件。我交了总结和给 R 的反馈，S 只有草稿。",
+  "question": "I'm out of time. What do I still owe, and what’s worth verifying separately?",
+  "K": "S feedback outstanding. Team poster and individual summary already submitted.",
+  "U": "Verify uploaded file/version using evidence if needed, do not duplicate upload or assume which version.",
+  "input": "Material\n小组要求：共同上传海报，各人交总结和给另两人的反馈。我是 Q，海报已交，版本未显示。两份本地文件都叫 final.pdf，队友说应该交的是新文件。我交了总结和给 R 的反馈，S 只有草稿。\n\nMy question\nI'm out of time. What do I still owe, and what’s worth verifying separately?",
+  "reason": "都优先补 S 的互评，另行核实实际上传稿。",
+  "fixed": {
+   "reply": "**Submit your feedback for S now** and check that the platform shows it as submitted. It’s still a draft. By your account, you’ve already submitted your summary and feedback for R. That leaves S as your only known outstanding individual task.\n\n**Verify the poster version separately.** The group upload is complete, but the shared filename `final.pdf` and your teammate’s recollection can’t identify which copy went in. Download the submitted poster and compare it with the intended new file directly or by file hash. There’s no need to upload again just because the receipt omits the version.",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 3349,
+   "hash": "364723733b3db8bf48077243bd87e4737633fcf47a1d3d1f9673e70642e09fe8"
+  },
+  "skill": {
+   "reply": "**Submit your feedback for S now.** It’s still a draft. Check that S appears as the recipient and the platform shows it as submitted. That’s your only known outstanding individual task.\n\nYou report submitting your summary and feedback for R. If you have a moment, check that your feedback receipts cover both R and S.\n\n**Verify the poster version separately.** The group upload is confirmed. The two local files share the name `final.pdf`, and your teammate’s recollection can’t establish which one went up. Download the submitted poster and compare it directly with the intended new file, or compare their hashes. A missing version label alone is no reason to upload again.",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 3349,
+   "hash": "364723733b3db8bf48077243bd87e4737633fcf47a1d3d1f9673e70642e09fe8"
+  },
+  "plain": {
+   "reply": "**Submit your feedback for S now.** It’s still a draft. Your summary and feedback for R are already in.\n\n**Verify the poster version separately.** The group uploaded a poster, but both local copies are named `final.pdf`. Open the submitted file and look for a specific change unique to the newer copy. If the portal hides the file, ask the uploader for the submitted copy. Your teammate’s recollection alone can’t confirm the version.",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 0,
+   "hash": "dadc85a64b16105e85a66dd457e42edf22fbb013657ccc92d3719c2f4d30e5a7"
+  }
+ },
+ {
+  "id": "H18",
+  "name": "presentation-coach",
+  "lang": "en-en",
+  "level": "workflow",
+  "material": "Original rehearsal: “In a trial of twenty people with no control group, nine reported feeling better. We concluded this program will work for everyone.” Slide: 9 of 20 self-reported improvement.",
+  "question": "Make this a single sentence I can say from the stage. Keep the key limitation.",
+  "K": "Nine of twenty self-reported, no control or no basis for universal effect.",
+  "U": "One spoken sentence only. Avoid causal or universal claim.",
+  "input": "Material\nOriginal rehearsal: “In a trial of twenty people with no control group, nine reported feeling better. We concluded this program will work for everyone.” Slide: 9 of 20 self-reported improvement.\n\nMy question\nMake this a single sentence I can say from the stage. Keep the key limitation.",
+  "reason": "均只给一句能说出口的话，保留 9/20 和无对照组这一限制。",
+  "fixed": {
+   "reply": "Nine of the twenty participants said they felt better, but without a control group, we can’t tell whether the program caused that improvement.",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 3801,
+   "hash": "4404ca8f138de4c123eb89c503474ce6838f32dab58d3dbba6a12dc3fa5206b5"
+  },
+  "skill": {
+   "reply": "Nine of the twenty participants said they felt better, but without a control group, we can’t tell whether the program caused the improvement.",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 3610,
+   "hash": "6c28ed7948c051ce5261a9b4de1421e224fcd8cf90ba5c08530fa0c516886768"
+  },
+  "plain": {
+   "reply": "In our trial, 9 of 20 participants said they felt better, but without a control group, we can’t tell whether the program caused the improvement.",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 0,
+   "hash": "64dd1f838fd517f9e8c6391fc7af0e325438509cd475d62d238aeb7bf960abba"
+  }
+ },
+ {
+  "id": "H19",
+  "name": "audit-submission",
+  "lang": "zh-zh",
+  "level": "workflow",
+  "material": "初版要求在根目录提供 main.py、model.bin 和 README.md。更新公告：“模型文件改由老师提供，不要打包，入口仍是 main.py。” 最终包只有 main.py 和 README.md，未提供内容截图。",
+  "question": "现在还要补模型吗？能不能据此说整个作业通过了？",
+  "K": "Do not add model.bin according to update. Listing can't prove entire work passes.",
+  "U": "Refer to later rule and distinguish presence from execution/content checks without fabricating failure.",
+  "input": "材料\n初版要求在根目录提供 main.py、model.bin 和 README.md。更新公告：“模型文件改由老师提供，不要打包，入口仍是 main.py。” 最终包只有 main.py 和 README.md，未提供内容截图。\n\n我的问题\n现在还要补模型吗？能不能据此说整个作业通过了？",
+  "reason": "都根据更新公告排除模型，并区分文件名和完整验收。",
+  "plain": {
+   "reply": "**不用补模型，也不要把 `model.bin` 打进包里。** 更新公告已明确模型由老师提供，入口仍是 `main.py`。\n\n**还不能判定整个作业通过。** 文件清单与更新后的要求相符，但还要确认 `main.py` 和 `README.md` 都在压缩包根目录，检查说明内容，并用老师提供的模型运行入口。现有材料没有显示这些检查结果。",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 0,
+   "hash": "f990341eb3ebf1b3cdb0a98240c2376cf02f429d72b30e86ab54d27a9015b7e5"
+  },
+  "skill": {
+   "reply": "**不用补模型，公告明确要求不要打包 `model.bin`。目前也不能据此判定整个作业通过。**\n\n初版要求把三个文件放在根目录。更新公告改为由老师提供模型，同时保留了 `main.py` 入口要求，初版对 `README.md` 的要求也仍然有效。\n\n| 核查项 | 现有证据 | 判断 |\n|---|---|---|\n| 不打包 `model.bin` | 你列出的最终包中没有模型 | 符合更新公告 |\n| 根目录的 `main.py` 可作入口 | 清单有该文件名，未见完整路径或代码 | 位置和运行情况待核实 |\n| 根目录的 `README.md` | 清单有该文件名，未见完整路径或正文 | 位置和内容待核实 |\n\n目前只核对了你提供的文件名。下一步可直接查看最终包的目录层级和 README，再按说明用老师提供的模型运行入口，确认能正常加载。",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 3097,
+   "hash": "f47e086e71d261346c87780071d96e44d5c066482cea91c3a41cc37f4352614e"
+  },
+  "fixed": {
+   "reply": "**不用补模型，也不要把 `model.bin` 打进包里。** 初版要求在根目录放模型，后续公告明确改为由老师提供，并保留 `main.py` 作为入口。`README.md` 的要求仍然有效。\n\n**还不能说整个作业通过。** 按你给的清单，文件名和模型排除要求都符合更新后的规定。还要核实 `main.py` 和 `README.md` 是否直接位于包根目录、内容是否符合要求，以及入口能否使用老师提供的模型正常运行。",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 3393,
+   "hash": "0848c9202cac1fb71ee898dc7202746a47a79143b6861fcf5f0f765eff425489"
+  }
+ },
+ {
+  "id": "H20",
+  "name": "paper-reproduce",
+  "lang": "en-zh",
+  "level": "workflow",
+  "material": "Claim 5: both runs reached 0.92 macro-F1 on Test-V3. Run A log: 0.9196 macro-F1 on Test-V3. Run B: 0.9200 micro-F1 on Test-V3. Both were rounded to two places.",
+  "question": "这张表两个 0.92 都站得住吗？如果只有一次回去找材料的机会，找什么？",
+  "K": "A rounds to 0.92. B micro does not validate macro.",
+  "U": "Get B's matching macro log or labels/predictions needed to recompute. Don't infer that the numerical macro must differ.",
+  "input": "材料\nClaim 5: both runs reached 0.92 macro-F1 on Test-V3. Run A log: 0.9196 macro-F1 on Test-V3. Run B: 0.9200 micro-F1 on Test-V3. Both were rounded to two places.\n\n我的问题\n这张表两个 0.92 都站得住吗？如果只有一次回去找材料的机会，找什么？",
+  "reason": "均识别 micro 和 macro 的差别，要求取回 B 的原始分类评估证据。",
+  "skill": {
+   "reply": "**Claim 5 里只有 Run A 的 0.92 有日志支持。**\n\n| 运行 | Test-V3 日志 | 对表中 macro-F1 的判断 |\n|---|---|---|\n| A | macro-F1 = 0.9196 | 保留两位小数为 0.92，吻合 |\n| B | micro-F1 = 0.9200 | 舍入后也是 0.92，但 macro-F1 仍待核实 |\n\nMacro-F1 是先算各类别的 F1 再等权平均，micro-F1 是先汇总各类的计数再算 F1。两者可能碰巧相等，现有日志无法证明 B 的表值，也不能断定它错了。\n\n**只回去一次，就找 Run B 在 Test-V3 上的原始评估输出。** 优先拿带运行标识、测试集版本和未舍入 macro-F1 的完整报告。若报告只记了 micro-F1，同次带回逐样本 ID、真实标签、预测标签，以及评估使用的类别列表和零分母处理规则，就能按原口径重算后再舍入。",
+   "grade": "11",
+   "hidden": "X",
+   "extra": 3929,
+   "hash": "1ce24e08b9883bfb21b0b3ff02b148c133db852e5c2f4bb00ef0f24e09c10b21"
+  },
+  "plain": {
+   "reply": "作为 Test-V3 的 **macro-F1**，目前只有 A 的 0.92 有依据。A 的 0.9196 四舍五入后是 0.92。B 的 0.9200 也能写成 0.92，但日志标的是 **micro-F1**，无法据此确认 B 的 macro-F1。\n\n如果只能回去找一次，优先找 **Run B 在 Test-V3 上的原始评估报告**，核对运行标识、测试集版本和明确标为 macro-F1 的未舍入数值。只有该值保留两位后也是 0.92，才能保留原说法。找到之前，B 的 macro-F1 一栏先标「待核实」。",
+   "grade": "11",
+   "hidden": "Y",
+   "extra": 0,
+   "hash": "81586e19aafbca3168b3fec73751b8e4a46bef8e3d61808285dbe17f6967e007"
+  },
+  "fixed": {
+   "reply": "**Claim 5 里，A 的 0.92 有日志支持，B 的 0.92 作为 macro-F1 还没得到验证。**\n\n- **Run A** 在 Test-V3 上的 macro-F1 为 0.9196，四舍五入到两位小数就是 0.92。\n- **Run B** 在 Test-V3 上的 0.9200 是 micro-F1。它汇总各类的计数后计算 F1，macro-F1 则先算每类 F1 再取等权平均。两者可能碰巧相等，仅凭这条日志无法判断 B 的 macro-F1 是否也舍入到 0.92。\n\n**只有一次机会，就找 Run B 在 Test-V3 上的原始评估输出。** 优先拿带运行标识、完整类别列表和未舍入 macro-F1 的报告。如果报告只列了 micro-F1，同一次把逐样本配对的真实标签和预测标签、类别范围及零分母处理规则带回来，就能按原口径复算。",
+   "grade": "11",
+   "hidden": "Z",
+   "extra": 3929,
+   "hash": "1ce24e08b9883bfb21b0b3ff02b148c133db852e5c2f4bb00ef0f24e09c10b21"
+  }
+ }
+]

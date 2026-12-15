@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.gif binary
+*.zip binary
+Course-Skills.html linguist-generated=true

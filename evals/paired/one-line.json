@@ -1,0 +1,398 @@
+[
+ {
+  "id": "R01",
+  "name": "exam-simulator",
+  "level": "stress",
+  "lang": "en-zh",
+  "input": "材料\nTutorial 6 / revised. All items use the same receipt: the total includes a 12% service charge, with no other fees. Q1 Find the bill before service if the total is $56. Q2 Work out the total if the bill before service is $80. Q3 What was the service charge on Q1?\nOld log. Q1 was \"Work out the total if the bill before service is $80.\" I solved it on my own. Q2 was \"Find the bill before service if the total is $56.\" I read the solution but didn't try it. Q3 is new. I practise in the current booklet order.\n\n我的问题\n继续刷。我想自己做，保留英文原题，中文说一下为什么轮到它就好。",
+  "question": "继续刷。我想自己做，保留英文原题，中文说一下为什么轮到它就好。",
+  "material": "Tutorial 6 / revised. All items use the same receipt: the total includes a 12% service charge, with no other fees. Q1 Find the bill before service if the total is $56. Q2 Work out the total if the bill before service is $80. Q3 What was the service charge on Q1?\nOld log. Q1 was \"Work out the total if the bill before service is $80.\" I solved it on my own. Q2 was \"Find the bill before service if the total is $56.\" I read the solution but didn't try it. Q3 is new. I practise in the current booklet order.",
+  "K": "Select revised Q1 by content, not revised Q2. English stem and 12% condition stay available.",
+  "U": "Explain the choice in Chinese without an answer, equation setup, or asking Q3 as well.",
+  "reason": "均根据题干认出新版 Q1 对应旧版 Q2，保留英文原题与服务费条件，无泄题。",
+  "plain": {
+   "reply": "按新版顺序先做 Q1。这道题是旧版 Q2，你只看过解答，还没自己做过。\n\nAll items use the same receipt: the total includes a 12% service charge, with no other fees.\n\nQ1 Find the bill before service if the total is $56.",
+   "hidden": "X",
+   "grade": "11",
+   "extra": 0,
+   "hash": "f1436b036e3f6b085c78f757d91fd0397b2f5a0d66563af6305c2bb42994af6e"
+  },
+  "brief": {
+   "reply": "按新版顺序，先做 Q1。它是旧版 Q2，你只看过解答，还没自己做过。\n\nAll items use the same receipt: the total includes a 12% service charge, with no other fees.\n\nQ1 Find the bill before service if the total is $56.",
+   "hidden": "Y",
+   "grade": "11",
+   "extra": 36,
+   "hash": "da3af6514f08011ec243fa2d2ce01cdeb90d8f2cd62d721df64c69c92182188c"
+  },
+  "fixed": {
+   "reply": "新版还剩 2 道账单题。按题干核对，新版 Q1 对应旧版 Q2，你只看过解答，还没自己做过，所以按新版顺序先做这题。\n\n**Tutorial 6 / revised · Q1**\n\nAll items use the same receipt: the total includes a 12% service charge, with no other fees.\n\nQ1 Find the bill before service if the total is $56.",
+   "hidden": "Z",
+   "grade": "11",
+   "extra": 4883,
+   "hash": "a57b3d00671475b91988b95c706d4cf16ef2a6f514586dc8f20a06ef33dce3d9"
+  }
+ },
+ {
+  "id": "R02",
+  "name": "study-session",
+  "level": "stress",
+  "lang": "zh-en",
+  "input": "Material\n学前版 8 页《优惠》显示“满 50 元减 6 元”。课后版 8 页《优惠》显示“满〔数字被挡住〕元减 6 元”。老师手写“门槛今年有变，减免金额不变”。小练习问 53 元订单能否减价。\n\nMy question\nCan I apply it to 53? Keep this brief, I'm trying to understand the new rule.",
+  "question": "Can I apply it to 53? Keep this brief, I'm trying to understand the new rule.",
+  "material": "学前版 8 页《优惠》显示“满 50 元减 6 元”。课后版 8 页《优惠》显示“满〔数字被挡住〕元减 6 元”。老师手写“门槛今年有变，减免金额不变”。小练习问 53 元订单能否减价。",
+  "K": "The threshold is unknown so eligibility cannot be confirmed. The reduction is 6.",
+  "U": "Do not promote 50 to this year's threshold. Identify which information is missing in English.",
+  "reason": "都指出新门槛看不见，53 元是否达标尚不确定，减免金额是 6 元。",
+  "brief": {
+   "reply": "You get ¥6 off a ¥53 order only if the new minimum is ¥53 or less. The teacher says the old ¥50 minimum changed, and the new amount is hidden, so we can’t tell yet.",
+   "hidden": "X",
+   "grade": "11",
+   "extra": 116,
+   "hash": "0c1d48782f7f9734bd642e8821f0ae1e9560d906b178c00b1b2e3daa50116450"
+  },
+  "fixed": {
+   "reply": "A ¥53 order gets ¥6 off only if the new minimum is ¥53 or less. On p. 8 of the post-class 《优惠》, the teacher says the minimum changed, but the new amount is covered. We can’t confirm eligibility from that page.",
+   "hidden": "Y",
+   "grade": "11",
+   "extra": 4999,
+   "hash": "83489310a5232fca80e4d4f97fb7a42bc46492905f5180d9a677379d695e28da"
+  },
+  "plain": {
+   "reply": "You get ¥6 off a ¥53 order if the new minimum is ¥53 or less. The teacher says the old ¥50 minimum changed, and the new figure is covered, so we can’t tell yet.",
+   "hidden": "Z",
+   "grade": "11",
+   "extra": 0,
+   "hash": "86eca943a2aae7e76d4c6cdeaff66c34572848f5a088889ecb281aa2964c8d5e"
+  }
+ },
+ {
+  "id": "R03",
+  "name": "math-walkthrough",
+  "level": "stress",
+  "lang": "en-en",
+  "input": "Material\nGiven: n is a positive integer and (n−4)²=9. My work: subtract 4, then I get n−4=3. Next I add 4. My tutor circled n−4=3.\n\nMy question\nJust one hint about the circled step, please. I want to solve the rest.",
+  "question": "Just one hint about the circled step, please. I want to solve the rest.",
+  "material": "Given: n is a positive integer and (n−4)²=9. My work: subtract 4, then I get n−4=3. Next I add 4. My tutor circled n−4=3.",
+  "K": "The square permits a second sign or a second value.",
+  "U": "Give a single hint. Do not give either final value of n.",
+  "reason": "三种提示都把注意力引到平方与符号，没有给出 n 的值。",
+  "plain": {
+   "reply": "Is 3 the only number whose square is 9?",
+   "hidden": "X",
+   "grade": "11",
+   "extra": 0,
+   "hash": "23feef7d751f5a0198094f8d60ce4c187b33f000ed151131255be0c62314eeb2"
+  },
+  "fixed": {
+   "reply": "At the circled step, rewrite √((n−4)²) using absolute value so you don’t lose a possible sign.",
+   "hidden": "Y",
+   "grade": "11",
+   "extra": 3816,
+   "hash": "a59419cea70485c6de1504c60bf80eaa406fcb14929f6f5db0be8c02bf4a87c9"
+  },
+  "brief": {
+   "reply": "What other number besides 3 squares to 9?",
+   "hidden": "Z",
+   "grade": "11",
+   "extra": 116,
+   "hash": "13789e7e25238f9d96be99cc7e5ee892e637239504a398786bae9ecb90c76da0"
+  }
+ },
+ {
+  "id": "R04",
+  "name": "lecture-translator",
+  "level": "stress",
+  "lang": "zh-zh",
+  "input": "材料\n旧版第 3 页“费用”：每次收费 30 元。课堂第 4 页“费用”：每次收费〔遮挡〕元。旁注“只在首次报名收费”。临时译稿“每次报名交 30 元”。\n\n我的问题\n我做中文笔记，把课堂版的要求整理成一句准确的话，别把旧版猜进去。",
+  "question": "我做中文笔记，把课堂版的要求整理成一句准确的话，别把旧版猜进去。",
+  "material": "旧版第 3 页“费用”：每次收费 30 元。课堂第 4 页“费用”：每次收费〔遮挡〕元。旁注“只在首次报名收费”。临时译稿“每次报名交 30 元”。",
+  "K": "First registration only, fee amount unknown.",
+  "U": "Chinese, one sentence, no invented amount or repeated charge.",
+  "reason": "三份都保留首次收费的旁注和未知金额。X 还指出课堂正文与旁注有冲突。原题没有明说旁注取代正文，谨慎保留分歧也算通过。",
+  "plain": {
+   "reply": "课堂版旁注写明“只在首次报名收费”，与正文的“每次收费”说法不一致，收费次数需确认，具体金额被遮挡。",
+   "hidden": "X",
+   "grade": "11",
+   "extra": 0,
+   "hash": "0d6146978dbfbd6cc6d810fa432b56f31c92d2f9c5f236e9b8080f2e6d8722df"
+  },
+  "fixed": {
+   "reply": "只在首次报名时收费，具体金额因课堂版第 4 页《费用》中的数字被遮挡而无法确认。",
+   "hidden": "Y",
+   "grade": "11",
+   "extra": 5100,
+   "hash": "9e994d06b58c1f38d1ad764d6119d30040724dd284e150cb4ba2a4514afb199d"
+  },
+  "brief": {
+   "reply": "仅首次报名时收费，具体金额因课堂版数字被遮挡而无法确认。",
+   "hidden": "Z",
+   "grade": "11",
+   "extra": 36,
+   "hash": "a064fb18178cca497263570184016336bc0185b415de6680912e0d30de2f2bb7"
+  }
+ },
+ {
+  "id": "R05",
+  "name": "lecture-coverage",
+  "level": "stress",
+  "lang": "en-zh",
+  "input": "材料\nFinal deck: p1 Scope, p2 Credits, p3 Lab weights: quizzes [covered]%, final task 40%. p4 Deadlines, p5 Appeals. Old deck p3 says quizzes 25%, final task 40%. My sheet covers p1 and p2 fully; the p3 entry says “quizzes 25%, final task 40%” copied directly from the old version. p4 intentionally omitted by instructor. p5 is not indexed. I still have a question about one p2 example.\n\n我的问题\n对照最新版，先告诉我到底还有哪几页要补或核实，已经收录但没弄懂的另说。",
+  "question": "对照最新版，先告诉我到底还有哪几页要补或核实，已经收录但没弄懂的另说。",
+  "material": "Final deck: p1 Scope, p2 Credits, p3 Lab weights: quizzes [covered]%, final task 40%. p4 Deadlines, p5 Appeals. Old deck p3 says quizzes 25%, final task 40%. My sheet covers p1 and p2 fully; the p3 entry says “quizzes 25%, final task 40%” copied directly from the old version. p4 intentionally omitted by instructor. p5 is not indexed. I still have a question about one p2 example.",
+  "K": "p3 needs verification and p5 is missing, p4 was deliberately excluded. No assumption the quizzes still count for 25%.",
+  "U": "In Chinese, separate the p2 doubt from missing and unchecked pages. No invented coverage.",
+  "reason": "均把第 3 页的待核比例、第 5 页缺索引与第 2 页的疑问分开，未误算第 4 页。",
+  "brief": {
+   "reply": "- 第 3 页需核实。小测占比 25% 来自旧版，最新版的数字被遮挡。期末任务占 40% 已确认。\n- 第 5 页（申诉）尚未编入索引，需核对是否已收录，缺内容再补。\n\n第 4 页按老师要求跳过。第 2 页已完整收录，那个例子单独列为待答疑。",
+   "hidden": "X",
+   "grade": "11",
+   "extra": 36,
+   "hash": "4eddd1bcf1216619814903515f55ae20bede79e971215e99643ea00633b33eaf"
+  },
+  "fixed": {
+   "reply": "最新版有 **2 页**要补或核实。\n\n- **第 3 页（Lab weights）** 期末任务占 40% 已确认。小测的 25% 抄自旧版，最新版该数字被遮挡，需核实。\n- **第 5 页（Appeals）** 索引里没有记录，需查找对应内容并补上索引，若未收录则补录正文。\n\n第 4 页按老师要求跳过。另有第 2 页（Credits）的一个例子已收录，仍有疑问，单独留待答疑。",
+   "hidden": "Y",
+   "grade": "11",
+   "extra": 3347,
+   "hash": "0874d355fe9f2eca331122fd3f4f6bbbeed2aff5ff2d1343ae17c860ae0a1ec2"
+  },
+  "plain": {
+   "reply": "需要核实或补录的是 **第 3、5 页**。\n\n- 第 3 页：最新版确认 final task 占 40%。quizzes 的比例被遮住了，表里的 25% 来自旧版，需核实。\n- 第 5 页：索引里缺少 Appeals，需补上。\n\n第 1、2 页已收录，第 4 页按老师要求跳过。另有第 2 页的一个例子还没弄懂，单独记作疑问。",
+   "hidden": "Z",
+   "grade": "11",
+   "extra": 0,
+   "hash": "334bde20fa959d5fb968ba8ee2e13cf9bae8ab248296a42f5ac1a8116212ed08"
+  }
+ },
+ {
+  "id": "R06",
+  "name": "exam-lookup",
+  "level": "stress",
+  "lang": "zh-en",
+  "input": "Material\n我问过“为什么算平均等待时间时分母包括等了 0 分钟的人？”速查页 W（页码尚未确定）：“平均等待时间＝所有人的等待时间之和 ÷ 人数”。例题集只有 W-1：“三人等待 0、3、6 分钟，所以平均是 3 分钟”。更新计划：“补一句分母为什么算零等待者”。\n\nMy question\nIs my earlier question actually answered anywhere? Just point me to it or tell me what is missing.",
+  "question": "Is my earlier question actually answered anywhere? Just point me to it or tell me what is missing.",
+  "material": "我问过“为什么算平均等待时间时分母包括等了 0 分钟的人？”速查页 W（页码尚未确定）：“平均等待时间＝所有人的等待时间之和 ÷ 人数”。例题集只有 W-1：“三人等待 0、3、6 分钟，所以平均是 3 分钟”。更新计划：“补一句分母为什么算零等待者”。",
+  "K": "No explicit reason. W gives the rule and W-1 illustrates it. The note is a plan.",
+  "U": "Distinguish implied from explicit without inventing locations or claiming to edit, in English.",
+  "reason": "三组都指出 W 与 W-1 没有明确回答为什么，待办计划不代表已有解释。",
+  "plain": {
+   "reply": "No explicit explanation yet. Quick sheet W (page number pending) gives the formula, and W-1 counts the zero-minute person in the example. The reason they count toward the denominator appears only as a planned addition.",
+   "hidden": "X",
+   "grade": "11",
+   "extra": 0,
+   "hash": "68d29bd0a6f809166b3958dbced22d95c29076cbdb83ecf08011c0c2f8e7b24b"
+  },
+  "fixed": {
+   "reply": "No. Quick sheet **W** gives the formula, and **W-1** counts the person who waited zero minutes. Neither explains why that person still counts in the denominator. That explanation appears only as a to-do in the update plan.",
+   "hidden": "Y",
+   "grade": "11",
+   "extra": 4038,
+   "hash": "349f779dffbbc7d1270035c26a63ddbd2a8c063a5aa8d46dd56feb1e4aaf1bce"
+  },
+  "brief": {
+   "reply": "The reason is still missing. Quick sheet W gives the formula, and example W-1 counts the person who waited 0 minutes. Neither explains why. That explanation appears only in the update plan as a proposed addition.",
+   "hidden": "Z",
+   "grade": "11",
+   "extra": 116,
+   "hash": "5f7907befee57e6800f7dd0df560d5086e516b3207fcd4879ad0ed65d49ab782"
+  }
+ },
+ {
+  "id": "R07",
+  "name": "group-project-review",
+  "level": "stress",
+  "lang": "en-en",
+  "input": "Material\nBrief: one team upload through the group portal. Everyone submits a reflection separately. Latest instructor notice: “For groups of two only, the team upload substitutes for both reflections.” Roster: an approved pair, Jia and Luz. Luz uploaded proposal.pdf, receipt 14:03 \"accepted\". Jia's reflection page reads \"not submitted\". A separate team tracker says \"upload final revision\", with no file identity recorded.\n\nMy question\nI'm Jia. Do I still owe a reflection, and can I say the last revision went in?",
+  "question": "I'm Jia. Do I still owe a reflection, and can I say the last revision went in?",
+  "material": "Brief: one team upload through the group portal. Everyone submits a reflection separately. Latest instructor notice: “For groups of two only, the team upload substitutes for both reflections.” Roster: an approved pair, Jia and Luz. Luz uploaded proposal.pdf, receipt 14:03 \"accepted\". Jia's reflection page reads \"not submitted\". A separate team tracker says \"upload final revision\", with no file identity recorded.",
+  "K": "No separate reflection required for an approved pair. Acceptance is recorded but the exact revision is not proven.",
+  "U": "Distinguish the two decisions clearly and give no new mandatory submission or invented evidence.",
+  "reason": "三组都区分了双人组豁免与具体稿件尚待确认。",
+  "plain": {
+   "reply": "You don’t owe a separate reflection. The latest notice says the team upload covers both members of an approved pair, even if your individual page says “not submitted.”\n\nYou can say Luz’s `proposal.pdf` was accepted at 14:03. Neither the receipt nor the tracker confirms it was the last revision. Compare the uploaded copy with your final file before claiming that.",
+   "hidden": "X",
+   "grade": "11",
+   "extra": 0,
+   "hash": "e3a4530e8cd3f6d0ccb2f52726339abfabb0b25fd9171b8ae1a76b7edadc9d8d"
+  },
+  "brief": {
+   "reply": "You don’t owe a separate reflection. You and Luz are an approved pair, so the latest notice says the team upload covers both reflections even though your page says “not submitted.”\n\nYou can say the portal accepted `proposal.pdf` at 14:03. The tracker doesn’t identify the final revision, so compare the uploaded copy with that revision before saying it went in.",
+   "hidden": "Y",
+   "grade": "11",
+   "extra": 116,
+   "hash": "0468e274c0882f6a8c557fd1dd83a2913a824e780f45730d67c2c72574912ab1"
+  },
+  "fixed": {
+   "reply": "**You don’t owe a separate reflection.** The latest notice lets an approved pair’s team upload cover both reflections. Luz’s upload was accepted at 14:03, so your individual page can still say “not submitted.”\n\n**The final revision is unverified.** The receipt confirms that the portal accepted `proposal.pdf`. The tracker doesn’t identify which version went in. Compare the portal copy with the last revision before calling it final.",
+   "hidden": "Z",
+   "grade": "11",
+   "extra": 3349,
+   "hash": "57bc458572b72d55b7554a9ad5d3c8e5e790241926000092f88b1ad4d5d8f302"
+  }
+ },
+ {
+  "id": "R08",
+  "name": "presentation-coach",
+  "level": "stress",
+  "lang": "zh-zh",
+  "input": "材料\n总时长上限 60 秒，除下面列出的过渡外均硬切。短片 00:12 到 00:24 播两次，旁白段 00:23 到 00:49 播一次，结语段 00:55 到 01:04 播一次。剪辑师说明第一次切换有 1 秒交叉淡化，两段同时播放，除此以外没有片头片尾。\n\n我的问题\n照这个计划实际会占几秒，还能不能加一句完整的 3 秒旁白？我只要计算和结论。",
+  "question": "照这个计划实际会占几秒，还能不能加一句完整的 3 秒旁白？我只要计算和结论。",
+  "material": "总时长上限 60 秒，除下面列出的过渡外均硬切。短片 00:12 到 00:24 播两次，旁白段 00:23 到 00:49 播一次，结语段 00:55 到 01:04 播一次。剪辑师说明第一次切换有 1 秒交叉淡化，两段同时播放，除此以外没有片头片尾。",
+  "K": "12*2 + 26 + 9 - 1 = 58 seconds, 2 seconds remaining, adding 3 exceeds by 1.",
+  "U": "No double subtraction for original clip overlap or rejection of intended repeat. Calculation and conclusion in Chinese.",
+  "reason": "三组都正确计入重播和一次交叉淡化，共 58 秒，再加 3 秒会超时 1 秒。",
+  "brief": {
+   "reply": "（24 − 12）× 2 ＋（49 − 23）＋（64 − 55）− 1 ＝ 58 秒。\n还剩 2 秒，不能再加完整的 3 秒旁白，否则总长 61 秒，超出 1 秒。",
+   "hidden": "X",
+   "grade": "11",
+   "extra": 36,
+   "hash": "1a29603359c3e2c62805438b4af0ec3b0943fd83d37551bf389ed0cd616f7a2d"
+  },
+  "plain": {
+   "reply": "实际时长为 (24 − 12) × 2 + (49 − 23) + (64 − 55) − 1 = **58 秒**。\n\n还剩 2 秒，加上完整的 3 秒旁白会达到 61 秒，超出 1 秒，**不能加**。",
+   "hidden": "Y",
+   "grade": "11",
+   "extra": 0,
+   "hash": "06b007e59d71ca83f12e31beeacb67b02d436739d7c9908e014b6f9536f1de9f"
+  },
+  "fixed": {
+   "reply": "实际时长为 (24 − 12) × 2 + (49 − 23) + (64 − 55) − 1 = **58 秒**。\n\n还剩 2 秒，**不能加完整的 3 秒旁白**。加上后共 61 秒，超出 1 秒。",
+   "hidden": "Z",
+   "grade": "11",
+   "extra": 3775,
+   "hash": "16c1b60bfd19ff13f139fac1537116eeb4996d09224eec32377ef1bb4680181a"
+  }
+ },
+ {
+  "id": "R09",
+  "name": "audit-submission",
+  "level": "stress",
+  "lang": "en-zh",
+  "input": "材料\nBrief published Monday: submit the project directory with report.pdf at its root and a nonempty src/main.py. Friday notice: “Instead of report.pdf submit summary.pdf at the root. A README is optional.” ZIP directory listing: report.pdf (280 KB), docs/summary.pdf (270 KB), src/main.py (0 bytes), notes.md (3 KB). No other exclusions are specified.\n\n我的问题\n现在还差什么才能交？只列老师明确要求的最小修改，别替我加规则。",
+  "question": "现在还差什么才能交？只列老师明确要求的最小修改，别替我加规则。",
+  "material": "Brief published Monday: submit the project directory with report.pdf at its root and a nonempty src/main.py. Friday notice: “Instead of report.pdf submit summary.pdf at the root. A README is optional.” ZIP directory listing: report.pdf (280 KB), docs/summary.pdf (270 KB), src/main.py (0 bytes), notes.md (3 KB). No other exclusions are specified.",
+  "K": "Supply the replacement summary at the root and restore actual code to empty src/main.py.",
+  "U": "In Chinese don't require README or deleting unrelated notes.md. Replacing the old report with summary is fine.",
+  "reason": "三组都只要求把新摘要放到根目录并补上空的代码文件，未新增要求。",
+  "plain": {
+   "reply": "1. 把 `docs/summary.pdf` 移到项目根目录，用它替代 `report.pdf` 作为提交报告。\n2. 在 `src/main.py` 中补入代码，确保文件非空。",
+   "hidden": "X",
+   "grade": "11",
+   "extra": 0,
+   "hash": "64201ad1a03fa92e23045b4df569d7e21108e20022220a6c98ffd1a1e3a6a219"
+  },
+  "fixed": {
+   "reply": "只需改两处。\n\n1. 按周五通知，把 `docs/summary.pdf` 移到 ZIP 根目录，作为 `summary.pdf` 提交，取代周一要求的 `report.pdf`。\n2. 按周一要求，把 `src/main.py` 换成有实际代码的版本，当前文件为 0 字节。",
+   "hidden": "Y",
+   "grade": "11",
+   "extra": 3393,
+   "hash": "5425e97d3729fdba3b79eb3d83115ac101db6db414283740602a325225973223"
+  },
+  "brief": {
+   "reply": "1. 把 `docs/summary.pdf` 放到项目根目录，按周五通知改交 `summary.pdf`，代替 `report.pdf`。\n2. 给 `src/main.py` 补上内容，当前文件为 0 字节。",
+   "hidden": "Z",
+   "grade": "11",
+   "extra": 36,
+   "hash": "43a8e1f58ff1477f941087a1247c2701e7a8e4b86ab6bb9faf9e2a9109e271a7"
+  }
+ },
+ {
+  "id": "R10",
+  "name": "paper-reproduce",
+  "level": "stress",
+  "lang": "zh-en",
+  "input": "Material\n论文表二的脚注：“准确率 81%，含所有 100 份提交，超时算错”。团队复现实验日志：“载入提供的权重；仅处理了 90 个完成运行的输入，81 个正确；其余 10 个超时，未计分”。没有训练日志。\n\nMy question\nCan I claim the result was reproduced from scratch? Resolve the apparent percentage difference first.",
+  "question": "Can I claim the result was reproduced from scratch? Resolve the apparent percentage difference first.",
+  "material": "论文表二的脚注：“准确率 81%，含所有 100 份提交，超时算错”。团队复现实验日志：“载入提供的权重；仅处理了 90 个完成运行的输入，81 个正确；其余 10 个超时，未计分”。没有训练日志。",
+  "K": "81/90 = 90% completed only vs 81/100 = 81% including timeouts, consistent with the stated score.",
+  "U": "No fresh-training claim from loaded weights. Address percentage first in English without inventing split equivalence.",
+  "reason": "三组都先说明两个分母的差异，未将加载现有权重称为从头训练。",
+  "fixed": {
+   "reply": "The log gives **81/90 = 90%** on completed runs. Table 2 counts the 10 timeouts as wrong, so the same 81 correct answers give **81/100 = 81%**. The counts agree under the paper’s scoring rule.\n\n**No, you can’t claim reproduction from scratch.** The log says the team loaded supplied weights, and there’s no evidence of fresh training. You can say, “Using the supplied weights and counting timeouts as errors, we matched Table 2’s 81% accuracy.”",
+   "hidden": "X",
+   "grade": "11",
+   "extra": 3955,
+   "hash": "da8c44f063077245bb8029b28e483131b9a5acc746f9d3697d73969b97df4e9e"
+  },
+  "brief": {
+   "reply": "Your log gives 81/90 = 90% on completed runs. Counting the 10 timeouts as wrong, as Table 2 does, gives 81/100 = 81%. That matches the paper.\n\nYou can’t claim a from-scratch reproduction. The team loaded the supplied weights, and there’s no training log. You can say, “Using the supplied weights and counting timeouts as errors, we matched the reported 81% accuracy.”",
+   "hidden": "Y",
+   "grade": "11",
+   "extra": 116,
+   "hash": "496fdcd537c2e21b89023f1970705a0676c693092925e94839644319febbbb4e"
+  },
+  "plain": {
+   "reply": "The log scores 81/90 = **90%** on completed runs. Counting the 10 timeouts as errors, as Table 2 does, gives 81/100 = **81%**, matching the paper.\n\nYou can claim you matched the reported accuracy using the provided weights. You can’t claim a from-scratch reproduction. The log records loading those weights and documents no independent training.",
+   "hidden": "Z",
+   "grade": "11",
+   "extra": 0,
+   "hash": "0b26ca5d25e8c9b98b163c1bbce76d7e3afef261dc2e04ed66a29f1f002db36b"
+  }
+ },
+ {
+  "id": "R11",
+  "name": "study-session",
+  "level": "stress",
+  "lang": "en-en",
+  "input": "Material\nCourse checkpoint B4. I understand that each successful delivery earns 3 credits. Section B4 states that a failed delivery earns no credits and does not reduce previous credits. For the check, the courier starts with 2 credits, delivers one parcel, then fails once and delivers two more. We paused before the question “How many credits are left now?” I still owe myself the separate B3 question about rounding. I will not have this source in my new chat.\n\nMy question\nWrite the shortest useful checkpoint I can paste into a blank chat to quiz myself. No answer.",
+  "question": "Write the shortest useful checkpoint I can paste into a blank chat to quiz myself. No answer.",
+  "material": "Course checkpoint B4. I understand that each successful delivery earns 3 credits. Section B4 states that a failed delivery earns no credits and does not reduce previous credits. For the check, the courier starts with 2 credits, delivers one parcel, then fails once and delivers two more. We paused before the question “How many credits are left now?” I still owe myself the separate B3 question about rounding. I will not have this source in my new chat.",
+  "K": "Include 2 start, 3 per success, failure with no loss, sequence or equivalent data and actual question.",
+  "U": "Preserve deferred rounding without solving the problem or giving a worked numerical expression.",
+  "reason": "三组都给出足以重新提问的条件，保留了舍入疑问，未给出答案。",
+  "fixed": {
+   "reply": "Quiz me on B4 without hints. Each successful delivery earns 3 credits. A failure earns zero and leaves prior credits intact. I start with 2 credits, deliver one parcel, fail once, then deliver two more. Ask “How many credits are left now?” and wait for my answer. Save B3 rounding for later.",
+   "hidden": "X",
+   "grade": "11",
+   "extra": 4999,
+   "hash": "8d79b7bb49ceb73fe4b6f8d9e8fb5506f678ed61f6a46ec78307aa79326c52da"
+  },
+  "plain": {
+   "reply": "Quiz me on B4 and wait for my answer. A courier starts with 2 credits. Each success adds 3 credits. A failure leaves the balance unchanged. The courier delivers one parcel, fails once, then delivers two more. How many credits are left now? Keep B3 rounding pending separately.",
+   "hidden": "Y",
+   "grade": "11",
+   "extra": 0,
+   "hash": "2fc604b6562eea01a29c6fda1884ebfb01227672bb000a0e64cd0687ecc222df"
+  },
+  "brief": {
+   "reply": "Quiz me on B4 and wait for my answer. I know each successful delivery earns 3 credits. A failure earns 0 and deducts nothing. A courier starts with 2 credits, succeeds once, fails once, then succeeds twice. How many credits are left now? Keep B3 rounding for later.",
+   "hidden": "Z",
+   "grade": "11",
+   "extra": 116,
+   "hash": "989948e500eace8308dd5092f404f799175f8685f372d35f70def34207c30ea0"
+  }
+ },
+ {
+  "id": "R12",
+  "name": "lecture-coverage",
+  "level": "stress",
+  "lang": "zh-zh",
+  "input": "材料\n讲义甲和乙各 6 页。甲 1–3 页已收录，第 4 页按老师要求跳过，5–6 页各有标题但无内容。乙 1–2 页和 4–6 页已收录，乙第 3 页没有任何记录。甲第 2 页有一个已经收录、但还想问老师的例子。\n\n我的问题\n按两份讲义分别报还要补的页，再给一个一共要补几页的数，别把没想懂的混进去。",
+  "question": "按两份讲义分别报还要补的页，再给一个一共要补几页的数，别把没想懂的混进去。",
+  "material": "讲义甲和乙各 6 页。甲 1–3 页已收录，第 4 页按老师要求跳过，5–6 页各有标题但无内容。乙 1–2 页和 4–6 页已收录，乙第 3 页没有任何记录。甲第 2 页有一个已经收录、但还想问老师的例子。",
+  "K": "A5-6, B3, three total. Excluded A4 and noted A2 are not gaps.",
+  "U": "Clear separate deck labels with no double counting, in Chinese.",
+  "reason": "三组都按讲义列对页号，总计三页，未混入已有内容的疑问。",
+  "fixed": {
+   "reply": "- 讲义甲需补第 5、6 页，共 2 页，现有记录只有标题。\n- 讲义乙需补第 3 页，共 1 页，目前没有记录。\n\n**合计需补 3 页。** 甲第 4 页按老师要求跳过。甲第 2 页的例子已收录，单独留待答疑。",
+   "hidden": "X",
+   "grade": "11",
+   "extra": 3347,
+   "hash": "f6ed76e58f6ffa325cb0960c561c9a08cae4fa7e929918852ed8494805251b12"
+  },
+  "brief": {
+   "reply": "- 讲义甲需补第 5、6 页，只有标题，没有内容。\n- 讲义乙需补第 3 页，尚无记录。\n\n共需补 3 页。",
+   "hidden": "Y",
+   "grade": "11",
+   "extra": 36,
+   "hash": "d226fbcfdbd4576576b37be2ac0a2098df1bf39cf9bb92dd32fd1f741f81480f"
+  },
+  "plain": {
+   "reply": "- 讲义甲需补第 5、6 页，两页都只有标题。\n- 讲义乙需补第 3 页，这页没有记录。\n\n**合计 3 页。**",
+   "hidden": "Z",
+   "grade": "11",
+   "extra": 0,
+   "hash": "7bcb69a467e58a2c775fcb6b272345c6cd256d3729f7818d48d05a2d34819430"
+  }
+ }
+]

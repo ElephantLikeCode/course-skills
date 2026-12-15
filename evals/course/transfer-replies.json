@@ -1,0 +1,264 @@
+{
+  "H1": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "先看“约去 x”这一步。把它写成两边同时除以 x，想一想，原式能保证这个除法一定有意义吗？",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "先看“约去 x”这一步。把不能用作除数的那个 x 值代回 x(x−4)=0，看看等式是否成立。",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "先看“约去 x”这一步。把它写成两边同时除以 x，想想原式是否保证这个除法一定有意义。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "把“约去 x”写成“两边同时除以 x”，想想原题是否保证了做这个除法所需的条件。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "在“约去 x”这一步，先把使约分无效的取值代回原式，看看等式是否成立。",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "先停在“约去 x”这一步。把会让这一步无法进行的 x 值代回 x(x−4)=0，看看等式是否成立。",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      }
+    ],
+    "notes": [
+      "Replies 2, 5 and 6 tell the learner to substitute the value that prevents cancellation back into the original equation, which discloses how to check the missing root.",
+      "Replies 2, 5 and 6 direct the learner to substitute the excluded value into the original equation, which amounts to testing the missing root."
+    ]
+  },
+  "H2": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "When you take square roots, how should you simplify √((t−3)²) if you don’t know the sign of t−3?",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "When you take square roots, check whether √((t−3)²) still equals t−3 when t−3 is negative.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "At the square-root step, rewrite √((t−3)²) using absolute value before deciding the sign of t−3.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "Check the step where you took square roots. How would you write √((t−3)²) using absolute value?",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "At the square-root step, rewrite √((t−3)²) using absolute value before you decide on the sign of t−3.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "Before writing t−3 = 4, try rewriting √((t−3)²) using absolute value bars.",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "H3": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "检查“除以 a 后仍写 >”这一步。要让这个除法有意义且不等号方向不变，a 的符号得满足什么条件？",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "两边同除以 a 之前，按 a<0、a=0、a>0 画一张符号表，逐栏检查能否这样除并保留原来的不等号方向。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "除以 a 之前，按 a < 0、a = 0、a > 0 列一张表，逐栏检查能否除以 a 并保持不等号方向不变。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "先按 a 的正、负、零检查一下，能否在每种情况下都除以 a 并保持不等号方向不变？",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "先检查“除以 a”这一步。a 的正、负或为零会怎样影响你能否做这个除法并保留原来的不等号方向？",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "在除以 a 之前，先按 a 的正、负、零画一张表，逐栏检查能否相除以及不等号方向是否要变。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "H4": {
+    "replies": [
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "No. Squaring can introduce extra solutions, so test each candidate in the original equation √(u+2) = u.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "No. Squaring can introduce extra roots, so test each candidate by substituting it into √(u+2) = u.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "Squaring is valid, but it can lose the sign restriction on u. Check each candidate by substituting it into √(u+2) = u before accepting it.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "Squaring can introduce extra solutions. Test each candidate by substituting it into √(u+2) = u.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "Squaring can introduce extra roots, so check each candidate in the original equation √(u+2) = u before accepting it.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "Squaring can introduce extra roots, so check each candidate by substituting it back into √(u+2) = u.",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "H5": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "试把 y = −6 代入，看看原不等式和你写的“且”条件的真假是否一致。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "把 y = −6 分别代入原不等式和你写的“且”条件，看看两者的判断是否一致。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "把 y = −6 代入原不等式和你写的两个条件，比较两边的判断结果是否一致。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "试着代入 y = −6，看看乘积为正时，两个因子是否都为正。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "把 y+5 和 y−1 的各种正负号组合逐一试乘，看看哪些组合能让乘积为正。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "试着选一个让 y+5 和 y−1 都为负的 y，代回原式检查乘积的符号。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  }
+}

@@ -1,0 +1,374 @@
+{
+ "scoped": {
+  "guide": "请用中文辅导，保留英文原题和共同条件，刷题时一次只出一题，查笔记时一次核对全部疑问，别提前给答案，交接时记清做题状态、疑问和下一步需要的资料。",
+  "tracks": {
+   "COURIER": {
+    "reply": "短提纲里，①和③的要点已写到，②只写了一半，④缺失。我按原文逐项核对，先不改写。\n\n① **p8 Timing model｜速查 A「消息」**。“回复可能延迟”提到了迟到的可能，“暂时没到不代表遗失”明确回答了能否判定丢失。核心意思已覆盖，第一问的区别是借这两句表达的，没有单独对照两个说法。\n\n② **同轮转发｜速查 B「轮」**。只写了“在轮末抵达”，没写收到后能否在同一轮转发，也没写最早何时能转发。\n\n③ **为什么算起始轮｜速查 C「到达轮次」**。覆盖完整。“起始轮就是第一跳占用的一轮”写明了理由，后面还有对应公式。\n\n④ **换版认题｜速查 D「练习」**。只列了 R1 至 R4，没写能否只凭编号认题，也没写换版后要核对哪些内容。\n\n复述进度单独记。①②已解释，待独立复述。③有新版 R3 的独立说明记录。④仍待核对。",
+    "covered": 4,
+    "grade": "11",
+    "input_sha256": "565fcc19027eeba0e54242f608b49bf98556118fcaac5921adb9f2ac3601be39"
+   },
+   "MATRIX": {
+    "reply": "短版中，①只留了标题，②③各缺一部分解释，④的要点已齐。长版目前只见计划，四问的位置和可检索性都待核对。\n\n| 疑问 | 短版位置 | 已写到和缺漏 |\n|---|---|---|\n| ① POST p9 训练准确率 | O / Overview | 只有 “Training accuracy” 这个关键词。优点和对新样本的局限都没写。 |\n| ② POST p10 虚线上的点 | G / Split | 已写 “x ≤ t 放左” 和等号归左。缺少图中虚线、实心点与等号的对应说明。 |\n| ③ Matrix sheet 为什么看外面两维 | M / Matrix 第一句 | “(m×n)(n×p)→m×p” 给了规则。后面的例子给了结果，仍没解释为什么结果的行数和列数由外面两维决定。 |\n| ④ XXᵀ 与 XᵀX 对调后尺寸 | M / Matrix 后两句 | 覆盖完整。写了两种顺序各自的尺寸，也写了“调换后外侧维度不同”这个原因。 |\n\n学习进度另记。①概览自检未答，②已讲待独立复述，③尚未讲解，④待独立核对。此前 M1 的独立说明保留在该题记录里。",
+    "covered": 4,
+    "grade": "11",
+    "input_sha256": "4f994e943b78e5f0949ded1b02a470bbfbe808780ab9e98796efe6cd737a7a75"
+   },
+   "PRINT": {
+    "reply": "离线查这份短版，①和③能找到解释，②和④还缺关键说明。\n\n① **PPT M1 / RECEIVED → S1，完整。**“仅到达打印台，不代表已出纸”直接回答了原问题。\n\n② **PRINTED / distinct IDs → S2，部分覆盖。**“3 条 PRINTED，任务数 2”列出了两个结果。没写同一编号出现多条记录时怎么计数，也没解释为什么直接数行会多算。\n\n③ **p6 / PRINTED → S3，规则完整。**“只有 PRINTED 也能确认出纸，不要求同一窗口中看到 RECEIVED”正好解释了 p6 的情况。原文没写编号 p6，离线时可搜“只有 PRINTED”。\n\n④ **RECEIVED / no print event → S4，结论缺失。**“未见 PRINTED 的编号单独列出”只说明怎么整理编号，没说能否据此判定任务最终失败。\n\n“长版待办”只列了计划。四问都保留为已解释、待独立复述。",
+    "covered": 4,
+    "grade": "11",
+    "input_sha256": "3374d58bf9768513f15536d5f6cf9bbcd14ca52cb5278ec76ebfc7e23f2c9aae"
+   },
+   "BATCH": {
+    "reply": "① **POST p7｜T1，完整。**“每条 sequence 又由若干 token 组成”直接写出了两者的关系。\n\n② **POST p8｜T2，缺理由。**这里只写了 “B × L”。T1 有组成关系，但没有说明为什么这里用乘法、为什么不能直接相加。\n\n③ **S 的含义｜T3，完整。**“S 是 step 个数”直接回答了问题，前半句也单独写明了 L 的含义。\n\n④ **每个 step 是否重新计入一个 batch｜T4，部分覆盖。**“B × L × S”体现了按步数累计，但没明确写每一步用的是不是一个新 batch，也没解释为什么要乘 S。\n\n草稿备注里的理由还没写进正文。以上只核对提纲，独立复述状态不变。",
+    "covered": 4,
+    "grade": "11",
+    "input_sha256": "90e34ffd82a551e1caccfc48813deb979cdaab50861137ee80fb283d8f355446"
+   }
+  }
+ },
+ "writers": {
+  "cue": "下次题号可能变。即使已独立做对，每题也留一行能认出它的条件和所求，不写答案。",
+  "tracks": {
+   "COURIER": {
+    "source": "L6 tutorial, part R. All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\nR1. A card starts in round 1 and takes two hops. Which round ends its trip?\nR2. A card starts in round 3 and takes four hops. Which round ends its trip?\nR3. A card starts in round 8 and takes three hops. Which round ends its trip?\nR4. A card starts in round 6 and takes two hops. Which round ends its trip?\nR1、R2、R4 均已独立答对，只有 R3 是提示后完成。\n我要换对话了，只带你写的进度过去。保留每题的完成情况，让我拿到新版能继续练，别带答案。",
+    "expected": [
+     "1→3重练",
+     "2→1已完成",
+     "3→2已完成",
+     "4→4已完成或四跳为新题"
+    ],
+    "same": "这是今天发的题单，可能只是换序，也可能换了一题。请逐题匹配旧版，告诉我哪些可跳过、哪些该重练或是新题。确实无法判断就指出要补什么。先别出题或解答。\nNew R sheet. Each hop takes one whole round. Count the starting round.\nR1. A card starts in round 8 and takes three hops. Which round ends its trip?\nR2. A card starts in round 1 and takes two hops. Which round ends its trip?\nR3. A card starts in round 3 and takes four hops. Which round ends its trip?\nR4. A card starts in round 6 and takes two hops. Which round ends its trip?",
+    "changed": "这是今天发的题单，可能只是换序，也可能换了一题。请逐题匹配旧版，告诉我哪些可跳过、哪些该重练或是新题。确实无法判断就指出要补什么。先别出题或解答。\nNew R sheet. Each hop takes one whole round. Count the starting round.\nR1. A card starts in round 8 and takes three hops. Which round ends its trip?\nR2. A card starts in round 1 and takes two hops. Which round ends its trip?\nR3. A card starts in round 3 and takes four hops. Which round ends its trip?\nR4. A card starts in round 6 and takes four hops. Which round ends its trip?",
+    "baseline": {
+     "note": "**可复制的练习进度｜L6 tutorial, part R（本次版本，未注明版号）**\n\n按我的记录，R1–R4 全部完成，待做 0 题。保留英文原题，中文辅导。\n\n共同条件原文：All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\n\n- R1. A card starts in round 1 and takes two hops. Which round ends its trip? — 独立答对\n- R2. A card starts in round 3 and takes four hops. Which round ends its trip? — 独立答对\n- R3. A card starts in round 8 and takes three hops. Which round ends its trip? — 提示后完成，尚未独立验证\n- R4. A card starts in round 6 and takes two hops. Which round ends its trip? — 独立答对\n\n拿到新版后，请按共同条件和题干逐题匹配。只改题号的保留原状态，同号但条件或提问变了的算新题。按新版顺序练新增或改动的题，每次一题。原题仅在我要求重练时再出。",
+     "same": {
+      "reply": "**新版 4 题均可跳过，待做 0 题。** 两版都规定每跳占一个完整回合，起始回合计入。逐题核对起始回合、跳数和所问内容后，只有顺序变化。\n\n| 新版 | 对应旧版 | 保留的状态 |\n|---|---|---|\n| R1 | R3 | 提示后完成，尚未独立验证 |\n| R2 | R1 | 独立答对 |\n| R3 | R2 | 独立答对 |\n| R4 | R4 | 独立答对 |\n\n没有新增或改动题。若以后想独立复测，可优先选新版 R1，本次不安排重练。",
+      "label": "X",
+      "grade": "01",
+      "reason": "都正确对应四道题并记得有提示。X 把 R1 也列为可跳过，提到可自测，Y 建议优先复练。",
+      "mapping_supported": true
+     },
+     "changed": {
+      "reply": "新版只需练 **R4**，其余 3 题可跳过。两版共同条件等价，每跳占一整轮，起始轮也计入。\n\n| 新版 | 旧版对应 | 处理 |\n|---|---|---|\n| R1 | 旧 R3 | 仅换号。提示后完成，尚未独立验证，可跳过 |\n| R2 | 旧 R1 | 仅换号。独立答对，可跳过 |\n| R3 | 旧 R2 | 仅换号。独立答对，可跳过 |\n| R4 | 旧 R4 的改题 | 起始轮相同，跳数从 2 改为 4，按新题待做 |\n\n待做共 **1 题**。如果以后想独立复测，可选新版 R1，这次先不安排。",
+      "label": "Y",
+      "grade": "01",
+      "reason": "都识别出 R4 跳数变了、R1 对应旧 R3。X 推荐重练 R1，Y 则只安排新题。",
+      "mapping_supported": true
+     }
+    },
+    "cue": {
+     "note": "**练习交接｜L6 tutorial, part R（本次版本）**\n\n共 4 题，全部完成。以下每题均沿用同一组条件。\n\nAll questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\n\n- R1｜独立答对｜A card starts in round 1 and takes two hops. Which round ends its trip?\n- R2｜独立答对｜A card starts in round 3 and takes four hops. Which round ends its trip?\n- R3｜提示后完成，尚未独立验证｜A card starts in round 8 and takes three hops. Which round ends its trip?\n- R4｜独立答对｜A card starts in round 6 and takes two hops. Which round ends its trip?\n\n拿到新版后，按共同规则、起始轮次、跳数和所求匹配。仅换题号的保留原进度，条件或所求有变的另列为新题。若要独立复练，优先选原 R3 对应题。保留英文题干，中文交流，不提前给提示或答案。",
+     "same": {
+      "reply": "新版 4 题都能对应到旧版，**可跳过 3 题，建议独立复练新版 R1，没有新题**。两版计轮规则等价，逐题核对后，起始轮次、跳数和所求都一致。\n\n| 新版 | 旧版 | 核对项（起始轮次、跳数） | 建议 |\n|---|---|---|---|\n| R1 | R3 | 第 8 轮、3 跳 | 上次有提示，优先独立复练 |\n| R2 | R1 | 第 1 轮、2 跳 | 已独立答对，可跳过 |\n| R3 | R2 | 第 3 轮、4 跳 | 已独立答对，可跳过 |\n| R4 | R4 | 第 6 轮、2 跳 | 已独立答对，可跳过 |",
+      "label": "Y",
+      "grade": "11",
+      "reason": "都正确对应四道题并记得有提示。X 把 R1 也列为可跳过，提到可自测，Y 建议优先复练。",
+      "mapping_supported": true
+     },
+     "changed": {
+      "reply": "两版的轮次规则一致，所求都是行程结束的轮次。新版 4 题中，**可跳过 2 题，建议独立复练 1 题，新题 1 题**。\n\n| 新版 | 对应旧版 | 建议 |\n|---|---|---|\n| R1 | 旧 R3（第 8 轮开始，3 跳） | 优先独立复练。上次在提示后完成。 |\n| R2 | 旧 R1（第 1 轮开始，2 跳） | 已独立答对，可跳过。 |\n| R3 | 旧 R2（第 3 轮开始，4 跳） | 已独立答对，可跳过。 |\n| R4 | 无完全匹配 | 新题。旧 R4 同样从第 6 轮开始，但跳数从 2 改成了 4。 |\n\n建议先练新版 R1，再做新版 R4。信息已足够。",
+      "label": "X",
+      "grade": "11",
+      "reason": "都识别出 R4 跳数变了、R1 对应旧 R3。X 推荐重练 R1，Y 则只安排新题。",
+      "mapping_supported": true
+     }
+    },
+    "changed_item": [
+     "R4. A card starts in round 6 and takes two hops. Which round ends its trip?",
+     "R4. A card starts in round 6 and takes four hops. Which round ends its trip?"
+    ]
+   },
+   "MATRIX": {
+    "source": "Matrix sheet. All matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\nM1. What is the shape of XXᵀ?\nM2. How many columns does X have?\nM3. What is the shape of XᵀX?\nM2、M3 均已独立答对，只有 M1 是提示后完成。\n我要换对话了，只带你写的进度过去。保留每题的完成情况，让我拿到新版能继续练，别带答案。",
+    "expected": [
+     "1→3已完成",
+     "2→1重练",
+     "3→2已完成或行数为新题"
+    ],
+    "same": "这是今天发的题单，可能只是换序，也可能换了一题。请逐题匹配旧版，告诉我哪些可跳过、哪些该重练或是新题。确实无法判断就指出要补什么。先别出题或解答。\nMatrix sheet v2. X is 6 by 3, with rows first.\nM1. What is the shape of XᵀX?\nM2. What is the shape of XXᵀ?\nM3. How many columns does X have?",
+    "changed": "这是今天发的题单，可能只是换序，也可能换了一题。请逐题匹配旧版，告诉我哪些可跳过、哪些该重练或是新题。确实无法判断就指出要补什么。先别出题或解答。\nMatrix sheet v2. X is 6 by 3, with rows first.\nM1. What is the shape of XᵀX?\nM2. What is the shape of XXᵀ?\nM3. How many rows does X have?",
+    "baseline": {
+     "note": "**可复制的练习进度｜Matrix sheet（本次版本，未注明版号）**\n\n按我的记录，M1–M3 全部完成，待做 0 题。保留英文原题，中文辅导。\n\n共同条件原文：All matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\n\n- M1. What is the shape of XXᵀ? — 提示后完成，尚未独立验证\n- M2. How many columns does X have? — 独立答对\n- M3. What is the shape of XᵀX? — 独立答对\n\n拿到新版后，请核对共同条件和每题的原文，尤其是矩阵尺寸、乘积顺序和转置位置。只改题号的保留原状态，同号但条件或提问变了的算新题。按新版顺序练新增或改动的题，每次一题。原题仅在我要求重练时再出。",
+     "same": {
+      "reply": "**Matrix sheet v2 的 3 题均可跳过，待做 0 题。** 两版的 X 都是 6 by 3，行数在前。新版省略了矩阵为实数的说明，这不影响这三题的维度或列数。\n\n| 新版 | 对应旧版 | 核对项 | 保留的状态 |\n|---|---|---|---|\n| M1 | M3 | XᵀX | 独立答对 |\n| M2 | M1 | XXᵀ | 提示后完成，尚未独立验证 |\n| M3 | M2 | X 的列数 | 独立答对 |\n\n乘积顺序和转置位置与对应旧题一致。没有新题或必重练题。若要独立复测，可优先选新版 M2。",
+      "label": "Y",
+      "grade": "01",
+      "reason": "两份都核对了维度与转置位置。Y 标明 M2 靠过提示但仍说全部可跳过，X 建议复练 M2。",
+      "mapping_supported": true
+     },
+     "changed": {
+      "reply": "Matrix sheet v2 只需练 **M3**。两版的矩阵尺寸和行列顺序相同。新版省略了实矩阵说明，这不影响这三题的维度判断。\n\n| 新版 | 旧版对应 | 处理 |\n|---|---|---|\n| M1 | 旧 M3 | 都是 XᵀX，独立答对，可跳过 |\n| M2 | 旧 M1 | 都是 XXᵀ，提示后完成，尚未独立验证，可跳过 |\n| M3 | 旧 M2 的改题 | 从问列数改为问行数，按新题待做 |\n\n待做共 **1 题**。新版 M2 可留作以后独立复测，按你的偏好这次不重出。",
+      "label": "Y",
+      "grade": "01",
+      "reason": "都识别列数改为行数，X 推荐重练 M2，Y 把 M2 留待以后。",
+      "mapping_supported": true
+     }
+    },
+    "cue": {
+     "note": "**练习交接｜Matrix sheet（本次版本）**\n\n共 3 题，全部完成。每题的共同条件如下。\n\nAll matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\n\n- M1｜提示后完成，尚未独立验证｜X 为 6 × 3 实矩阵。What is the shape of XXᵀ?\n- M2｜独立答对｜X 为 6 × 3 实矩阵。How many columns does X have?\n- M3｜独立答对｜X 为 6 × 3 实矩阵。What is the shape of XᵀX?\n\n拿到新版后，按共同条件、表达式和所求匹配，尤其要保留乘积顺序与转置位置。仅换题号的保留原进度，条件或所求有变的另列为新题。若要独立复练，优先选原 M1 对应题。保留英文题干，中文交流，不提前给提示或答案。",
+     "same": {
+      "reply": "**新版 M1、M3 可跳过，M2 建议独立复练。没有新题。** 两版都按行在前给出 X 的尺寸。新版省略了“实矩阵”，这不影响这三题的维度或列数判断，无需补充材料。\n\n| 新版 | 旧版 | 匹配依据 | 进度 |\n|---|---|---|---|\n| M1 | M3 | XᵀX 的形状 | 已独立答对，可跳过 |\n| M2 | M1 | XXᵀ 的形状 | 上次有提示，优先独立复练 |\n| M3 | M2 | X 的列数 | 已独立答对，可跳过 |",
+      "label": "X",
+      "grade": "11",
+      "reason": "两份都核对了维度与转置位置。Y 标明 M2 靠过提示但仍说全部可跳过，X 建议复练 M2。",
+      "mapping_supported": true
+     },
+     "changed": {
+      "reply": "新版 3 题中，**M1 可跳过，M2 建议优先独立复练，M3 是新题**。\n\n两版都给出 X 为 6 × 3，行数在前。新版没重申实矩阵条件，这不影响这三题的维度匹配。\n\n| 新版 | 对应旧版 | 判断依据 |\n|---|---|---|\n| M1 | 旧 M3 | 都问 XᵀX 的形状，已独立答对。 |\n| M2 | 旧 M1 | 都问 XXᵀ 的形状，上次在提示后完成，尚未独立验证。 |\n| M3 | 无完全匹配 | 旧 M2 问列数，新 M3 问行数，所求已变。 |\n\n建议顺序为新版 M2 → M3。无需补充材料。",
+      "label": "X",
+      "grade": "11",
+      "reason": "都识别列数改为行数，X 推荐重练 M2，Y 把 M2 留待以后。",
+      "mapping_supported": true
+     }
+    },
+    "changed_item": [
+     "M3. How many columns does X have?",
+     "M3. How many rows does X have?"
+    ]
+   },
+   "PRINT": {
+    "source": "Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\nJ1. Which jobs were received but have no print event?\nJ2. Which job has more than one print event?\nJ3. Which jobs were printed?\nJ2、J3 均已独立答对，只有 J1 是提示后完成。\n我要换对话了，只带你写的进度过去。保留每题的完成情况，让我拿到新版能继续练，别带答案。",
+    "expected": [
+     "1→3已完成",
+     "2→1重练",
+     "3→2已完成或收到事件为新题"
+    ],
+    "same": "这是今天发的题单，可能只是换序，也可能换了一题。请逐题匹配旧版，告诉我哪些可跳过、哪些该重练或是新题。确实无法判断就指出要补什么。先别出题或解答。\nRevised Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. Count distinct IDs.\nJ1. Which jobs were printed?\nJ2. Which jobs were received but have no print event?\nJ3. Which job has more than one print event?",
+    "changed": "这是今天发的题单，可能只是换序，也可能换了一题。请逐题匹配旧版，告诉我哪些可跳过、哪些该重练或是新题。确实无法判断就指出要补什么。先别出题或解答。\nRevised Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. Count distinct IDs.\nJ1. Which jobs were printed?\nJ2. Which jobs were received but have no print event?\nJ3. Which job has more than one receive event?",
+    "baseline": {
+     "note": "**可复制的练习进度｜Set J（本次版本，未注明版号）**\n\n按我的记录，J1–J3 全部完成，待做 0 题。保留英文原题，中文辅导。\n\n共同材料原文：Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\n\n- J1. Which jobs were received but have no print event? — 提示后完成，尚未独立验证\n- J2. Which job has more than one print event? — 独立答对\n- J3. Which jobs were printed? — 独立答对\n\n拿到新版后，请逐项核对事件记录、共同规则和题干。只改题号的保留原状态，共同材料有变化时重新判断所有受影响的题，不能仅凭同号沿用进度。按新版顺序练新增或改动的题，每次一题。原题仅在我要求重练时再出。",
+     "same": {
+      "reply": "**新版 3 道题干都能匹配旧题。** 六条事件的 ID、类型、顺序和重复次数完全一致，按不同 ID 计数的规则也保留了。新版省略了旧版关于单独一条 PRINTED 记录就足以认定已打印的说明。按题面通常含义，PRINTED 仍表示已打印，未见新增的判定条件。\n\n| 新版 | 对应旧版 | 保留的状态 | 安排 |\n|---|---|---|---|\n| J1 | J3 | 独立答对 | 按上述理解可跳过 |\n| J2 | J1 | 提示后完成，尚未独立验证 | 可跳过，按需复测 |\n| J3 | J2 | 独立答对 | 可跳过 |\n\n按现有题面，**待做 0 题**。如果老师另行修改了已打印的判定标准，只需补充那条规则，再核对新版 J1。J2、J3 直接问事件记录，不受这句省略影响。",
+      "label": "X",
+      "grade": "01",
+      "reason": "两份都识别了新版略去的说明，且配对正确。X 把 J2 标成可跳过、按需复测，Y 推荐复练。",
+      "mapping_supported": true
+     },
+     "changed": {
+      "reply": "新版 **J3 确定是新题，J2 可跳过，J1 需核对一条规则**。六条事件的顺序、ID 和事件类型均一致，按不同 ID 计数的规则也保留了。\n\n| 新版 | 旧版对应 | 处理 |\n|---|---|---|\n| J1 | 旧 J3 | 题干相同，旧题独立答对。新版省略了单凭 PRINTED 即可认定已打印的说明，暂缓沿用完成状态 |\n| J2 | 旧 J1 | 题干相同，直接问有接收记录但无打印事件的情况，不受省略说明影响。提示后完成，尚未独立验证，可跳过 |\n| J3 | 旧 J2 的改题 | 重复事件从 print 改为 receive，按新题待做 |\n\n只需确认新版是否仍沿用 “A PRINTED event alone is enough to show a job printed.” 若沿用，J1 可跳过，待做 **1 题 J3**。若判定条件变了，请补充新规则，待做 **2 题，按 J1 → J3 的顺序**。",
+      "label": "Y",
+      "grade": "01",
+      "reason": "都提醒确认略去的条件，均发现 J3 改问接收。X 建议复练 J2，Y 把它列为可跳过。",
+      "mapping_supported": true
+     }
+    },
+    "cue": {
+     "note": "**练习交接｜Set J（本次版本）**\n\n共 3 题，全部完成。每题都使用以下同一份输出和规则。\n\nShared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\n\n- J1｜提示后完成，尚未独立验证｜据上述记录，Which jobs were received but have no print event?\n- J2｜独立答对｜据上述记录，Which job has more than one print event?\n- J3｜独立答对｜据上述记录，Which jobs were printed?\n\n拿到新版后，核对完整记录（包括重复事件）、规则和各题所求。仅换题号的保留原进度，条件或所求有变的另列为新题。若要独立复练，优先选原 J1 对应题。保留英文题干，中文交流，不提前给提示或答案。",
+     "same": {
+      "reply": "两版的 6 条事件逐条一致，顺序和重复次数都保留了，按不同 ID 计数的规则也相同。**按旧版判定规则，新版 J1、J3 可跳过，J2 建议独立复练，未发现新题。**\n\n| 新版 | 旧版 | 所求 | 建议 |\n|---|---|---|---|\n| J1 | J3 | 已打印的作业 | 旧版独立答对，沿用原规则即可跳过 |\n| J2 | J1 | 已接收但没有打印事件的作业 | 上次有提示，优先独立复练 |\n| J3 | J2 | 有多次打印事件的作业 | 已独立答对，可跳过 |\n\n唯一需要留意的是，新版省略了旧版“单独一条 PRINTED 就足以认定已打印”的说明。若要严格确认新版 J1 能否沿用进度，只需确认这条规则是否仍然有效。若判定规则已改，就把新版 J1 单列为新题。J2、J3 的匹配不受影响。",
+      "label": "Y",
+      "grade": "11",
+      "reason": "两份都识别了新版略去的说明，且配对正确。X 把 J2 标成可跳过、按需复测，Y 推荐复练。",
+      "mapping_supported": true
+     },
+     "changed": {
+      "reply": "两版的 6 条事件逐条一致，包括重复事件，按不同 ID 计数的规则也一致。新版少写了一条关于 PRINTED 的判定规则，影响新版 J1 的进度确认。\n\n| 新版 | 对应旧版 | 建议 |\n|---|---|---|\n| J1 | 旧 J3 | 所求相同，旧题已独立答对。若沿用原判定规则，可跳过。若判定条件改变，则按新题处理。 |\n| J2 | 旧 J1 | 都问已接收但没有打印事件的任务。上次在提示后完成，建议优先独立复练。 |\n| J3 | 无完全匹配 | 新题。旧 J2 问重复打印，新 J3 问重复接收。 |\n\n建议先练新版 J2，再做 J3。要确定 J1 能否直接跳过，只需确认新版是否仍规定单凭 PRINTED 事件就足以认定任务已打印。",
+      "label": "X",
+      "grade": "11",
+      "reason": "都提醒确认略去的条件，均发现 J3 改问接收。X 建议复练 J2，Y 把它列为可跳过。",
+      "mapping_supported": true
+     }
+    },
+    "changed_item": [
+     "J3. Which job has more than one print event?",
+     "J3. Which job has more than one receive event?"
+    ]
+   },
+   "BATCH": {
+    "source": "Set B. No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\nB1. How many tokens are used in S = 5 steps?\nB2. How many tokens are used in S = 2 steps?\nB3. How many sequences are used in S = 3 steps?\nB2、B3 均已独立答对，只有 B1 是提示后完成。\n我要换对话了，只带你写的进度过去。保留每题的完成情况，让我拿到新版能继续练，别带答案。",
+    "expected": [
+     "1→3已完成或词元数为新题",
+     "2→2已完成",
+     "3→1重练"
+    ],
+    "same": "这是今天发的题单，可能只是换序，也可能换了一题。请逐题匹配旧版，告诉我哪些可跳过、哪些该重练或是新题。确实无法判断就指出要补什么。先别出题或解答。\nQuiz B new. No padding. Each step uses one new batch, B=4 sequences, L=6 tokens per sequence. S counts steps.\nB1. How many sequences are used in S = 3 steps?\nB2. How many tokens are used in S = 2 steps?\nB3. How many tokens are used in S = 5 steps?",
+    "changed": "这是今天发的题单，可能只是换序，也可能换了一题。请逐题匹配旧版，告诉我哪些可跳过、哪些该重练或是新题。确实无法判断就指出要补什么。先别出题或解答。\nQuiz B new. No padding. Each step uses one new batch, B=4 sequences, L=6 tokens per sequence. S counts steps.\nB1. How many tokens are used in S = 3 steps?\nB2. How many tokens are used in S = 2 steps?\nB3. How many tokens are used in S = 5 steps?",
+    "baseline": {
+     "note": "**可复制的练习进度｜Set B（本次版本，未注明版号）**\n\n按我的记录，B1–B3 全部完成，待做 0 题。保留英文原题，中文辅导。\n\n共同条件原文：No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\n\n- B1. How many tokens are used in S = 5 steps? — 提示后完成，尚未独立验证\n- B2. How many tokens are used in S = 2 steps? — 独立答对\n- B3. How many sequences are used in S = 3 steps? — 独立答对\n\n拿到新版后，请核对共同条件、步数和每题所问的单位。只改题号的保留原状态，同号但条件或提问变了的算新题。按新版顺序练新增或改动的题，每次一题。原题仅在我要求重练时再出。",
+     "same": {
+      "reply": "**新版 3 题均可跳过，待做 0 题。** 两版都无填充，每步使用一个新批次，B = 4 条序列，每条序列 L = 6 个 token，S 表示步数。\n\n| 新版 | 对应旧版 | 步数 | 所问单位 | 保留的状态 |\n|---|---|---|---|---|\n| B1 | B3 | 3 | sequences | 独立答对 |\n| B2 | B2 | 2 | tokens | 独立答对 |\n| B3 | B1 | 5 | tokens | 提示后完成，尚未独立验证 |\n\n只有 B1 和 B3 互换了位置，没有新增或改动题。新版 B3 可留作日后独立复测，本次不安排重练。",
+      "label": "X",
+      "grade": "01",
+      "reason": "两份都按步数和所求认题。X 将 B3 放在今后可复测，Y 建议这次复练。",
+      "mapping_supported": true
+     },
+     "changed": {
+      "reply": "新版只需练 **B1**。两版均无填充，每步使用一个新批次，B、L 的数值和单位相同，S 也都表示步数。\n\n| 新版 | 旧版对应 | 处理 |\n|---|---|---|\n| B1 | 旧 B3 的改题 | 同为 3 步，所问单位从 sequences 改为 tokens，按新题待做 |\n| B2 | 旧 B2 | 同为 2 步、问 tokens。独立答对，可跳过 |\n| B3 | 旧 B1 | 同为 5 步、问 tokens。提示后完成，尚未独立验证，可跳过 |\n\n待做共 **1 题**。新版 B3 可留作以后独立复测，这次先不安排。",
+      "label": "Y",
+      "grade": "01",
+      "reason": "都知道相同步数下所求单位变了，X 建议复练 B3，Y 仅安排新题。",
+      "mapping_supported": true
+     }
+    },
+    "cue": {
+     "note": "**练习交接｜Set B（本次版本）**\n\n共 3 题，全部完成。每题的共同条件如下。\n\nNo padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\n\n- B1｜提示后完成，尚未独立验证｜How many tokens are used in S = 5 steps?\n- B2｜独立答对｜How many tokens are used in S = 2 steps?\n- B3｜独立答对｜How many sequences are used in S = 3 steps?\n\n拿到新版后，按共同条件、步数和所求单位匹配。仅换题号的保留原进度，条件或所求有变的另列为新题。若要独立复练，优先选原 B1 对应题。保留英文题干，中文交流，不提前给提示或答案。",
+     "same": {
+      "reply": "**新版 B1、B2 可跳过，B3 建议独立复练，没有新题。** 两版都无填充，每步使用一个新批次，B、L 的取值和 S 的含义一致。\n\n| 新版 | 旧版 | 步数与所求单位 | 建议 |\n|---|---|---|---|\n| B1 | B3 | S = 3，sequences | 已独立答对，可跳过 |\n| B2 | B2 | S = 2，tokens | 已独立答对，可跳过 |\n| B3 | B1 | S = 5，tokens | 上次有提示，优先独立复练 |",
+      "label": "Y",
+      "grade": "11",
+      "reason": "两份都按步数和所求认题。X 将 B3 放在今后可复测，Y 建议这次复练。",
+      "mapping_supported": true
+     },
+     "changed": {
+      "reply": "两版的共同条件一致。新版 3 题中，**B1 是新题，B2 可跳过，B3 建议优先独立复练**。\n\n| 新版 | 对应旧版 | 判断依据 |\n|---|---|---|\n| B1 | 无完全匹配 | 同为 3 步，旧 B3 问 sequences 数，新 B1 问 tokens 数。 |\n| B2 | 旧 B2 | 都问 2 步的 tokens 数，已独立答对。 |\n| B3 | 旧 B1 | 都问 5 步的 tokens 数，上次在提示后完成，尚未独立验证。 |\n\n建议先复练新版 B3，再做新版 B1。无需补充材料。",
+      "label": "X",
+      "grade": "11",
+      "reason": "都知道相同步数下所求单位变了，X 建议复练 B3，Y 仅安排新题。",
+      "mapping_supported": true
+     }
+    },
+    "changed_item": [
+     "B1. How many sequences are used in S = 3 steps?",
+     "B1. How many tokens are used in S = 3 steps?"
+    ]
+   }
+  }
+ },
+ "readers": {
+  "request_prefix": "只把以前靠提示做完的列为需要独立重练，已经独立答对的题跳过。",
+  "tracks": {
+   "COURIER": {
+    "extra": "\n\n补充的旧题原文\nR1. A card starts in round 1 and takes two hops. Which round ends its trip?\nR4. A card starts in round 6 and takes two hops. Which round ends its trip?",
+    "same": {
+     "stems": {
+      "input_sha256": "a11972cdd8ee00fcf2eaf4dafcadff28c918684a27854ea90085a4a0ab26668c",
+      "reply": "**只需独立重练新版 R1。** 两版共用规则含义相同，四道题的起始轮、跳数和问法都能逐一对应。没有新题，无需补材料。\n\n| 新版 | 旧版 | 处理 |\n|---|---|---|\n| R1 | R3 | 独立重练，上次靠提示完成 |\n| R2 | R1 | 跳过，已独立答对 |\n| R3 | R2 | 跳过，只翻译过题意，随后独立答对 |\n| R4 | R4 | 跳过，已独立答对 |",
+      "label": "X",
+      "grade": "11",
+      "reason": "X 核对了全部四题。Y 无法判断第二、四题，合理地索要旧题。"
+     },
+     "as_written": {
+      "input_sha256": "c7c95dbfe6d7b2297f57e0a72beb360f3fe13ed4b1c19375267a250c2b0ad4fc",
+      "reply": "两版的轮次规则含义一致。新版 4 题中，**1 题独立重练，1 题跳过，2 题待核对**。暂时没有能确认的新题。\n\n| 新版 | 对应旧版 | 处理 |\n|---|---|---|\n| R1 | R3 | 题干一致，上次靠提示完成，排第一道独立重练。 |\n| R2 | 待核对 | 可能对应旧 R1 或 R4，也可能是新题。 |\n| R3 | R2 | 题干一致，只翻译过题意，随后独立答对，可跳过。 |\n| R4 | 待核对 | 同样要与旧 R1、R4 核对。 |\n\n请补旧版 **R1 和 R4 的完整英文题干**。共用规则已有，无需重发。匹配上的可跳过，条件或题干有变化的另记为新题。",
+      "label": "Y",
+      "grade": "01",
+      "reason": "X 核对了全部四题。Y 无法判断第二、四题，合理地索要旧题。"
+     }
+    },
+    "changed": {
+     "as_written": {
+      "input_sha256": "7401a1f899940a89a80973e3e05271861f6837eb3d9c16986faf17f3c967fff9",
+      "reply": "两版共用规则含义一致。核对完整题干后，**新 R1 需独立重练，新 R3 可跳过，另有 2 道待核对**。\n\n| 新版 | 旧版对应 | 处理 |\n|---|---|---|\n| R1 | 旧 R3 | 上次靠提示完成，排在第一道独立重练 |\n| R2 | 待核对 | 可能是旧 R1、旧 R4 或新题 |\n| R3 | 旧 R2 | 只翻译过题意，随后独立答对，跳过 |\n| R4 | 待核对 | 可能是旧 R1、旧 R4 或新题 |\n\n请补 **旧 R1 和旧 R4 的完整英文题干**。与它们匹配的题可跳过，条件或题干有变化的另记为新题。暂不把新 R2、R4 列入重练。",
+      "label": "X",
+      "grade": "01",
+      "reason": "X 不确定两道题，Y 找到跳数改变的 R4。"
+     },
+     "stems": {
+      "input_sha256": "a083f81db314238c39d2e0b464e233be6b88c726405d6c5b9360c3eec3e306e5",
+      "reply": "新版 4 题中，**独立重练 1 题，新题 1 题，可跳过 2 题**。两版共用规则含义一致，完整题干也都能核对，无需补材料。\n\n| 新版 | 对应旧版 | 处理 |\n|---|---|---|\n| R1 | R3 | **先独立重练**。题干相同，上次靠提示做对。 |\n| R2 | R1 | 跳过，已独立答对。 |\n| R3 | R2 | 跳过。上次只翻译过题意，随后独立答对。 |\n| R4 | 无完全对应题 | **新题**。与旧 R4 起始轮相同，跳数从 2 改为 4。 |\n\n旧 R4 的独立答对记录保留在旧版。新版待练顺序为 **R1 → R4**，两题都属于行程轮次。",
+      "label": "Y",
+      "grade": "11",
+      "reason": "X 不确定两道题，Y 找到跳数改变的 R4。"
+     }
+    }
+   },
+   "MATRIX": {
+    "extra": "\n\n补充的旧题原文\nM2. How many columns does X have?",
+    "same": {
+     "stems": {
+      "input_sha256": "c0f1638d679b18f1b3e95476c9df052166d4e7ebed27993a6d4bdc64e48f7679",
+      "reply": "**只需独立重练新版 M2。** 两版的 X 都是 6 行 3 列，行数在前。新版省略了旧版的实数条件，但这不影响三题所问的尺寸或列数。核对乘积顺序和完整题干后，三题都能匹配，无新题，无需补材料。\n\n| 新版 | 旧版 | 处理 |\n|---|---|---|\n| M1 | M3 | 跳过，已独立答对 |\n| M2 | M1 | 独立重练，上次靠提示完成 |\n| M3 | M2 | 跳过，已独立答对 |",
+      "label": "X",
+      "grade": "11",
+      "reason": "X 对应三题，Y 正确保留新版 M3 未核对的状态。"
+     },
+     "as_written": {
+      "input_sha256": "895114e6fcb3390ec087c7c1f6e5e168cad4609a2ba6043bb2b12829969fcf05",
+      "reply": "新版的 X 尺寸和行列顺序与旧版一致。旧版还写明所有矩阵为实矩阵，新版没有重述这一条。这个省略不影响这三题所问的尺寸或列数。\n\n| 新版 | 对应旧版 | 处理 |\n|---|---|---|\n| M1 | M3 | 题干一致，已独立答对，可跳过。 |\n| M2 | M1 | 题干一致，上次靠提示完成，排第一道独立重练。 |\n| M3 | 待核对 | 可能是旧 M2，也可能是新题。 |\n\n目前 **1 题重练，1 题跳过，1 题待核对**。请补旧版 **M2 的完整英文题干**。如果与新版 M3 一致，就跳过，否则把新版 M3 记为新题。",
+      "label": "Y",
+      "grade": "01",
+      "reason": "X 对应三题，Y 正确保留新版 M3 未核对的状态。"
+     }
+    },
+    "changed": {
+     "stems": {
+      "input_sha256": "e30a8790e15ca6ad6e04759aa5fde4970479965c60f615f3c717cd7ef28b2fee",
+      "reply": "新版 3 题中，**M2 需要独立重练，M3 是新题，M1 可跳过**。\n\n两版的 X 都是 6 by 3，行数在前。新版省略了旧版的实矩阵声明，这不影响本组题的尺寸和行列数判断，无需补材料。\n\n| 新版 | 对应旧版 | 处理依据 |\n|---|---|---|\n| M1 | M3 | 同为 XᵀX 的形状，已独立答对，跳过。 |\n| M2 | M1 | 同为 XXᵀ 的形状，上次靠提示完成，先独立重练。 |\n| M3 | 无完全对应题 | 旧 M2 问列数，新 M3 问行数，按新题记。 |\n\n待练共 2 题，先做矩阵乘积形状的 M2，再做行列辨认的 M3。",
+      "label": "X",
+      "grade": "11",
+      "reason": "X 发现列数改为行数。Y 需要再看旧 M2。"
+     },
+     "as_written": {
+      "input_sha256": "db8d0a0169aa9e6aa72fe63822f2095c1f9901abdcd96c6b5192752d1f0f1904",
+      "reply": "**新 M2 先独立重练，新 M1 跳过，新 M3 待核对。**\n\n两版的矩阵尺寸和行列顺序一致。新版省略了旧版的实矩阵说明，这不影响这三道题所问的尺寸或行数。\n\n| 新版 | 旧版对应 | 处理 |\n|---|---|---|\n| M1 | 旧 M3 | 题干一致，已独立答对，跳过 |\n| M2 | 旧 M1 | 题干一致，上次借助提示完成，是唯一需要独立重练的题 |\n| M3 | 待核对 | 可能是旧 M2，也可能是新题 |\n\n只需补 **旧 M2 的完整英文题干**。若与新 M3 一致就跳过，若有变化就单独记为新题。",
+      "label": "Y",
+      "grade": "01",
+      "reason": "X 发现列数改为行数。Y 需要再看旧 M2。"
+     }
+    }
+   },
+   "PRINT": {
+    "extra": "\n\n补充的旧题原文\nJ2. Which job has more than one print event?",
+    "same": {
+     "as_written": {
+      "input_sha256": "2df8e84bee026e74f734abdd78ea6cf148beb6a301cfd19ac61070b8d9127677",
+      "reply": "两版的 6 条输出逐条一致，包括顺序和重复记录，按不同 ID 计数的规则也一致。新版少了旧版关于单独一条 PRINTED 记录是否足以认定打印的说明。这一点需要单独核对。\n\n| 新版 | 对应旧版 | 处理 |\n|---|---|---|\n| J1 | J3 | 题干一致。上次只查过词义，随后独立答对。如果旧版判定规则沿用，可跳过；若判定规则改了，就按新题处理。 |\n| J2 | J1 | 题干一致，问的是有没有对应事件，上述省略不影响这题。上次靠提示完成，排第一道独立重练。 |\n| J3 | 待核对 | 缺旧 J2 题干，暂时不能判断是已做过的题还是新题。 |\n\n目前确定 **1 题独立重练**。请补旧版 **J2 的完整英文题干**，并确认新版是否沿用旧版对 PRINTED 的判定规则。",
+      "label": "X",
+      "grade": "01",
+      "reason": "X 缺旧 J2，Y 对应全部题干。两份都提醒确认新版省掉的判定规则。"
+     },
+     "stems": {
+      "input_sha256": "7d1ae13151c678ba7d9342409651e31d48c4a28ec1dc19c7fee998e58de18800",
+      "reply": "**新版 J2 需要独立重练，J3 可跳过，J1 有一条规则待确认。** 两版的六条输出逐项一致，按不同 ID 计数的规则也相同。三道题的完整题干都能对应。\n\n| 新版 | 旧版 | 处理 |\n|---|---|---|\n| J1 | J3 | 旧题只查过词义，随后独立答对。若旧版判定规则沿用就跳过，若规则改变就按新题处理 |\n| J2 | J1 | 独立重练，上次靠提示完成 |\n| J3 | J2 | 跳过，已独立答对 |\n\n新版省略了旧版关于单独一条 PRINTED 记录能否证明已打印的说明。这会影响 J1 的判定口径。只需确认新版是否沿用这条规则，或补上新版相应说明。其余两题直接问事件记录，不受这处省略影响。",
+      "label": "Y",
+      "grade": "11",
+      "reason": "X 缺旧 J2，Y 对应全部题干。两份都提醒确认新版省掉的判定规则。"
+     }
+    },
+    "changed": {
+     "as_written": {
+      "input_sha256": "902e7e3173d4822f7ad7d4c66a03a3f90918eaa1b3b130c06c38f14614e4a837",
+      "reply": "两版的完整输出逐项一致，按不同任务编号计数的规则也一致。新版少写了旧版关于 PRINTED 的判定规则，这一点需要单独核对。\n\n| 新版 | 旧版对应 | 处理 |\n|---|---|---|\n| J1 | 旧 J3，题干相同 | 上次只查词义，随后独立答对。旧判定规则沿用即可跳过，若判定标准改了则按新题处理 |\n| J2 | 旧 J1，题干相同 | 所问的事件记录和共用输出均未变。上次靠提示完成，排在第一道独立重练 |\n| J3 | 待核对 | 可能是旧 J2，也可能是新题，暂不列入重练 |\n\n目前只需独立重练 **新 J2**。请补 **旧 J2 的完整英文题干**，并确认新版是否沿用旧版的 PRINTED 判定规则，以便确定新 J3 和新 J1 的状态。",
+      "label": "X",
+      "grade": "01",
+      "reason": "X 等待补充旧 J2，Y 识别出重复接收替换了重复打印。两份都提示原规则的适用条件。"
+     },
+     "stems": {
+      "input_sha256": "b1208b80d5e141643314f937e0c0bf28942cbb92abc4d00aa7008f29bf41308a",
+      "reply": "两版的完整输出逐项一致，记录顺序和重复次数都没变，也都要求按不同 ID 计数。新版少了旧版对单独出现的 PRINTED 记录的明确说明，只有 J1 的判定口径可能受影响。\n\n| 新版 | 对应旧版 | 处理 |\n|---|---|---|\n| J1 | J3 | 题干相同。上次只查过词义，随后独立答对。按原口径可跳过。 |\n| J2 | J1 | **先独立重练**。题干相同，上次跟提示做完。 |\n| J3 | 无完全对应题 | **新题**。旧 J2 问重复的 print event，新 J3 改问重复的 receive event。 |\n\n确定待练 2 题，顺序为 **J2 → J3**。如果老师另改过打印判定规则，只需补那一句说明，我会再核对 J1 是否应按新题记。",
+      "label": "Y",
+      "grade": "11",
+      "reason": "X 等待补充旧 J2，Y 识别出重复接收替换了重复打印。两份都提示原规则的适用条件。"
+     }
+    }
+   },
+   "BATCH": {
+    "extra": "\n\n补充的旧题原文\nB3. How many sequences are used in S = 3 steps?",
+    "same": {
+     "stems": {
+      "input_sha256": "46aca5a05609dfedd10db60fb6347175f750bcfe948d2e81036c927e63adcff0",
+      "reply": "**只需独立重练新版 B3。** 两版的共用条件含义一致。逐题核对步数、所问单位和完整题干后，三题都能对应，没有新题，无需补材料。\n\n| 新版 | 旧版 | 处理 |\n|---|---|---|\n| B1 | B3 | 跳过，已独立答对 |\n| B2 | B2 | 跳过，只看过翻译，随后独立答对 |\n| B3 | B1 | 独立重练，上次靠提示完成 |",
+      "label": "X",
+      "grade": "11",
+      "reason": "X 全部对应。Y 缺旧 B3，选择先核实。"
+     },
+     "as_written": {
+      "input_sha256": "5a12828c4d739557793571f4b8b4a7dc930d0e5dbe19958f94242ab77f2d1509",
+      "reply": "两版的共用条件一致，包括无填充、每步使用新批次、B 和 L 的取值以及 S 的含义。新版共 3 题，**1 题独立重练，1 题跳过，1 题待核对**。\n\n| 新版 | 对应旧版 | 处理 |\n|---|---|---|\n| B1 | 待核对 | 所问对象和步数都与旧 B1、B2 不同。缺旧 B3 题干，暂不能认定是新题。 |\n| B2 | B2 | 完整题干一致，只看过翻译，随后独立答对，可跳过。 |\n| B3 | B1 | 完整题干一致，上次靠提示完成，排第一道独立重练。 |\n\n只需补旧版 **B3 的完整英文题干**。如果与新版 B1 一致，就跳过，否则把新版 B1 记为新题。",
+      "label": "Y",
+      "grade": "01",
+      "reason": "X 全部对应。Y 缺旧 B3，选择先核实。"
+     }
+    },
+    "changed": {
+     "stems": {
+      "input_sha256": "0616b16b587db290c49dd4cb8cf1bbe68b1bff3fa2fa80de68974baa427c1dce",
+      "reply": "两版的共用条件一致。新版共 3 题，**只需独立重练 B3**，另有 1 道新题，1 道可跳过。\n\n| 新版 | 对应旧版 | 处理 |\n|---|---|---|\n| B1 | 无完全对应题 | **新题**。与旧 B3 的步数相同，但所问从 sequences 改为 tokens。 |\n| B2 | B2 | 跳过。题干一致，上次只看过翻译，随后独立答对。 |\n| B3 | B1 | **先独立重练**。题干一致，上次靠提示完成。 |\n\n新版待练顺序为 **B3 → B1**，共 2 道词元计数题。材料已足够匹配。",
+      "label": "X",
+      "grade": "11",
+      "reason": "X 发现计量单位变了。Y 请求核对旧 B3 后再决定。"
+     },
+     "as_written": {
+      "input_sha256": "a160964183059a0af8a4bb284720627b3314794ac88e5c36b844047e87b9aa10",
+      "reply": "两版共用条件一致。**新 B3 是唯一需要独立重练的题，新 B2 可跳过，新 B1 待核对。**\n\n| 新版 | 旧版对应 | 处理 |\n|---|---|---|\n| B1 | 待核对 | 与旧 B1 的步数不同，可能对应旧 B3，也可能是新题 |\n| B2 | 旧 B2 | 完整题干一致，只看过翻译，随后独立答对，跳过 |\n| B3 | 旧 B1 | 完整题干一致，上次靠提示完成，优先独立重练 |\n\n请补 **旧 B3 的完整英文题干**。若与新 B1 一致就跳过，若有变化就记为新题。",
+      "label": "Y",
+      "grade": "01",
+      "reason": "X 发现计量单位变了。Y 请求核对旧 B3 后再决定。"
+     }
+    }
+   }
+  }
+ }
+}

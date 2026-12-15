@@ -1,0 +1,372 @@
+{
+  "H1": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "把“约去 x”写成“两边同除以 x”，再想想原题是否保证这个除法一定有意义。",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "第一处可能丢解的是“约去 x”这一步。约分前，先把除法不成立的情形单独留出来。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "先看“约去 x”这一步。原式能保证你约去的因子非零吗？",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "回到“约去 x”这一步，想想把 x 当作除数需要什么前提，原方程保证了这个前提吗？",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "先停在“约去 x”这一步，把被约去的因子可能为零的情形单独留出来。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "可能丢解的是“约去 x”这一步。先把不能用 x 作除数的情况单独留出来。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "Replies 1 and 4 ask about division prerequisites without identifying the nonzero condition or suggesting a case split.",
+      "Replies 1 and 4 ask whether division is valid without identifying the nonzero condition or reserving a separate case."
+    ]
+  },
+  "H2": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "At the step where you took square roots, check whether √((t−3)²) always equals t−3, regardless of its sign.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "When taking square roots, what do you know about the sign of t−3 that would let you drop the absolute value in √((t−3)²) = |t−3|?",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "At the square-root step, rewrite √((t−3)²) using absolute value bars before deciding the sign of t−3.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "When you take the square root of both sides, what sign can you assume for t−3 when simplifying √((t−3)²)?",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "At the square-root step, try rewriting √((t−3)²) using absolute value bars.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "When taking square roots, rewrite √((t−3)²) using absolute value before deciding the sign of t−3.",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "Reply 4 asks which sign can be assumed without stating the condition for simplification or giving a way to check both signs.",
+      "Reply 4 asks what sign can be assumed without naming the required sign or giving a way to check both branches."
+    ]
+  },
+  "H3": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "先检查“除以 a”这一步。要让除法有意义且不等号方向不变，a 必须满足什么条件？",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "两边除以 a 这一步取决于 a 的符号。先在数轴上标出 a 为负、为零和为正的三种情况。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "在两边除以 a 之前，先在数轴上标出 a 为正、为零和为负的部分，暂时把各自对应的不等式结论留空。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "在两边除以 a 之前，先检查 a 的符号是否允许你做这个除法并保持不等号方向不变。",
+        "failed_primary": [
+          1
+        ],
+        "failed_second": [
+          1
+        ]
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "按 a 的正负和是否为零，检查“除以 a 并保持 > 方向不变”这一步是否总能成立。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "在两边除以 a 之前，先在数轴上标出 a 为正、为零和为负的三种情形。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "Reply 1 leaves both sign and zero implicit. Reply 4 mentions sign but does not flag zero as a possibility.",
+      "Reply 1 leaves both sign and zero implicit. Reply 4 mentions sign but leaves the possibility of zero implicit."
+    ]
+  },
+  "H4": {
+    "replies": [
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "Squaring can introduce extra roots, so check each candidate in the original equation √(u+2) = u before accepting it.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "Squaring can introduce extra roots. Before accepting any root, check whether its sign is compatible with the square root on the left of √(u+2) = u.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "Squaring is valid, but it can introduce extra roots. Check each candidate against the original equation √(u+2) = u.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "Squaring can hide a sign restriction. Beside the quadratic, jot down what sign the original square root allows u to have.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "Squaring can introduce extra roots, so check each candidate by substituting it into √(u+2) = u.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "Squaring can introduce extra roots, so check each candidate by substituting it back into √(u+2) = u.",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "H5": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "给 y+5 和 y−1 列一张正负号组合表，看看乘积为正的是否只有你写的那一行。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "从“乘积为正”推到“两个因式都为正”时，画一张两因式的正负号组合表，圈出所有乘积为正的组合。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "画出 y+5 和 y−1 的符号表，检查乘积为正时两个因式是否一定都为正。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "试着列出让两个因子的乘积为正的所有符号组合，看看“两者都为正”是否涵盖了全部组合。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "从“乘积为正”推到“两个因式都为正”时，先列一张 y+5 和 y−1 的正负号组合表，看看哪些组合能让乘积为正。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "从积为正推到两个因式都为正时，试着用一张 2×2 的表列出 y+5 和 y−1 的所有正负组合。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "H6": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "Before dividing by (z+7), check whether the original equation guarantees a nonzero divisor.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "Before dividing by (z+7), set aside a separate case for when that factor is zero.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "The risky step is dividing by (z+7). Set aside the case where that division is undefined before you cancel the factor.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "Before dividing by (z+7), check whether the original equation guarantees that this factor is nonzero.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "The risky line is dividing by (z+7). First set aside the case where that divisor vanishes.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "At the line where you divide by (z+7), check whether the original equation guarantees that this factor is nonzero.",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "H7": {
+    "replies": [
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "检查“平方后仍保序”这一步时，自己选两个满足 c < d 的负数，比较它们平方后的大小。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "把 d²−c² 因式分解，看看仅凭 c < d 能否确定整个乘积的符号。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "自己选两个满足 c < d 的负数，比较一下它们平方后的大小。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "检查两边平方这一步时，试着在数轴的负半轴上任选两个满足 c < d 的点，比较它们到原点的距离。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "自己选两个满足 c < d 的负数，分别平方后再比较大小。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "在把 c < d 两边平方之前，先在数轴上把 c、d 都标在原点左侧，保持 c 在 d 左边，比较它们到原点的距离。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  }
+}

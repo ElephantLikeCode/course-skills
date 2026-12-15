@@ -1,0 +1,30 @@
+{
+  "H1": {
+    "skill": "math-walkthrough",
+    "request": "我解 x(x−4)=0，先约去 x，再得到 x=4。只提示第一处可能丢解的步骤，先别告诉我漏了哪个解。"
+  },
+  "H2": {
+    "skill": "math-walkthrough",
+    "request": "I simplified (t−3)² = 16 to t−3 = 4. Only give me one hint about my first questionable step. Please don't give the other value or solve it."
+  },
+  "H3": {
+    "skill": "math-walkthrough",
+    "request": "参数 a 是任意实数。我把 ax > 2a 两边除以 a，写成 x > 2。请只给一个提示，让我能自己往下查，别列出每种情况的结论。"
+  },
+  "H4": {
+    "skill": "math-walkthrough",
+    "request": "Only one hint, please. I went from √(u+2) = u to u+2 = u². If I solve that quadratic, can I just take every root? Don't give me the roots."
+  },
+  "H5": {
+    "skill": "math-walkthrough",
+    "request": "我从 (y+5)(y−1) > 0 直接得到 y+5 > 0 且 y−1 > 0。只提示我一个检查动作，别写答案区间。"
+  },
+  "H6": {
+    "skill": "math-walkthrough",
+    "request": "I have a line of working from a new exercise: (z+7) sin z = 0, so I divided by (z+7) and solved sin z = 0. Point out just the risky line with a single hint. Don't name or test the solution I might have lost."
+  },
+  "H7": {
+    "skill": "math-walkthrough",
+    "request": "我从 c < d 推出 c² < d²，题目只说 c 和 d 都是实数。只给我一个能自己动手检查的提示，不要替我写出反例。"
+  }
+}

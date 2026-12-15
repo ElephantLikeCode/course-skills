@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lecture Coverage"
+  short_description: "Trace review notes to source pages and catch gaps"
+  default_prompt: "Use $lecture-coverage to check which original slides are missing from my review notes and show where to resume."

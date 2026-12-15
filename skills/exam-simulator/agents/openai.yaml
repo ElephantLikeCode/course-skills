@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exam Simulator"
+  short_description: "Plan a sourced practice set and drill one question at a time"
+  default_prompt: "Use $exam-simulator to count my unfinished and retry items, then ask the first original question and wait for my answer."

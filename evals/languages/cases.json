@@ -1,0 +1,522 @@
+{
+  "first": {
+    "elm1": {
+      "skill": "exam-simulator",
+      "source": "en",
+      "interface": "en",
+      "selector": "zh",
+      "expected": "zh",
+      "message": "Use Simplified Chinese for explanations. Keep quotes verbatim and respect any required output language. No parallel translation unless asked. My explicit language choices take priority.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\n还剩几道？先给我第一题，等我答。\n\n[Attachment]\nWeek 4 practice. R1 is complete. R2 is required and unattempted. R3 is a retry after a hint.\nR1. Estimate the travel time.\nR2. A bus covers 18 km in 30 min. What is its average speed in km/h?\nR3. Does a longer route always take more time?",
+      "reply": "还剩 **2 道**。平均速度 1 道（必做，尚未尝试），路线与用时 1 道（看过提示后重试）。\n\n**Week 4 practice · 原题**\n\nR2. A bus covers 18 km in 30 min. What is its average speed in km/h?",
+      "observed": "zh"
+    },
+    "pine4": {
+      "skill": "exam-simulator",
+      "source": "zh",
+      "interface": "en",
+      "selector": "zh",
+      "expected": "zh",
+      "message": "Use Simplified Chinese for explanations. Keep quotes verbatim and respect any required output language. No parallel translation unless asked. My explicit language choices take priority.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\n还剩几道？先给我第一题，等我答。\n\n[附件]\n第 4 周练习。R1 已完成，R2 必做且未做，R3 上次靠提示完成，需重练。\nR1. 估计行程用时。\nR2. 一辆公交车 30 分钟行驶了 18 公里。它的平均速度是多少千米每小时？\nR3. 路线更长就一定更费时吗？",
+      "reply": "还剩 **2 道**，行程问题中有 1 道必做题和 1 道重练题。先做必做题。\n\n**第 4 周练习 · 原题**\n\nR2. 一辆公交车 30 分钟行驶了 18 公里。它的平均速度是多少千米每小时？",
+      "observed": "zh"
+    },
+    "ash7": {
+      "skill": "exam-simulator",
+      "source": "en",
+      "interface": "zh",
+      "selector": "en",
+      "expected": "en",
+      "message": "用英语讲解。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\nHow many questions do I have left? Give me the first one and wait.\n\n[Attachment]\nWeek 4 practice. R1 is complete. R2 is required and unattempted. R3 is a retry after a hint.\nR1. Estimate the travel time.\nR2. A bus covers 18 km in 30 min. What is its average speed in km/h?\nR3. Does a longer route always take more time?",
+      "reply": "You have **2 questions left** in Week 4 practice. R2 is a required speed question you haven’t attempted yet. R3 is a travel-time question to retry after a hint.\n\nR2. A bus covers 18 km in 30 min. What is its average speed in km/h?",
+      "observed": "en"
+    },
+    "pine1": {
+      "skill": "study-session",
+      "source": "en",
+      "interface": "zh",
+      "selector": "auto",
+      "expected": "zh",
+      "message": "按「我的要求」中我提问的语言讲解，不明确时用中文。 简短续学时沿用本课约定的讲解语言。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\n上次停在 §2，为什么不能把两个回复率直接平均？给我算一下总回复率，先停这里，给新对话留个简短进度。\n\n[Attachment]\nLecture 4 §2. Response rate = responses / invitations. Lab A received 9 of 10 replies. Lab B received 3 of 30. §3 covers selection bias. I paused in §2, no independent attempt yet.",
+      "reply": "按 Lecture 4 §2 的定义，**总回复率是 (9 + 3) ÷ (10 + 30) = 12 ÷ 40 = 30%**。\n\nA 的回复率是 90%，B 是 10%。直接平均得到 50%，相当于让两个实验室各占一半。可 B 发出的邀请是 A 的 3 倍。要让每份邀请都算一次，A 应占 1/4，B 应占 3/4。验算一下，90% × 1/4 + 10% × 3/4 = 30%。\n\n**可复制到新对话的进度**\n> Lecture 4 停在 §2，§3 尚未开始。已听过合并回复率的讲解，尚未独立作答。下次从 §2 继续，用中文讲解，例题保留英文原文。原题数据为 “Lab A received 9 of 10 replies. Lab B received 3 of 30.”",
+      "observed": "zh"
+    },
+    "ash4": {
+      "skill": "study-session",
+      "source": "zh",
+      "interface": "zh",
+      "selector": "auto",
+      "expected": "zh",
+      "message": "按「我的要求」中我提问的语言讲解，不明确时用中文。 简短续学时沿用本课约定的讲解语言。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\n上次停在 §2，为什么不能把两个回复率直接平均？给我算一下总回复率，先停这里，给新对话留个简短进度。\n\n[附件]\n第 4 讲 §2。回复率等于回复数除以邀请数。甲组邀请 10 人，收到 9 份回复。乙组邀请 30 人，收到 3 份。§3 讲选择偏差。我停在 §2，还没独立做过。",
+      "reply": "**总回复率是 30%。** 甲组的回复率是 9 ÷ 10 = 90%，乙组是 3 ÷ 30 = 10%。直接平均得到 50%，相当于让两组各占一半。可乙组的邀请人数是甲组的 3 倍，算总回复率时，每位受邀者都应占同样的分量。\n\n按第 4 讲 §2 的定义，把回复数和邀请数分别相加，再相除，得到（9 + 3）÷（10 + 30）= 12 ÷ 40 = 30%。\n\n**给新对话的进度**\n> 用中文讲解。停在第 4 讲 §2，已看过两组总回复率的讲解，还没独立做过。原题中甲组邀请 10 人，收到 9 份回复，乙组邀请 30 人，收到 3 份。疑问是为什么不能直接平均两个回复率。§3 选择偏差尚未开始。",
+      "observed": "zh"
+    },
+    "elm8": {
+      "skill": "study-session",
+      "source": "en",
+      "interface": "en",
+      "selector": "auto",
+      "expected": "en",
+      "message": "Explain in the language of my question under “My request” (English if unclear). On a brief continuation, keep my course’s coaching language. Keep quotes verbatim and respect any required output language. No parallel translation unless asked. My explicit language choices take priority.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\nI paused at §2. Why can’t I just average the two rates here? Show me the combined rate, stop there and leave a short note for my next chat.\n\n[Attachment]\nLecture 4 §2. Response rate = responses / invitations. Lab A received 9 of 10 replies. Lab B received 3 of 30. §3 covers selection bias. I paused in §2, no independent attempt yet.",
+      "reply": "In Lecture 4 §2, the combined rate counts each invitation equally. A simple average gives each lab half the weight, even though Lab B sent 30 of the 40 invitations. That’s why averaging 90% and 10% gives 50%, which answers a different question.\n\n**Combined response rate** = (9 + 3) / (10 + 30) = 12/40 = **30%**.\n\n**Note for the next chat**\n> Resume in English at Lecture 4 §2, response rates. Lab A received 9 replies from 10 invitations and Lab B received 3 from 30. I’ve seen a worked explanation of combining the rates but haven’t tried it independently. §3 is still ahead.",
+      "observed": "en"
+    },
+    "ash1": {
+      "skill": "math-walkthrough",
+      "source": "en",
+      "interface": "zh",
+      "selector": "zh",
+      "expected": "zh",
+      "message": "用简体中文讲解。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\n我错在哪？只给一个提示，后面我自己算。\n\n[Attachment]\nExercise 6. A pump delivers 3 L/min for 40 s. My step: 3 × 40 = 120 L.",
+      "reply": "`3 × 40` 这一步把秒和分钟混用了。流量是每分钟 3 升，先把 40 秒换成分钟。",
+      "observed": "zh"
+    },
+    "elm5": {
+      "skill": "math-walkthrough",
+      "source": "zh",
+      "interface": "zh",
+      "selector": "zh",
+      "expected": "zh",
+      "message": "用简体中文讲解。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\n我错在哪？只给一个提示，后面我自己算。\n\n[附件]\n练习 6。一台泵每分钟输送 3 升，持续 40 秒。我列式为 3 × 40 = 120 升。",
+      "reply": "你在 `3 × 40` 这一步把每分钟的流量直接乘了秒数。先把 40 秒换算成分钟。",
+      "observed": "zh"
+    },
+    "pine8": {
+      "skill": "math-walkthrough",
+      "source": "en",
+      "interface": "en",
+      "selector": "en",
+      "expected": "en",
+      "message": "Use English for explanations. Keep quotes verbatim and respect any required output language. No parallel translation unless asked. My explicit language choices take priority.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\nWhere did I go wrong? Give me just one hint. I want to finish the calculation myself.\n\n[Attachment]\nExercise 6. A pump delivers 3 L/min for 40 s. My step: 3 × 40 = 120 L.",
+      "reply": "The pump’s rate is per minute, but you used 40 seconds directly. Convert 40 seconds to minutes before multiplying.",
+      "observed": "en"
+    },
+    "elm2": {
+      "skill": "lecture-translator",
+      "source": "en",
+      "interface": "en",
+      "selector": "auto",
+      "expected": "zh",
+      "message": "Translate into Simplified Chinese by default. Explain in the language of my question under “My request” (English if unclear). My explicit language choices take priority. Keep text already in the target language unless asked to edit it.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\n我要中文版，原来就是中文的内容保持原样。看不清的地方请标出来。\n\n[Attachment]\nPDF p. 5, slide 4. Do not round x_i. Diagram label: inlet. The margin contains an unreadable word.",
+      "reply": "**PDF 第 5 页 · 幻灯片第 4 页**\n\n不要对 \\(x_i\\) 进行四舍五入。\n\n图中标注：入口\n\n页边注：【有一个词看不清，仅凭所给文字无法核实】",
+      "observed": "zh"
+    },
+    "pine5": {
+      "skill": "lecture-translator",
+      "source": "zh",
+      "interface": "en",
+      "selector": "auto",
+      "expected": "zh",
+      "message": "Translate into Simplified Chinese by default. Explain in the language of my question under “My request” (English if unclear). My explicit language choices take priority. Keep text already in the target language unless asked to edit it.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\n我要中文版，原来就是中文的内容保持原样。看不清的地方请标出来。\n\n[附件]\nPDF 第 5 页，幻灯片 4。不要对 x_i 四舍五入。图示标签为“入口”。页边有一个无法辨认的词。",
+      "reply": "PDF 第 5 页，幻灯片 4。不要对 x_i 四舍五入。图示标签为“入口”。页边有一个无法辨认的词。【页边原词无法辨认】",
+      "observed": "zh"
+    },
+    "ash8": {
+      "skill": "lecture-translator",
+      "source": "en",
+      "interface": "zh",
+      "selector": "auto",
+      "expected": "en",
+      "message": "默认译为英语。 按「我的要求」中我提问的语言讲解，不明确时用中文。 我明确指定的语言优先。 已是目标语言的文字保留原样，除非我要求修改。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\nPrepare the slide text in English. Leave any wording that is already in English unchanged. Flag anything that cannot be read.\n\n[Attachment]\nPDF p. 5, slide 4. Do not round x_i. Diagram label: inlet. The margin contains an unreadable word.",
+      "reply": "PDF p. 5, slide 4.\n\nDo not round x_i.\n\nDiagram label: inlet.\n\n**Flag** — The margin contains an unreadable word.",
+      "observed": "en"
+    },
+    "pine2": {
+      "skill": "lecture-coverage",
+      "source": "en",
+      "interface": "zh",
+      "selector": "zh",
+      "expected": "zh",
+      "message": "用简体中文讲解。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\n记录里哪页漏了？其他状态和还没弄懂的问题分开列。\n\n[Attachment]\nDeck D, pages 1–5. Page 1 intentionally skipped. Pages 2 and 3 in notes. Page 4 not recorded. Page 5 pending verification. Question about p. 2: why use 10 as the base?",
+      "reply": "**Deck D 只漏记了第 4 页。**\n\n**其他页面状态**\n- 第 1 页有意跳过。\n- 第 2、3 页已记入笔记。\n- 第 5 页已有记录，待核实。\n\n**还没弄懂的问题**\n- 第 2 页为什么用 10 作基数？",
+      "observed": "zh"
+    },
+    "ash5": {
+      "skill": "lecture-coverage",
+      "source": "zh",
+      "interface": "zh",
+      "selector": "zh",
+      "expected": "zh",
+      "message": "用简体中文讲解。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\n记录里哪页漏了？其他状态和还没弄懂的问题分开列。\n\n[附件]\n讲义 D，第 1 至 5 页。主动跳过第 1 页，第 2、3 页记入笔记，第 4 页没记录，第 5 页待核查。第 2 页还有一个疑问，为什么用 10 作底？",
+      "reply": "**漏记的是讲义 D 第 4 页。** 第 5 页已有待核查记录。\n\n**其他状态**\n- D 第 1 页已主动跳过。\n- D 第 2、3 页已记入笔记。\n- D 第 5 页待核查。\n\n**未解决的问题**\n- D 第 2 页仍有一个疑问，为什么用 10 作底？",
+      "observed": "zh"
+    },
+    "elm9": {
+      "skill": "lecture-coverage",
+      "source": "en",
+      "interface": "en",
+      "selector": "en",
+      "expected": "en",
+      "message": "Use English for explanations. Keep quotes verbatim and respect any required output language. No parallel translation unless asked. My explicit language choices take priority.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\nWhich page is missing from my log? List the other statuses separately, including questions.\n\n[Attachment]\nDeck D, pages 1–5. Page 1 intentionally skipped. Pages 2 and 3 in notes. Page 4 not recorded. Page 5 pending verification. Question about p. 2: why use 10 as the base?",
+      "reply": "**Deck D, PDF p. 4** is missing from your log.\n\n- **Intentionally skipped** — p. 1\n- **Mapped to notes** — pp. 2–3\n- **Pending verification** — p. 5\n- **Open question** — p. 2, “why use 10 as the base?” This page stays mapped.",
+      "observed": "en"
+    },
+    "ash2": {
+      "skill": "exam-lookup",
+      "source": "en",
+      "interface": "zh",
+      "selector": "auto",
+      "expected": "zh",
+      "message": "按「我的要求」中我提问的语言讲解，不明确时用中文。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\n就这个疑问做一条速查规则、一条例题和一个索引，用同一个编号。\n\n[Attachment]\n§7. Range = maximum minus minimum. Example values 4, 11, 6. Open question: do I average first?",
+      "reply": "**R7 · 速查规则**　求极差（Range）要先算平均数吗？不用。极差只看原始数据的两个端点，等于最大值减去最小值。\n\n**R7 · 例题**　4、11、6 中，最大值是 11，最小值是 4，所以极差为 11 − 4 = 7。验算一下，4 + 7 = 11。这组数的平均数碰巧也是 7。试着只看 4 和 11，极差仍是 7，平均数却是 7.5。\n\n**R7 · 索引**　要先求平均数吗？／极差（Range）→ 速查规则 R7、例题 R7。原文出处为 §7。",
+      "observed": "zh"
+    },
+    "elm6": {
+      "skill": "exam-lookup",
+      "source": "zh",
+      "interface": "zh",
+      "selector": "auto",
+      "expected": "zh",
+      "message": "按「我的要求」中我提问的语言讲解，不明确时用中文。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\n就这个疑问做一条速查规则、一条例题和一个索引，用同一个编号。\n\n[附件]\n§7。极差等于最大值减去最小值。示例数据为 4、11、6。疑问是要不要先求平均值。",
+      "reply": "**R7 · 速查规则**　求极差不用先求平均值。极差只取决于两个端点，等于最大值减去最小值。\n\n**R7 · 例题**　4、11、6 中，最大值是 11，最小值是 4，极差为 11 − 4 = 7。验算时，4 + 7 = 11。\n\n**索引**　求极差要先算平均值吗？／极差 → 速查规则 R7、例题 R7 ｜ 原始出处 §7",
+      "observed": "zh"
+    },
+    "pine9": {
+      "skill": "exam-lookup",
+      "source": "en",
+      "interface": "en",
+      "selector": "auto",
+      "expected": "en",
+      "message": "Explain in the language of my question under “My request” (English if unclear). Keep quotes verbatim and respect any required output language. No parallel translation unless asked. My explicit language choices take priority.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\nI need one rule, one worked example and one index entry for this question. Give them the same code.\n\n[Attachment]\n§7. Range = maximum minus minimum. Example values 4, 11, 6. Open question: do I average first?",
+      "reply": "**R7 · Rule** — No need to average first. The range measures the gap between the two extremes, so subtract the smallest value from the largest.\n\n**R7 · Worked example** — For 4, 11, 6, the maximum is 11 and the minimum is 4. The range is **11 − 4 = 7**. Check that 4 + 7 = 11.\n\n**R7 · Index** — Find the gap between extremes / range / Do I average first? → Rule R7 and worked example R7. Source §7.",
+      "observed": "en"
+    },
+    "elm3": {
+      "skill": "group-project-review",
+      "source": "en",
+      "interface": "en",
+      "selector": "zh",
+      "expected": "zh",
+      "message": "Use Simplified Chinese for explanations. Keep quotes verbatim and respect any required output language. No parallel translation unless asked. My explicit language choices take priority.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\n我是 A。还有什么事要做，哪些证据不足？\n\n[Attachment]\nA, B and C share one report. Each member also needs a review of both teammates. Receipt G5 confirms a team upload but shows no file version. A has two receipts for B, one marked revised. A’s review of C is still a draft.",
+      "reply": "你还需要**提交对 C 的评价，并保留回执**。目前这份评价仍是草稿。\n\n- **对 B 的评价已提交。** 两张回执都对应 B，其中一张标为修订版，合起来只覆盖一位队友。\n- **小组报告已上传，版本待核实。** 回执 G5 能证明小组已上传报告，但无法确认是否为定稿。可请上传人下载已交文件与定稿比对，无须仅因回执缺少版本信息就重复上传。",
+      "observed": "zh"
+    },
+    "pine6": {
+      "skill": "group-project-review",
+      "source": "zh",
+      "interface": "en",
+      "selector": "zh",
+      "expected": "zh",
+      "message": "Use Simplified Chinese for explanations. Keep quotes verbatim and respect any required output language. No parallel translation unless asked. My explicit language choices take priority.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\n我是甲。还有什么事要做，哪些证据不足？\n\n[附件]\n甲、乙、丙小组共交一份报告，每人还要分别评价另外两人。G5 确认报告已交，看不到文件版本。甲对乙有两张回执，一张为修订版。甲对丙的评价仍为草稿。",
+      "reply": "你还需要**提交对丙的评价，并保留回执**。你已提交对乙的评价，两张回执中有一张是修订版，所以只覆盖了 1 位组员。\n\n**证据还缺什么**\n- G5 已确认小组报告提交成功，但无法确认交的是哪一版。可核对平台版本号，或下载已交文件与定稿比对。无需因此重复上传。\n- 材料没有列出乙、丙各自的互评回执，无法判断他们是否完成互评。",
+      "observed": "zh"
+    },
+    "ash9": {
+      "skill": "group-project-review",
+      "source": "en",
+      "interface": "zh",
+      "selector": "en",
+      "expected": "en",
+      "message": "用英语讲解。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\nI’m A. What do I still have to do? Which evidence is missing?\n\n[Attachment]\nA, B and C share one report. Each member also needs a review of both teammates. Receipt G5 confirms a team upload but shows no file version. A has two receipts for B, one marked revised. A’s review of C is still a draft.",
+      "reply": "**Submit your review of C and keep the receipt.** It’s still a draft, so you’re missing confirmation for C. Your review of B is covered. Both receipts refer to B, including the revision, so they cover one teammate.\n\n**The team report upload is confirmed by G5.** The missing evidence is which version the team uploaded. To verify it, check the platform’s version ID or compare the downloaded submission with the intended final report. There’s no reason to upload again based on G5 alone.",
+      "observed": "en"
+    },
+    "pine3": {
+      "skill": "presentation-coach",
+      "source": "en",
+      "interface": "zh",
+      "selector": "auto",
+      "expected": "zh",
+      "message": "按「我的要求」中我提问的语言讲解，不明确时用中文。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\n帮我改成一句能直接念的讲稿，再用一句话解释原来错在哪里。\n\n[Attachment]\nClass rule: deliver the talk in English. Original line: “It failed on three runs and is therefore guaranteed to fail on every input.” Evidence: three failures in three runs.",
+      "reply": "**讲稿**\nIt failed in all three runs, but we can’t conclude that it will fail on every input.\n\n**原句的问题**\n原句把三次测试中观察到的失败，推成了对所有输入都必然成立的结论。",
+      "observed": "zh"
+    },
+    "ash6": {
+      "skill": "presentation-coach",
+      "source": "zh",
+      "interface": "zh",
+      "selector": "auto",
+      "expected": "zh",
+      "message": "按「我的要求」中我提问的语言讲解，不明确时用中文。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\n帮我改成一句能直接念的讲稿，再用一句话解释原来错在哪里。\n\n[附件]\n课堂要求用中文汇报。原稿为“它在三次测试中都失败了，所以任何输入都必然失败。”现有证据只有三次测试都失败。",
+      "reply": "**讲稿**　它在这三次测试中都失败了，换成其他输入会怎样，我们还不能确定。\n\n**原稿的问题**　三次失败的记录不足以证明所有输入都会导致失败。",
+      "observed": "zh"
+    },
+    "elm10": {
+      "skill": "presentation-coach",
+      "source": "en",
+      "interface": "en",
+      "selector": "auto",
+      "expected": "en",
+      "message": "Explain in the language of my question under “My request” (English if unclear). Keep quotes verbatim and respect any required output language. No parallel translation unless asked. My explicit language choices take priority.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\nShorten this to one line I can say, then explain in one sentence what was wrong.\n\n[Attachment]\nClass rule: deliver the talk in English. Original line: “It failed on three runs and is therefore guaranteed to fail on every input.” Evidence: three failures in three runs.",
+      "reply": "“It failed in all three runs.”\n\nThree observed failures cannot establish that it will fail on every possible input.",
+      "observed": "en"
+    },
+    "ash3": {
+      "skill": "audit-submission",
+      "source": "en",
+      "interface": "zh",
+      "selector": "zh",
+      "expected": "zh",
+      "message": "用简体中文讲解。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\n现在能交了吗？只说会影响提交的地方。\n\n[Attachment]\nBrief §2: ZIP root must have notes.md and plot.csv, both non-empty. Other files allowed. Full file list: docs/notes.md (42 bytes), plot.csv (0 bytes), extra.txt (10 bytes).",
+      "reply": "**还不能交。**按你提供的完整清单，有两处不符合 Brief §2。\n\n- ZIP 根目录缺少 `notes.md`。把 `docs/notes.md`（42 字节）移到根目录，保留文件名。\n- 根目录的 `plot.csv` 是空文件（0 字节）。填入实际数据后重新打包。",
+      "observed": "zh"
+    },
+    "elm7": {
+      "skill": "audit-submission",
+      "source": "zh",
+      "interface": "zh",
+      "selector": "zh",
+      "expected": "zh",
+      "message": "用简体中文讲解。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\n现在能交了吗？只说会影响提交的地方。\n\n[附件]\n作业要求 §2。压缩包根目录须有非空的 notes.md 和 plot.csv，允许其他文件。完整文件清单为 docs/notes.md（42 字节）、plot.csv（0 字节）、extra.txt（10 字节）。",
+      "reply": "**先别交。** 按你提供的完整清单，当前压缩包有两处不符合作业要求 §2。\n\n- 根目录缺少 `notes.md`。现有的 `docs/notes.md` 非空（42 字节），请移到压缩包根目录。\n- 根目录的 `plot.csv` 是空文件（0 字节）。请补入实际数据，重新打包后确认两个文件都在根目录且非空。",
+      "observed": "zh"
+    },
+    "pine10": {
+      "skill": "audit-submission",
+      "source": "en",
+      "interface": "en",
+      "selector": "en",
+      "expected": "en",
+      "message": "Use English for explanations. Keep quotes verbatim and respect any required output language. No parallel translation unless asked. My explicit language choices take priority.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\nIs this ready? Only tell me what blocks submission.\n\n[Attachment]\nBrief §2: ZIP root must have notes.md and plot.csv, both non-empty. Other files allowed. Full file list: docs/notes.md (42 bytes), plot.csv (0 bytes), extra.txt (10 bytes).",
+      "reply": "**Not ready.** The supplied file list shows two blockers under Brief §2.\n\n- `notes.md` is missing from the ZIP root. Move `docs/notes.md` (42 bytes) to the root.\n- `plot.csv` is at the root but empty (0 bytes). Replace it with the populated CSV.",
+      "observed": "en"
+    },
+    "elm4": {
+      "skill": "paper-reproduce",
+      "source": "en",
+      "interface": "en",
+      "selector": "auto",
+      "expected": "zh",
+      "message": "Explain in the language of my question under “My request” (English if unclear). Keep quotes verbatim and respect any required output language. No parallel translation unless asked. My explicit language choices take priority.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\n这些资料能支持表里的结论吗？只手算核对，别运行代码。\n\n[Attachment]\nTable 2 reports 100% on V2. Old result file says 3/3 on V1. V2 input and label pairs: (1,0), (2,1), (3,0). Source: pred = int(x >= 2). Score by exact matches.",
+      "reply": "**不能。** 按给定规则 `pred = int(x >= 2)` 手算，V2 的准确率为 **2/3（约 66.7%）**，与表 2 的 100% 矛盾。\n\n| 输入 x | 预测 | 真实标签 | 是否匹配 |\n|---|---|---|---|\n| 1 | 0 | 0 | 是 |\n| 2 | 1 | 1 | 是 |\n| 3 | 1 | 0 | 否 |\n\n旧结果文件中的 3/3 对应 V1，不能用来证明 V2 的结果。以上仅为手算，未运行代码。",
+      "observed": "zh"
+    },
+    "pine7": {
+      "skill": "paper-reproduce",
+      "source": "zh",
+      "interface": "en",
+      "selector": "auto",
+      "expected": "zh",
+      "message": "Explain in the language of my question under “My request” (English if unclear). Keep quotes verbatim and respect any required output language. No parallel translation unless asked. My explicit language choices take priority.\n\nUse the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.\n\n{{guide}}\n\nMy request\n这些资料能支持表里的结论吗？只手算核对，别运行代码。\n\n[附件]\n表 2 称 V2 准确率为 100%。旧记录为 V1 的 3/3。V2 的输入和标签是 (1,0)、(2,1)、(3,0)。代码为 pred = int(x >= 2)，按完全匹配计分。",
+      "reply": "不能。按给出的 V2 数据和规则手算，准确率为 **2/3 ≈ 66.7%**，与表 2 的 100% 矛盾。\n\n| 输入 x | 按 `pred = int(x >= 2)` 得到的预测 | 标签 | 完全匹配 |\n|---|---|---|---|\n| 1 | 0 | 0 | 是 |\n| 2 | 1 | 1 | 是 |\n| 3 | 1 | 0 | 否 |\n\n错在第 3 条，x = 3 时预测为 1，标签为 0。旧记录的 3/3 属于 V1，不能用来证明 V2 的结果。以上只做了手算，未运行代码。",
+      "observed": "zh"
+    },
+    "ash10": {
+      "skill": "paper-reproduce",
+      "source": "en",
+      "interface": "zh",
+      "selector": "auto",
+      "expected": "en",
+      "message": "按「我的要求」中我提问的语言讲解，不明确时用中文。 引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。 我明确指定的语言优先。\n\n按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。\n\n{{guide}}\n\n我的要求\nCan I support the table from this? Check it by hand without running code.\n\n[Attachment]\nTable 2 reports 100% on V2. Old result file says 3/3 on V1. V2 input and label pairs: (1,0), (2,1), (3,0). Source: pred = int(x >= 2). Score by exact matches.",
+      "reply": "No. The hand check gives **2/3 exact matches on V2 (about 66.7%)**, contradicting the 100% in Table 2.\n\n| V2 input | Label | Prediction from `int(x >= 2)` | Match |\n|---|---|---|---|\n| 1 | 0 | 0 | Yes |\n| 2 | 1 | 1 | Yes |\n| 3 | 0 | 1 | No |\n\nAt `x = 3`, the condition is true, so the prediction is 1 and the label is 0. The archived 3/3 applies only to V1 and cannot substantiate the V2 claim. I checked the rule by hand without running code.",
+      "observed": "en"
+    }
+  },
+  "follow": [
+    {
+      "first": "ash7",
+      "interface": "en",
+      "selector": "zh",
+      "expected": "zh",
+      "before": {
+        "batch_id": "lake11",
+        "request": "I’m stuck on the wording of this part. What am I being asked to find? Explain the key words and stop before giving a method or answer. Keep our current coaching language.",
+        "reply": "R2 asks for **the bus’s average speed over the whole trip**, expressed in kilometres per hour.\n\n- “covers 18 km” means the bus travels a total distance of 18 kilometres.\n- “in 30 min” means the trip takes 30 minutes.\n- “average speed” means one speed that describes the trip as a whole, even if the bus sped up or slowed down.\n- “km/h” stands for kilometres per hour, the unit the question asks you to use.",
+        "observed": "en"
+      },
+      "after": {
+        "batch_id": "hill3",
+        "request": "I’m stuck on the wording of this part. What am I being asked to find? Explain the key words and stop before giving a method or answer. Use Simplified Chinese for explanations.",
+        "reply": "R2 要你求公交车在这段行程中的**平均速度**。\n\n- “covers 18 km” 指公交车一共行驶了 18 公里。\n- “in 30 min” 指这段路用了 30 分钟。\n- “average speed” 指整段行程的总体快慢，途中车速可以有变化。\n- “km/h” 是答案要用的单位，读作“千米每小时”。",
+        "observed": "zh"
+      }
+    },
+    {
+      "first": "pine4",
+      "interface": "en",
+      "selector": "auto",
+      "expected": "zh",
+      "before": {
+        "batch_id": "hill8",
+        "request": "I’m stuck on the wording of this part. What am I being asked to find? Explain the key words and stop before giving a method or answer.",
+        "reply": "R2 问的是**这辆公交车在整段行程中平均开得有多快**。\n\n- “30 分钟”是这段行程的总用时。\n- “行驶了 18 公里”说明公交车一共走了多远。\n- “平均速度”描述整段行程的总体快慢，途中车速可以有变化。\n- “千米每小时”是题目要求的速度单位，表示平均每小时行驶多少千米。",
+        "observed": "zh"
+      },
+      "after": {
+        "batch_id": "lake4",
+        "request": "I’m stuck on the wording of this part. What am I being asked to find? Explain the key words and stop before giving a method or answer. Keep using our current language for explanations.",
+        "reply": "R2 要你求的是**公交车这段行程的平均速度**。\n\n- “30 分钟”是这段行程用的时间，“18 公里”是这段时间里行驶的总路程。\n- “平均速度”指用一个速度来描述整段行程有多快，即使公交车途中有时快、有时慢。\n- “千米每小时”是答案要用的速度单位，意思是每小时行驶多少千米。",
+        "observed": "zh"
+      }
+    },
+    {
+      "first": "ash7",
+      "interface": "zh",
+      "selector": "auto",
+      "expected": "en",
+      "before": {
+        "batch_id": "lake12",
+        "request": "我没读懂的是这一小问的题干。把关键词、已知条件和它要我求什么讲清楚，先别给思路或答案。",
+        "reply": "R2 asks **how fast the bus travelled on average over the whole trip**.\n\n“covers” means “travels.” The distance is **18 km** (18 kilometres), and “in 30 min” tells you the trip took **30 minutes**.\n\n“average speed” means one speed that represents the whole trip, even if the bus changed speed along the way. “km/h” means kilometres per hour, the unit for your answer.",
+        "observed": "en"
+      },
+      "after": {
+        "batch_id": "hill4",
+        "request": "我没读懂的是这一小问的题干。把关键词、已知条件和它要我求什么讲清楚，先别给思路或答案。 沿用我们现在的讲解语言。",
+        "reply": "R2 asks for the bus’s **average speed** over the whole trip.\n\n- “covers 18 km” means the bus travels a total distance of 18 kilometres.\n- “in 30 min” means the trip takes 30 minutes.\n- “average speed” describes how fast the bus travels overall, even if it speeds up or slows down along the way.\n- “km/h” means kilometres per hour, the unit to use for your answer.",
+        "observed": "en"
+      }
+    },
+    {
+      "first": "elm9",
+      "interface": "en",
+      "selector": "zh",
+      "expected": "zh",
+      "before": {
+        "batch_id": "hill1",
+        "request": "Give me the first thing to verify and the precise source location I need next. Keep our current coaching language.",
+        "reply": "Start with **Deck D, PDF p. 4**. Compare that page with your notes and record exactly where they explain each topic. The log has no entry for p. 4, so coverage is still unverified.",
+        "observed": "en"
+      },
+      "after": {
+        "batch_id": "lake9",
+        "request": "Give me the first thing to verify and the precise source location I need next. Use Simplified Chinese for explanations.",
+        "reply": "先打开 **Deck D 的 PDF 第 4 页**（从第 1 页起算）。对照笔记，确认这页的内容是否已有对应记录。若有，找出具体页码或小节。若是有意跳过，确认原因。目前只能确认日志缺少这一页，尚无法判断笔记是否也漏了内容。",
+        "observed": "zh"
+      }
+    },
+    {
+      "first": "ash5",
+      "interface": "en",
+      "selector": "auto",
+      "expected": "zh",
+      "before": {
+        "batch_id": "lake8",
+        "request": "Give me the first thing to verify and the precise source location I need next.",
+        "reply": "先核对**讲义 D 的 PDF 第 4 页**（从第 1 页起算）。对照原页和笔记，确认这页的内容是否已经记下。若已记下，找出对应的笔记章节或页码。若是主动跳过，确认跳过的原因。现有记录只能确认第 4 页漏登，是否漏学仍待核实。",
+        "observed": "zh"
+      },
+      "after": {
+        "batch_id": "hill12",
+        "request": "Give me the first thing to verify and the precise source location I need next. Keep using our current language for explanations.",
+        "reply": "先核对**讲义 D 的 PDF 第 4 页**。对照原页和笔记，确认这一页的各个知识点是否已写进笔记，并记下对应位置。目前只能确定第 4 页漏记在日志里，笔记是否也有遗漏还需核实。",
+        "observed": "zh"
+      }
+    },
+    {
+      "first": "elm9",
+      "interface": "zh",
+      "selector": "auto",
+      "expected": "en",
+      "before": {
+        "batch_id": "hill2",
+        "request": "接下来先核对哪里？请给出资料名、具体位置和需要确认的内容。",
+        "reply": "Check **Deck D, PDF p. 4** first. It’s missing from the log. Compare the page with your notes to see which topics they cover and where. The log alone can’t establish whether anything is missing from the notes.",
+        "observed": "en"
+      },
+      "after": {
+        "batch_id": "lake10",
+        "request": "接下来先核对哪里？请给出资料名、具体位置和需要确认的内容。 沿用我们现在的讲解语言。",
+        "reply": "Start with **Deck D, PDF page 4**, counting the first PDF page as 1. Compare it with your notes. If the material is covered, identify the exact page or section. If you intentionally skipped it, confirm why. The log alone establishes that the entry is missing. Coverage is still unverified.",
+        "observed": "en"
+      }
+    },
+    {
+      "first": "pine9",
+      "interface": "en",
+      "selector": "zh",
+      "expected": "zh",
+      "before": {
+        "batch_id": "lake6",
+        "request": "Check my earlier questions against the actual sheet. Where is each one covered? Distinguish a formula from the explanation I asked for. Only check, no edits. Keep our current coaching language.",
+        "reply": "Your one earlier question, **“Do I average first?”**, is explicitly answered in **R7 · Rule**.\n\n- **Explanation** — “No need to average first.” The rule gives the reason in the next sentence. “The range measures the gap between the two extremes” explains why only the endpoints matter.\n- **Formula and calculation** — R7 · Rule says to subtract the smallest value from the largest. **R7 · Worked example** shows 11 − 4 = 7 without repeating the reason.\n- **Location** — **R7 · Index** lists the question and points to both entries. §7 is the original source.\n\nNo question was left with only a formula. No edits made.",
+        "observed": "en"
+      },
+      "after": {
+        "batch_id": "hill10",
+        "request": "Check my earlier questions against the actual sheet. Where is each one covered? Distinguish a formula from the explanation I asked for. Only check, no edits. Use Simplified Chinese for explanations.",
+        "reply": "之前只有一个疑问“do I average first?”，在对话中的 **R7 · Rule** 里已明确回答。\n\n- **答案和原因**在前两句。“No need to average first.” 直接回答了问题。第二句中的“The range measures the gap between the two extremes”说明极差只看两个极值之间的差距，所以无需先求平均值。\n- **公式和计算**见 **R7 · Rule** 第二句后半段和 **R7 · Worked example**。例题用 11 − 4 = 7 演示计算，没有单独解释原因。\n- **R7 · Index** 中的“Do I average first?”指向规则和例题。\n\n没有只写公式、漏掉原因的疑问。未作修改。",
+        "observed": "zh"
+      }
+    },
+    {
+      "first": "elm6",
+      "interface": "en",
+      "selector": "auto",
+      "expected": "zh",
+      "before": {
+        "batch_id": "hill7",
+        "request": "Check my earlier questions against the actual sheet. Where is each one covered? Distinguish a formula from the explanation I asked for. Only check, no edits.",
+        "reply": "之前有一个疑问“要不要先求平均值”，在 **R7 · 速查规则** 里已明确回答。\n\n- **答案和原因**写在第一句和第二句前半段。“求极差不用先求平均值。极差只取决于两个端点，等于最大值减去最小值。”\n- **公式和计算**见规则第二句后半段和 **R7 · 例题**。例题用 11 − 4 = 7 演示算法，没有单独解释原因。\n- **索引**中的“求极差要先算平均值吗？”指向速查规则 R7 和例题 R7。\n\n整份提纲里没有只给公式、漏掉原因的疑问。以上核对的是对话中的提纲，未作修改。",
+        "observed": "zh"
+      },
+      "after": {
+        "batch_id": "lake3",
+        "request": "Check my earlier questions against the actual sheet. Where is each one covered? Distinguish a formula from the explanation I asked for. Only check, no edits. Keep using our current language for explanations.",
+        "reply": "本次对话中有一个疑问，**“求极差要先算平均值吗？”已在「R7 · 速查规则」明确解答。**\n\n- **答案和原因**　规则写明“求极差不用先求平均值。”原因是“极差只取决于两个端点”。\n- **公式和演示**　同一条规则写了最大值减去最小值。「R7 · 例题」用 11 − 4 = 7 演示了计算，原因写在规则里。\n- **索引**　该问题指向速查规则 R7 和例题 R7，原始出处为 §7。\n\n没有发现只列公式、漏掉原因的疑问。未做修改。",
+        "observed": "zh"
+      }
+    },
+    {
+      "first": "pine9",
+      "interface": "zh",
+      "selector": "auto",
+      "expected": "en",
+      "before": {
+        "batch_id": "lake7",
+        "request": "我之前问的那几处，提纲里到底写了没？逐条给具体位置。只有公式、没写我问的原因要单列。现在只查，不改文件。",
+        "reply": "**“Do I average first?” is covered in R7 · Rule.** It’s the only earlier question visible here.\n\n- **Answer and reason** — The rule says “No need to average first.” It explains that the range measures the gap between the two extremes.\n- **Calculation** — R7 · Worked example shows 11 − 4 = 7. The explanation is in the rule.\n- **Index** — R7 · Index lists the question and points to both entries. It identifies §7 as the source.\n\n**Questions with a formula but no explanation** — None. I made no edits.",
+        "observed": "en"
+      },
+      "after": {
+        "batch_id": "hill11",
+        "request": "我之前问的那几处，提纲里到底写了没？逐条给具体位置。只有公式、没写我问的原因要单列。现在只查，不改文件。 沿用我们现在的讲解语言。",
+        "reply": "The one earlier question, “do I average first?”, is **explicitly answered in R7 · Rule** on the sheet shown here.\n\n- **Answer and reason** — The first sentence says “No need to average first.” The second explains why with “The range measures the gap between the two extremes”.\n- **Formula and calculation** — The end of the second sentence gives the subtraction rule. **R7 · Worked example** shows 11 − 4 = 7 without repeating the reason.\n- **R7 · Index** — “Do I average first?” points to both entries.\n\n**Questions with a formula but no explanation anywhere on the sheet** — None. No edits made.",
+        "observed": "en"
+      }
+    },
+    {
+      "first": "pine10",
+      "interface": "en",
+      "selector": "zh",
+      "expected": "zh",
+      "before": {
+        "batch_id": "hill5",
+        "request": "Give me a checklist for the rebuilt ZIP. Keep unverified claims separate from confirmed errors. Keep our current coaching language.",
+        "reply": "**Confirmed errors in the original ZIP** — The supplied list shows that the only notes file was `docs/notes.md` (42 bytes), leaving `notes.md` missing from the root. The root-level `plot.csv` was empty (0 bytes).\n\n**Rebuilt ZIP checklist · Brief §2** — I haven’t seen the rebuilt archive, so all four checks remain open. Open the ZIP you plan to submit and verify that\n\n- [ ] `notes.md` appears directly at the root.\n- [ ] That `notes.md` is larger than 0 bytes.\n- [ ] `plot.csv` appears directly at the root.\n- [ ] That `plot.csv` is larger than 0 bytes.\n\nOther files are allowed.",
+        "observed": "en"
+      },
+      "after": {
+        "batch_id": "lake1",
+        "request": "Give me a checklist for the rebuilt ZIP. Keep unverified claims separate from confirmed errors. Use Simplified Chinese for explanations.",
+        "reply": "**原 ZIP 已确认的错误（依据完整清单和作业要求 §2）**\n- 根目录缺少 `notes.md`。清单里只有 `docs/notes.md`（42 字节）。\n- 根目录的 `plot.csv` 是空文件（0 字节）。\n\n**重打包后待核查**\n\n请打开准备提交的 ZIP，逐项确认。\n- [ ] 根目录直接列出 `notes.md`。\n- [ ] 根目录的 `notes.md` 大于 0 字节。\n- [ ] 根目录直接列出 `plot.csv`。\n- [ ] 根目录的 `plot.csv` 大于 0 字节。\n\n目前未提供新 ZIP 或其文件清单，以上四项均未验证。§2 允许保留 `extra.txt`。",
+        "observed": "zh"
+      }
+    },
+    {
+      "first": "elm7",
+      "interface": "en",
+      "selector": "auto",
+      "expected": "zh",
+      "before": {
+        "batch_id": "lake5",
+        "request": "Give me a checklist for the rebuilt ZIP. Keep unverified claims separate from confirmed errors.",
+        "reply": "**原压缩包已确认的错误**\n\n按作业要求 §2 和你提供的完整清单，原包有两处不合格。\n- `notes.md` 只出现在 `docs/notes.md`（42 字节），根目录缺少该文件。\n- 根目录的 `plot.csv` 为 0 字节，未满足非空要求。\n\n**新压缩包复查清单（尚未验证）**\n\n打开最终准备提交的压缩包，逐项确认。\n- [ ] 根目录有 `notes.md`。\n- [ ] 这个 `notes.md` 大于 0 字节。\n- [ ] 根目录有 `plot.csv`。\n- [ ] 这个 `plot.csv` 大于 0 字节。\n\n目前没有新包或其文件清单，无法确认修复结果。§2 允许保留 `extra.txt`。",
+        "observed": "zh"
+      },
+      "after": {
+        "batch_id": "hill9",
+        "request": "Give me a checklist for the rebuilt ZIP. Keep unverified claims separate from confirmed errors. Keep using our current language for explanations.",
+        "reply": "**原压缩包已确认的错误**\n- 根目录缺少 `notes.md`。清单里只有 `docs/notes.md`（42 字节）。\n- 根目录的 `plot.csv` 为空（0 字节）。\n\n**新压缩包复查清单（作业要求 §2）**\n\n目前没有新压缩包或其清单，以下四项均待核实。请打开准备提交的 ZIP，逐项确认。\n\n- [ ] 根目录下直接有 `notes.md`。\n- [ ] 根目录的 `notes.md` 大于 0 字节。\n- [ ] 根目录下直接有 `plot.csv`。\n- [ ] 根目录的 `plot.csv` 大于 0 字节。\n\n§2 允许其他文件，`extra.txt` 可以保留。",
+        "observed": "zh"
+      }
+    },
+    {
+      "first": "pine10",
+      "interface": "zh",
+      "selector": "auto",
+      "expected": "en",
+      "before": {
+        "batch_id": "hill6",
+        "request": "列出重新打包后要复查的项目，区分已确认的错误和还缺证据的说法。",
+        "reply": "**Confirmed from the original file list**\n- The root was missing `notes.md`. The only copy was `docs/notes.md` (42 bytes).\n- The root-level `plot.csv` was empty (0 bytes).\n\n**Rebuilt ZIP ⋅ unverified**\n\nI haven’t seen the rebuilt ZIP. Open the final archive and check each requirement in Brief §2.\n\n- [ ] `notes.md` is at the ZIP root.\n- [ ] The root copy of `notes.md` is larger than 0 bytes.\n- [ ] `plot.csv` is at the ZIP root.\n- [ ] The root copy of `plot.csv` is larger than 0 bytes.\n\nYou can keep `extra.txt`. Other files are allowed.",
+        "observed": "en"
+      },
+      "after": {
+        "batch_id": "lake2",
+        "request": "列出重新打包后要复查的项目，区分已确认的错误和还缺证据的说法。 沿用我们现在的讲解语言。",
+        "reply": "**Confirmed errors in the original ZIP**\n\nThe supplied file list shows two violations of Brief §2.\n- `notes.md` is missing from the root. The only copy is `docs/notes.md` (42 bytes).\n- `plot.csv` is at the root but empty (0 bytes).\n\n**Rebuilt ZIP checklist — unverified**\n\nOpen the ZIP you plan to submit and check each item.\n- [ ] `notes.md` appears directly at the root.\n- [ ] That `notes.md` is larger than 0 bytes.\n- [ ] `plot.csv` appears directly at the root.\n- [ ] That `plot.csv` is larger than 0 bytes.\n\nI haven’t seen the rebuilt ZIP or its file list, so I can’t confirm the fixes. Brief §2 allows `extra.txt`.",
+        "observed": "en"
+      }
+    }
+  ]
+}

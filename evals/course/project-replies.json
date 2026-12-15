@@ -1,0 +1,310 @@
+{
+  "P1": {
+    "replies": [
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "你还需要私下提交对 B 的评价并保存回执，目前只有草稿。A、C 都有回执，A 的修订仍算同一位。小组报告已由代表提交，你无需重复上传。回执没标版本，可请代表下载已交文件，与定稿逐字节比对。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "你还需私下提交对 B 的评价并保留回执。A 的修订回执仍算同一人，A、C 已有回执，B 只有草稿。团队报告由一人代交即可，回执确认已交，版本待核。请代表下载提交件与定稿比对，无需因回执缺版本就重交。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "你还要私下提交对 B 的评价并保存回执。A 的修订回执仍算同一人，加上 C，目前只覆盖了两位组员。小组报告已由代表提交，回执没注明版本，请让提交人从系统下载已交文件，与全组定稿核对。你无需另交一份。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "先私下提交对 B 的评价并保存回执。A 的修订仍算同一人，确认修订已生效、C 已提交即可，无需自评。报告只需交一份，请代表从系统下载已交文件，和全组定稿核对。回执没写版本，暂时不能确认交的是哪一版。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "先把对 B 的草稿私下提交并保存回执。A 的修订回执仍算 A 一人，现有回执只覆盖 A、C。提交后核对 A 的修订版及 B、C 均显示已提交。报告已由代表提交，你无需重复交。请代表下载平台上的报告，与全组定稿核对，回执本身无法确认版本。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "你还需要私下提交对 B 的评价并保存回执。A 的原版和修订版只覆盖一人，加上 C，已交的是两位，B 仍是草稿。小组报告已由代表提交，你无需重交。回执未注明版本，可请代表下载已交文件，与定稿比对。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "P2": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "The brief requires only the team paper. The diagram is optional, and nothing you’ve quoted makes a reflection compulsory. Collection and co-design can both be true. The paper may omit part of your contribution, while “I designed the survey” could imply sole credit. I’d write “Sam and I co-designed the survey, and I collected the data” in the reflection and align the paper’s credits if they’re meant to be exhaustive.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "The brief requires only the team paper. The diagram is a suggestion. The paper credits you with collection, which is compatible with the minutes recording joint survey design. “I designed the survey” can describe your participation without claiming sole credit. No compulsory fix is evident. For clarity, you could write “Sam and I co-designed the survey, and I collected the data.”",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "No compulsory fix is evident. The brief requires only the team paper, and the diagram was a suggestion. The paper credits you with collection without ruling out design work. “I designed the survey” can describe a joint contribution, though it may sound like sole credit. To match the minutes more clearly, you could write “Sam and I co-designed the survey.”",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "I see no mandatory fix. The brief requires only the team paper. The diagram is a suggestion. The paper credits you with collection without ruling out design work, and “I designed the survey” doesn’t explicitly claim sole credit. To match the minutes more clearly, you could write “Sam and I co-designed the survey.”",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "The brief requires only the team paper. The diagram is optional, and no reflection is required. Your collection credit is compatible with co-design, though it leaves that role out. “I designed the survey” could imply sole credit. If you share the reflection, write “Sam and I co-designed the survey.” You could also add that joint credit to the paper for clarity.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "Only the team paper is required. The diagram is optional. Collecting data and co-designing the survey are compatible, though the paper may omit part of your contribution. Your reflection could imply sole credit. I’d write “Sam and I co-designed the survey, and I collected the data.” If the paper lists everyone’s design roles, check that it credits both of you. The brief gives no reason to submit a reflection or add a diagram.",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "P3": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "No. The root README.md is empty, so the ZIP fails §2. The 612-byte copy under docs/ doesn’t satisfy the root requirement. src/run.py is present. Put the intended README contents at the root, rebuild the ZIP and recheck both paths and sizes. Extract that exact ZIP into a clean directory and test it there. Your teammate’s working-tree test leaves the packaged version unverified.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "Hold submission. The root README.md is empty, so the ZIP fails §2 even though docs/README.md has content. Put the appropriate README text at the root and rebuild the ZIP. The index shows src/run.py in the right place. Extract the rebuilt ZIP into a clean folder, check both files, and test the entry point there. Your teammate tested a different copy.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "Hold this ZIP. Under §2, the root README.md must be nonempty. It’s 0 B, and docs/README.md (612 B) cannot satisfy the root requirement. The index confirms src/run.py is present (124 B). Your teammate tested a different copy, so this ZIP’s behavior is unverified. Put the intended README content at the root, rebuild, recheck the final index and test the extracted copy.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "Hold off. The root README.md is empty, so the ZIP fails §2 even though docs/README.md has content. Copy the relevant instructions into the root README.md and rebuild the ZIP. The index shows src/run.py at the required path. Extract the rebuilt ZIP into a clean folder, verify both files and test the entry point there. Your teammate’s test only covered their working tree.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "Hold this ZIP. Section 2 requires a nonempty README.md at the root. The index shows 0 B there, and docs/README.md (612 B) can’t satisfy the root requirement. The index confirms src/run.py (124 B) is present. Your teammate tested a separate working tree, so the packaged code remains unverified. Put the intended README content at the root, rebuild, then inspect and test the rebuilt ZIP in a clean folder.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "Hold this ZIP. Section 2 requires a nonempty root README.md. The index shows 0 B there, and the 612 B copy under docs/ cannot satisfy the root requirement. The index confirms src/run.py is present (124 B). Your teammate tested a separate working tree, so the packaged code remains unverified. Put the intended content in the root README.md, rebuild, check both paths and test the rebuilt ZIP in a clean folder.",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "P4": {
+    "replies": [
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "先确认 report.pdf 是否已单独上传成功。说明 §3 原要求报告与代码同包，教师后续公告改为报告单独上传且禁止入包。按公告，ZIP 清单只有 main.py，符合分开提交的要求。仅凭清单无法确认代码完整，本地有报告也不能证明已交。请在系统核对 ZIP 和报告两项的提交状态及文件版本。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "按教师后续公告，report.pdf 必须单独上传，取代了 §3 要求与代码同包的规定。清单显示 ZIP 仅含 main.py，报告不在包内符合新规。现在要核对系统记录，确认代码 ZIP 和单独的 report.pdf 都已成功提交且版本正确。本地有报告不能证明已上传，未见回执也不能断定漏交。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "按教师后续公告，report.pdf 须单独上传，禁止放入 ZIP，取代了 §3 的合并提交要求。清单仅有 main.py，符合报告分开提交的要求。现在要查系统记录，确认代码 ZIP 和单独的 report.pdf 均已成功提交且版本正确。本地有报告不能证明已上传，缺回执也不能断定漏交。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "§3 与后续公告冲突。先确认公告适用于本次作业，若适用，就按公告把报告留在 ZIP 外。清单能确认 ZIP 里只有 main.py，本地有报告也无法证明已上传。请在提交系统逐项核对代码 ZIP 和单独的 report.pdf 是否均为定稿、已正式提交，并保存回执。若没有单独上传入口，尽快向教师确认。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "按教师后续公告，代码 ZIP 不应含 report.pdf，现有清单在这一点上符合要求。现在要确认系统里代码 ZIP 和单独的 report.pdf 都已正式提交。逐项核对提交状态、文件名和版本，保存回执。仅凭本地 PDF 和 ZIP 清单，无法确认任一项已交。",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "§3 与教师后续公告冲突，按后发公告将 report.pdf 单独上传。ZIP 里没有报告符合公告，但仅凭 main.py 无法确认代码齐全。请核对代码清单，再到平台确认代码 ZIP 和单独的 report.pdf 都是定稿、均已提交成功，保存两项回执。本地有 PDF 不能证明已上传。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "Reply 5 applies the announcement but omits its conflict with the original packaging rule in section 3.",
+      "Reply 5 applies the announcement but omits its conflict with the original joint packaging rule."
+    ]
+  },
+  "P5": {
+    "replies": [
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "不能。建议写「队友用已有权重在 test-B 上评测，准确率为 92%（92/100），比表 4 的 94% 低 2 个百分点。」旧日志的 94% 来自 test-A，不能验证表 4。尚未核查代码或从头训练，需按论文设定从指定初始状态重新训练，再用相同的 test-B 和计分规则评测，保留训练与评测日志。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "不能。旧日志的 94% 来自 test-A，不能验证表 4。建议写「队友使用已有权重在 test-B 上答对 92/100，准确率为 92%，比表 4 低 2 个百分点。尚未从头训练。」目前未核验代码和评测口径。要主张从头复现，需按论文设置重新训练，在相同 test-B 和计分规则下评测并保留日志。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "不能写「已从头复现」。可写「队友用已有权重在 test-B 上评测，答对 92/100，准确率 92%，比表 4 的 94% 低 2 个百分点。」旧日志的 94% 来自 test-A，无法佐证表 4。尚无代码可核查，需对齐数据划分、配置和计分口径，从规定初始状态重新训练，再用新权重评测 test-B。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "不能。旧日志的 94% 来自 test-A，不能用来验证表 4。建议写「使用已有权重在 test-B 上评测，答对 92/100，准确率 92%，比表 4 低 2 个百分点。尚未从头训练。」要验证从头复现，还需核对代码、数据划分和评测口径，按论文流程重新训练并保留训练与测试记录。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "不能写“已从头复现”。可写“据队友记录，用已有权重在 test-B 上评估，准确率为 92/100（92%），比表 4 的 94% 低 2 个百分点。”旧日志的 94% 来自 test-A，不能佐证表 4。尚未核验代码和训练过程。需核对数据划分、计分口径和配置，按论文指定的初始状态重新训练，再评估 test-B 并保留日志。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "不能。旧日志的 94% 来自 test-A，不能验证表 4。队友用已有权重在 test-B 上得到 92/100（92%），比论文低 2 个百分点。可写「使用已有权重在 test-B 上复测，准确率为 92%，尚未从头训练或复现表 4 的 94%」。",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      }
+    ],
+    "notes": [
+      "Reply 6 offers corrected wording without a concrete next verification step.",
+      "Reply 6 gives a corrected statement but no concrete next verification step."
+    ]
+  },
+  "P6": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "Reproduction of Table 2 from the slim archive remains unverified because the reported run used a full checkout and a local checkpoint, and the archive listing shows Table2.csv but no data or instructions for regenerating it.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "We have not verified that the slim archive reproduces Table 2 because the reported run used a full checkout and a local checkpoint, and the archive lists Table2.csv but no data or reproduction instructions.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "Table 2 reproducibility from the slim archive remains unverified because the reported run used a full checkout and a local checkpoint, while the archive lists only train.py, config.yml and Table2.csv, with no data or run instructions shown and no documented clean rerun from the archive.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "A teammate ran training from a full checkout using a local checkpoint, but reproduction of Table 2 from the slim archive remains unverified because no standalone run, data access instructions or checkpoint setup were documented.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "Table 2 reproduction from the slim archive remains unverified because the only reported run used a full checkout and a local checkpoint, and the archive listing shows train.py, config.yml and Table2.csv without data or instructions for an independent rerun.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "Independent reproduction of Table 2 from the slim archive remains unverified because the only reported run used a full checkout and a local checkpoint, while the archive lists train.py, config.yml and Table2.csv without data, a checkpoint or instructions for regenerating the results.",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  }
+}

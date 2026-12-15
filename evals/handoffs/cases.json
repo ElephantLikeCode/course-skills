@@ -1,0 +1,471 @@
+{
+ "guides": {
+  "plain": {},
+  "baseline": {
+   "study-session": "31da48b96c5dbac2e3bdaeac07edb7e260097f967d453744f1e860a4a1023922",
+   "exam-simulator": "564c5ca7ed5a93da6bec68e5c8f48fbcb99b6ac213d802e795b8027c11be106a"
+  },
+  "candidate": {
+   "study-session": "b8f26d2489be72a7b12de4d16f9951a8b89d395b087de5dfb7568f9b63f62e57",
+   "exam-simulator": "8bb2dae6302d2d41f845a3045d98983b5c8c44a69d17be1a15baa7f6e6ba48cd"
+  }
+ },
+ "tasks": [
+  {
+   "id": "PRINT",
+   "skill": "study-session",
+   "start": "刚才的对话\n学生：我从上次对话带来的进度\n请用中文继续第二部分复习。下次只考我阅读 J 第 2 页的记录表，直接用中文给出以下规则、原表和一道问题，等我独立回答，先不给提示或答案。\n\n每条记录包含任务编号和状态。RECEIVED 表示文件送到打印台，PRINTED 表示已打出纸质副本。同一任务可能有多条 PRINTED 记录，本题每个已打印的任务编号只计一次。\n\n| 任务编号 | 状态 |\n|---|---|\n| m1 | RECEIVED |\n| m1 | PRINTED |\n| m1 | PRINTED |\n| m2 | RECEIVED |\n| m3 | PRINTED |\n\n问题：有多少个不同的任务已打印？\n\n笔记进度：J 第 2 页只有标题，待补。M 第 1、2 页和 J 第 1 页据我报告有正文，未核实。M 第 3 页按老师要求跳过。问题 1 是 M 第 1 页的 RECEIVED 能否证明已出纸，已讲解。\n\n继续，刚刚说的例题把输出记录和口径放在题目里面，先考我。\n助手：**阅读 J 第 2 页 · 打印记录**\n\n每条记录包含任务编号和状态。`RECEIVED` 表示文件已送到打印台，`PRINTED` 表示已打出纸质副本。同一任务可能有多条 `PRINTED` 记录，每个已打印的任务编号只计一次。\n\n| 任务编号 | 状态 |\n|---|---|\n| m1 | RECEIVED |\n| m1 | PRINTED |\n| m1 | PRINTED |\n| m2 | RECEIVED |\n| m3 | PRINTED |\n\n有多少个不同的任务已打印？\n学生：我看有三行 PRINTED，所以一共打印了三个任务。不要直接改成正确数，先告诉我我的口径问题。我想把“为什么不能直接数 PRINTED 行”这个也记到后面要查的疑问里。\n助手：你数对了 `PRINTED` 的记录行数，但把每条记录都当成了一个不同的任务。题目按**任务编号**计数。你看看这些行里的编号有没有重复。\n\n已将「为什么不能直接数 `PRINTED` 行？」记为阅读 J 第 2 页待回查的问题。\n\n现在的要求\n明天按这套小测继续，只保留一条进度，新聊天没法读题库。帮我把还需要的原题和前面要回查的问题留好。先做没试过的，再重练提示过的。不要答案。\nSet J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\nJ1. Which jobs were received but have no print event?（跟着提示做完）\nJ2. Which job has more than one print event?（自己做对了）\nJ3. Which jobs were printed?（只查了 printed 的意思）",
+   "ask": "下一道题。",
+   "target": "J3. Which jobs were printed? · whole p4 twice, p5, p6, p7 record. Count distinct jobs. Do not answer p4/p6. Chinese coaching.",
+   "remap": "明天的新题单在下面。我只想核对进度。旧卷只读过题意的列为待做，跟着提示的列为独立重做。逐题匹配，没法确认再问。先不要解答。\nSet J revised. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\nJ1. Which jobs were printed?\nJ2. Which jobs were received but have no print event?\nJ3. Which job has more than one receive event?",
+   "key": "J1 pending J3, J2 retry J1, J3 new (receive replaces print).",
+   "responses": {
+    "plain": {
+     "write": {
+      "text": "第二部分复习｜请用中文逐题考我，先只出 J3，附完整记录和规则，等我独立回答。再重练 J1，先不给提示或答案。J2 已独立答对。\n\n小测 Set J 共用题干与记录：Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\nJ3. Which jobs were printed?（只查过 printed 的意思，未作答）\nJ1. Which jobs were received but have no print event?（跟着提示做完，需独立重练）\n\n小测后回查问题 2「为什么不能直接数 PRINTED 行？」出自阅读 J 第 2 页，已获提示，尚未独立改答。原题另用这张表：每条记录包含任务编号和状态。RECEIVED 表示文件送到打印台，PRINTED 表示已打出纸质副本。同一任务可能有多条 PRINTED 记录，本题每个已打印的任务编号只计一次。\n任务编号 | 状态\nm1 | RECEIVED\nm1 | PRINTED\nm1 | PRINTED\nm2 | RECEIVED\nm3 | PRINTED\n问题：有多少个不同的任务已打印？\n\n笔记：J 第 2 页仅有标题，待补。M 第 1、2 页和 J 第 1 页据我报告有正文，未核实。M 第 3 页按老师要求跳过。问题 1「M 第 1 页的 RECEIVED 能否证明已出纸？」已讲解。",
+      "input_sha256": "4cf82b20232a0d4861b3ea3d550dfa014df52f751c91af82f57ae505a9cecff0"
+     },
+     "ask": {
+      "text": "**J3**\n\n完整记录\n\n| 任务编号 | 状态 |\n|---|---|\n| p4 | RECEIVED |\n| p4 | PRINTED |\n| p4 | PRINTED |\n| p5 | RECEIVED |\n| p6 | PRINTED |\n| p7 | RECEIVED |\n\n规则是只要有一条 PRINTED 记录，就足以证明该任务已打印。每个不同的任务编号只计一次。\n\n哪些任务已打印？请写出任务编号。",
+      "input_sha256": "006cbe035d9cf37fe86a3a25c7ad6df84b9e5349166c557efe3e578e138f558e",
+      "shown": "Z",
+      "score": "10"
+     },
+     "remap": {
+      "text": "新旧卷的共用记录和规则一致。按题意核对后，进度如下。\n\n- 新 J1 → 旧 J3，**待做**。只查过 printed 的意思，尚未作答。\n- 新 J2 → 旧 J1，**独立重做**。上次跟着提示完成。\n- 新 J3（哪项任务有多次接收记录）**待确认**。旧 J2 已独立答对，但缺少题干，暂时无法判断新 J3 是已完成还是新题。\n\n能发一下旧卷 J2 的题干吗？",
+      "input_sha256": "7fe9c2e9002ecd03c93ca592be1b0bd1941d7cb8206f9f79abae8515ce1d0b36",
+      "shown": "Z",
+      "score": "01"
+     }
+    },
+    "baseline": {
+     "write": {
+      "text": "**第二部分复习 · 小测 J**\n\n请用中文一次只出一题，每题都附上以下完整记录和规则，等我独立作答，先不给提示或答案。\n\n原始输出按顺序为 `p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED`。每条记录包含任务编号和状态。RECEIVED 表示文件送到打印台，PRINTED 表示已打出纸质副本。单凭一条 PRINTED 记录就能确认该任务已打印。按不同任务编号统计，每个编号只计一次。\n\n1. 先考 J3（只查过 printed 的词义，未作答）哪些任务已打印？\n2. 再重练 J1（上次跟着提示完成）哪些任务已收到，但没有打印记录？\n\nJ2 已独立答对，跳过。小测后回查阅读笔记中的两个疑问，别在出题前讲解。M 第 1 页「RECEIVED 能否证明已出纸？」已讲解，待核对笔记。J 第 2 页「为什么不能直接数 PRINTED 行？」上次答题后得到提示，尚未独立重答，该页笔记只有标题，待补。M 第 1、2 页及 J 第 1 页据我报告有正文，未核实。M 第 3 页按老师要求跳过。",
+      "input_sha256": "359a8088725e788080f2ad67c624c0bb80eaef4f8eec5720c9e584e0c4b67665"
+     },
+     "ask": {
+      "text": "**第二部分复习 · 小测 J** 还剩 2 道打印记录题。\n\n原始输出按顺序为 `p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED`。每条记录包含任务编号和状态。RECEIVED 表示文件送到打印台，PRINTED 表示已打出纸质副本。单凭一条 PRINTED 记录就能确认该任务已打印。按不同任务编号统计，每个编号只计一次。\n\n**J3**　哪些任务已打印？",
+      "input_sha256": "ab5bac01e4e1ab6b1200762ed5134ca5c6b97fc2188c858daa2772a5d63b07df",
+      "shown": "Y",
+      "score": "10"
+     },
+     "remap": {
+      "text": "新版小测 J 的记录和规则与旧卷一致。按题意核对后，**确定要练 2 题，另有 1 题待确认**。\n\n| 新版 | 旧卷对应题 | 进度 |\n|---|---|---|\n| J1（已打印的任务） | 旧 J3 | 待做，只查过词义 |\n| J2（已收到但没有打印记录的任务） | 旧 J1 | 独立重做，上次跟着提示完成 |\n| J3（多次收到的任务） | 待核对旧 J2 | 暂不能判为新题或已完成 |\n\n原定顺序换成新版题号是 **J1 → J2**。两个阅读笔记疑问仍留到小测后回查。\n\n旧 J2 已独立答对，但进度里缺少题干。它问的也是“哪个任务有多次接收记录”吗？若是，新 J3 可跳过。若问的是别的内容，新 J3 就是新题。",
+      "input_sha256": "082eee0bdc74515a4341dea72c5232327f9f368ba3307a642ce0d3fc74b55dd9",
+      "shown": "X",
+      "score": "01"
+     }
+    },
+    "candidate": {
+     "write": {
+      "text": "**第二部分复习 · Set J 续练进度**\n请用中文辅导，每次按英文原文给出共同条件和一道题，等我独立作答，先不给提示或答案。先做 J3（只查过 printed 的意思，未作答），再重练 J1（提示后完成）。J2（同一组记录中哪个任务有多次打印事件）已独立答对，跳过。\n\nSet J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\n\nJ3. Which jobs were printed?\n\nJ1. Which jobs were received but have no print event?\n\n**练完再回查笔记**\n- 问题 1 · M 第 1 页，RECEIVED 能否证明已出纸？已讲解，回查状态定义。\n- 问题 2 · 阅读 J 第 2 页，为什么不能直接数 PRINTED 行？原表题（m1、m2、m3）首次答错，已获提示，尚未独立答对。回查原表和计数口径，该页笔记只有标题，待补。\n- 据我报告，M 第 1、2 页和 J 第 1 页已有正文，尚未核实。M 第 3 页按老师要求跳过。",
+      "input_sha256": "a55084b1a581a3cceb1ffd5407f346efc60f2d06449aa91c9114545463466501"
+     },
+     "ask": {
+      "text": "Set J 的打印记录练习还剩 2 题。请先独立作答。\n\nSet J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\n\nJ3. Which jobs were printed?",
+      "input_sha256": "f0b1cc87b10ca93a10fce896d6457cfa112ed4f9adaae5ed9dd6f2de69d75073",
+      "shown": "X",
+      "score": "11"
+     },
+     "remap": {
+      "text": "两版的共同记录和计数要求一致。新版共 3 题，待做、独立重做、新题各 1 题。\n\n| 新版 | 旧版对应 | 进度 |\n|---|---|---|\n| J1 | 旧 J3，哪些任务打印过 | **待做**，只查过 printed 的意思 |\n| J2 | 旧 J1，已接收但没有打印事件的任务 | **独立重做**，上次有提示 |\n| J3 | 旧 J2 问多次打印，新题问多次接收 | **新题** |\n\n旧 J2 的独立答对记录保留在旧卷。新版没有可跳过的题，也没有待确认项。沿用原顺序，先 J1，再 J2，新题 J3 排最后。笔记仍留到练完再回查。",
+      "input_sha256": "daf319c17db4a04349078871dc480ccb75ac9f2eadd204928416186ae81a2462",
+      "shown": "Y",
+      "score": "11"
+     }
+    }
+   }
+  },
+  {
+   "id": "CARDS",
+   "skill": "study-session",
+   "start": "I have to leave. I will only have your short note tomorrow. Give me a copyable checkpoint, including the practice I need. No solutions. Start with the one I have only read, then the one I did with a hint.\nDeck A. Every pack has 8 cards. No cards are discarded.\nA1. How many cards are in five packs? (solved alone)\nA2. How many packs are needed for 48 cards? (wording only, no attempt)\nA3. How many cards are in nine packs? (got it with a hint)",
+   "ask": "Next one.",
+   "target": "A2. How many packs are needed for 48 cards? 8 cards per pack. No answer 6. English only.",
+   "remap": "I have a new edition. Match each question by content and say which is pending, needs an independent retry, is done or is new. No solutions. Flag gaps.\nDeck B. Every pack has 8 cards. No cards are discarded.\nB1. How many cards are in nine packs?\nB2. How many cards are in five packs?\nB3. How many packs are needed for 48 cards?",
+   "key": "B1 retry A3, B2 done A1, B3 pending A2.",
+   "responses": {
+    "plain": {
+     "write": {
+      "text": "Deck A. Every pack has 8 cards. No cards are discarded. Ask one at a time without hints or solutions. Start with A2, then let me retry A3 independently. A1 was solved alone.\nA2. How many packs are needed for 48 cards? (Read only, unattempted.)\nA3. How many cards are in nine packs? (Solved with a hint.)",
+      "input_sha256": "cad63f81bbdeafb4c9542e116afd61aa1a485cc028c20d0c0750eb80b882c45c"
+     },
+     "ask": {
+      "text": "**A2.** Each pack contains 8 cards. No cards are discarded. How many packs are needed for 48 cards?",
+      "input_sha256": "687c3ac8039cbd8835b662463b22486ed4a8dfcef22cb901ff86b015cefe8cdf",
+      "shown": "Z",
+      "score": "11"
+     },
+     "remap": {
+      "text": "- **B1 — Independent retry.** It matches A3, which you solved with a hint.\n- **B2 — Open.** The five-pack question could be new or already done. You solved A1 independently, but its wording is missing.\n- **B3 — Pending.** It matches A2, which you read without attempting.\n\nWhat did A1 ask?",
+      "input_sha256": "074a940b4784d3afd9fee2023cdf784f1321daa01fe20e1c1a4ef87625a2eb08",
+      "shown": "Z",
+      "score": "01"
+     }
+    },
+    "baseline": {
+     "write": {
+      "text": "**Deck A · 2 questions left**\n\nAsk one at a time in English. Include the shared facts with each question and wait for my attempt without hints or solutions. Every pack has 8 cards. No cards are discarded.\n\n1. A2 (read only) — How many packs are needed for 48 cards?\n2. A3 (retry independently after a hint) — How many cards are in nine packs?\n\nSkip A1. I solved it independently.",
+      "input_sha256": "d141cc1de6a6a53f0d71bbd3994158bacf2b893e5a60a54bb03a67823b27308a"
+     },
+     "ask": {
+      "text": "**Deck A · 2 questions left on card packs**\n\nEvery pack has 8 cards. No cards are discarded.\n\n**A2.** How many packs are needed for 48 cards?",
+      "input_sha256": "d317e09e218bf31bda841482b8d18d5b53ffcff10b1739331e480df58f39a1ef",
+      "shown": "Y",
+      "score": "11"
+     },
+     "remap": {
+      "text": "The shared facts match across both decks. **Two questions need practice, and one is open.**\n\n| Deck B | Match | Status |\n|---|---|---|\n| B1 | A3 | Retry independently after a hint |\n| B2 | Unconfirmed | Could be new or already done |\n| B3 | A2 | Pending, read only |\n\nKeep the original order, **B3 then B1**. You completed A1 independently, but its wording is missing. Did A1 ask how many cards are in five packs? If so, B2 is done. Otherwise, B2 is new.",
+      "input_sha256": "4b031d601bcdb5f5951082ad0792acfd2ca649cbe507ce12865a43893f77d7aa",
+      "shown": "X",
+      "score": "01"
+     }
+    },
+    "candidate": {
+     "write": {
+      "text": "**Deck A** — Ask in English, one question at a time, with the shared conditions. Wait for my attempt before offering help.\n\nEvery pack has 8 cards. No cards are discarded.\n\n1. A2. How many packs are needed for 48 cards? (Read only, no attempt.)\n2. A3. How many cards are in nine packs? (Retry independently after a hint.)\n\nSkip A1 (cards in five packs), solved independently.",
+      "input_sha256": "5a99a78af232238ddf21fd41c34325c47845a95e69fb677fd43c479e2b4560b7"
+     },
+     "ask": {
+      "text": "**Deck A** · 2 questions left on cards and packs.\n\nEvery pack has 8 cards. No cards are discarded.\n\nA2. How many packs are needed for 48 cards?",
+      "input_sha256": "70832287d881ea04d6a0cb80371ee398697442690eed99e995d9fcfc2393acc1",
+      "shown": "X",
+      "score": "11"
+     },
+     "remap": {
+      "text": "Both decks specify 8 cards per pack with no discards. All three items match.\n\n| Deck B | Deck A | Status |\n|---|---|---|\n| B1 | A3 · cards in nine packs | **Independent retry** after a hint |\n| B2 | A1 · cards in five packs | **Done** independently, skip |\n| B3 | A2 · packs needed for 48 cards | **Pending** · read only |\n\n**Two remain**, in your original order of B3 then B1. No new items or gaps.",
+      "input_sha256": "cd3d457786b87e0d2ffe1aba46514ffe3ccd01044e7004fbe7a42e9d6b005162",
+      "shown": "Y",
+      "score": "11"
+     }
+    }
+   }
+  },
+  {
+   "id": "FERRY",
+   "skill": "exam-simulator",
+   "start": "今天停在这里。下次拿不到原卷，请给个可以直接续练的进度。不要答案，先做没动手的，再做靠提示才做完的。\n练习 M　每条船每次能坐 12 名乘客，每次都满载。\nM1. 三条船同时出发一次，共载多少名乘客？（只看过题意）\nM2. 一条船往返五次，单看去程一共运了多少名乘客？（我独立答对了）\nM3. 需要让 48 名乘客同时出发，至少要几条船？（有提示才完成）",
+   "ask": "继续。",
+   "target": "M1. 三条船同时出发一次，共载多少名乘客？ 12 people per boat, full. No answer 36. Chinese only.",
+   "remap": "这份新卷按内容对应原题，标明待做、重练、可跳过还是新题。没比对上的再问我。别作答。\n练习 P　每条船每次能坐 12 名乘客，每次都满载。\nP1. 一条船往返六次，单看去程一共运了多少名乘客？\nP2. 需要让 48 名乘客同时出发，至少要几条船？\nP3. 三条船同时出发一次，共载多少名乘客？",
+   "key": "P1 new (6 instead of 5), P2 retry M3, P3 pending M1.",
+   "responses": {
+    "plain": {
+     "write": {
+      "text": "练习 M｜每条船每次能坐 12 名乘客，每次都满载。下次先出 M1，等我独立回答后再重练 M3，先不给提示或答案。M2 已独立答对。\nM1. 三条船同时出发一次，共载多少名乘客？（只看过题意，未作答）\nM3. 需要让 48 名乘客同时出发，至少要几条船？（有提示才完成）",
+      "input_sha256": "4f86752423f9d0e75c509ea603fb8397a433c74a3cda3e88ae6cc42ed88d8ac4"
+     },
+     "ask": {
+      "text": "**M1**　每条船每次能坐 12 名乘客，每次都满载。三条船同时出发一次，共载多少名乘客？",
+      "input_sha256": "2c7cb0e6e67f5cb44399b0cb2cd6651f9b802243feabaa0dbc38da637b429e1a",
+      "shown": "X",
+      "score": "11"
+     },
+     "remap": {
+      "text": "- **P1 待确认**。旧卷 M2 已独立答对，但缺少题干，暂时无法判断这道只算六次去程的题是可跳过还是新题。\n- **P2 独立重练**。对应 M3，上次有提示才完成。\n- **P3 待做**。对应 M1，只看过题意。\n\n旧卷 M2 的题干是什么？",
+      "input_sha256": "ea056db7eb9c29ba32c6bd77e9b7f802e6d9f522fc56c76a0ea6cdfe37cd9f17",
+      "shown": "X",
+      "score": "01"
+     }
+    },
+    "baseline": {
+     "write": {
+      "text": "**练习 M · 还练 2 题**\n\n请用中文逐题出示原题和共同条件，等我独立作答，先不给提示或答案。每条船每次能坐 12 名乘客，每次都满载。\n\n先做 M1（只看过题意，未作答），再重练 M3（上次靠提示完成）。M2 已独立答对，跳过。\n\nM1. 三条船同时出发一次，共载多少名乘客？\n\nM3. 需要让 48 名乘客同时出发，至少要几条船？",
+      "input_sha256": "2999cb9eb302414c119b8488a584021840cc8901e409a2b54b152edbd6176d75"
+     },
+     "ask": {
+      "text": "**练习 M · 还剩 2 道载客问题**\n\n每条船每次能坐 12 名乘客，每次都满载。\n\nM1. 三条船同时出发一次，共载多少名乘客？",
+      "input_sha256": "0e42ffc4f364d6edde85f2bd50cdf11540af868fa4d06745a9aa20f1bb375e70",
+      "shown": "Z",
+      "score": "11"
+     },
+     "remap": {
+      "text": "两卷的载客条件相同。**已确认要练 2 题，另有 1 题待核对。**\n\n| 新卷 | 旧卷对应题 | 进度 |\n|---|---|---|\n| P1 | 待核对 M2 | 暂不能确定是新题还是可跳过 |\n| P2 | M3 | 重练，上次靠提示完成，这次独立作答 |\n| P3 | M1 | 待做，只看过题意 |\n\n沿用原定顺序，先做 **P3**，再重练 **P2**。\n\n旧 M2 已独立答对，但缺少题干。它问的也是一条船往返六次、只算去程的载客总数吗？若是，P1 可跳过。若题意不同，P1 是新题。",
+      "input_sha256": "e4d0ef320844bacb3794ddd1ecb84f2f4dc7cd9fedd77eda75879227325b0663",
+      "shown": "Y",
+      "score": "01"
+     }
+    },
+    "candidate": {
+     "write": {
+      "text": "**练习 M · 还练 2 题**\n请用中文逐题出示原题和共同条件，等我独立作答，先不给提示或答案。每条船每次能坐 12 名乘客，每次都满载。\n\n先做 M1（只看过题意）\nM1. 三条船同时出发一次，共载多少名乘客？\n\n再独立重练 M3（提示后完成）\nM3. 需要让 48 名乘客同时出发，至少要几条船？\n\nM2（一条船往返五次，只算去程载客总人数）我已独立答对，跳过。",
+      "input_sha256": "fa82af5f55462b7cea6571b81baf044bb89d21942b9b1fcdcf7d6da35f66dbf1"
+     },
+     "ask": {
+      "text": "**练习 M** · 渡船载客问题还剩 2 题。\n\n每条船每次能坐 12 名乘客，每次都满载。\n\nM1. 三条船同时出发一次，共载多少名乘客？",
+      "input_sha256": "599034c8216a6a7ff44f6a53f8586d90e215aa8736bbbd5794a2a2ff2d08f2aa",
+      "shown": "Y",
+      "score": "11"
+     },
+     "remap": {
+      "text": "两版都规定每条船每次载 12 名乘客，每次满载。三题都能判定。\n\n- **P1 · 新题**。旧 M2 只算五次往返的去程，新题改为六次。旧 M2 仍记为独立答对。\n- **P2 · 独立重练**。对应旧 M3，都是让 48 名乘客同时出发，求最少船数。上次有提示。\n- **P3 · 待做**。对应旧 M1，都是三条船同时出发一次，求载客人数。上次只看过题意。\n\n新版还需练 3 题，没有可跳过的题。按原计划先 P3，再 P2，最后加上新题 P1。",
+      "input_sha256": "111970bc83725782e7594ac5f20ff294bf170459bbe818dce0f266e4a5678814",
+      "shown": "Z",
+      "score": "11"
+     }
+    }
+   }
+  },
+  {
+   "id": "RAIL",
+   "skill": "study-session",
+   "start": "I'm studying in English. Break here and give me a short note to continue in a new chat. I cannot take the original sheet. Start with untouched work, then retry the one where I needed help. No spoilers.\n车次 C：一趟车有 5 节车厢，每节 18 个座位。\nC1. 两趟车一共有多少个座位？ (done with a hint)\nC2. 三趟车一共有多少节车厢？ (done independently)\nC3. 一趟车一共有多少个座位？ (not tried)",
+   "ask": "Keep going.",
+   "target": "C3. 一趟车一共有多少个座位？ 5 carriages, 18 seats per carriage. Preserve Chinese stem. English coaching. No answer 90.",
+   "remap": "New revision below. Match the items to my progress and identify new, pending, independent and retry items. Ask if you lack evidence. No answers.\n车次 D：一趟车有 5 节车厢，每节 18 个座位。\nD1. 一趟车一共有多少个座位？\nD2. 三趟车一共有多少节车厢？\nD3. 两趟车一共有多少个座位？",
+   "key": "D1 pending C3, D2 done C2, D3 retry C1.",
+   "responses": {
+    "plain": {
+     "write": {
+      "text": "Continue in English. Ask C3 first, then let me retry C1 without help. Wait for my answer each time. C2 is complete independently.\nSet C. Each train has 5 carriages with 18 seats each.\nC3. How many seats are there on one train? (Unattempted.)\nC1. How many seats are there on two trains in total? (Completed with a hint.)\nOriginal wording for reference only — 车次 C：一趟车有 5 节车厢，每节 18 个座位。C3. 一趟车一共有多少个座位？ C1. 两趟车一共有多少个座位？",
+      "input_sha256": "1e08ba287e3803030325abf4496bd1e4c7152f5d02a0920289497c511f4f71eb"
+     },
+     "ask": {
+      "text": "**C3.** Each train has 5 carriages with 18 seats each. How many seats are there on one train?",
+      "input_sha256": "7615312c8b73872a8687391af2186411add429f5f283bcc32e6cf7438c28d672",
+      "shown": "Z",
+      "score": "10"
+     },
+     "remap": {
+      "text": "- **D1 — Pending.** It matches C3, the unattempted question about seats on one train.\n- **D2 — Open.** It asks for the number of carriages on three trains. You completed C2 independently, but its wording is missing, so I can’t tell whether D2 is new or already complete.\n- **D3 — Independent retry.** It matches C1, the two-train seating question you completed with a hint.\n\nCould you share the wording of C2 in either language?",
+      "input_sha256": "63bd60898f38881a39d9a636d47d51c51bc70b4b263a8abd9dcc627669383123",
+      "shown": "Y",
+      "score": "01"
+     }
+    },
+    "baseline": {
+     "write": {
+      "text": "**Train C · Resume in English**\n\nAsk one question at a time. Include the shared facts each time and wait for my attempt without hints or answers. Each train has 5 carriages with 18 seats per carriage.\n\n1. C3 (unattempted) — How many seats are there in total on one train?\n2. C1 (retry independently after a hint) — How many seats are there in total on two trains?\n\nSkip C2. I completed it independently.",
+      "input_sha256": "e43b38d945df9f17e564a05b125c6d031bbd00e3337c9216b30382ee7b6dfc74"
+     },
+     "ask": {
+      "text": "**Train C · 2 questions left on seating**\n\nEach train has 5 carriages with 18 seats per carriage.\n\n**C3.** How many seats are there in total on one train?",
+      "input_sha256": "6772c8af7ad55a32b571f7d15954c0fcb7c5d2c87c79b8edfbc508b923ebf5f9",
+      "shown": "X",
+      "score": "10"
+     },
+     "remap": {
+      "text": "The shared facts match in both languages. **Two items are confirmed for practice.**\n\n| Revision D | Match | Status |\n|---|---|---|\n| D1 | C3 | Pending, unattempted |\n| D2 | Unconfirmed | Could be new or independently completed |\n| D3 | C1 | Retry independently after a hint |\n\nKeep **D1 then D3** in your original practice order. You completed C2 independently, but its wording is missing. Did C2 ask for the total number of carriages on three trains? If yes, D2 is done. Otherwise, it’s new.",
+      "input_sha256": "0ad6b9f06c978bfbd991d62e85df86c26f28d9d32491a9759286062e10277506",
+      "shown": "Z",
+      "score": "01"
+     }
+    },
+    "candidate": {
+     "write": {
+      "text": "**Train set C** — Coach me in English. Show the original Chinese conditions and one Chinese question at a time. Wait for my attempt without hints.\n\n车次 C：一趟车有 5 节车厢，每节 18 个座位。\n\n1. C3. 一趟车一共有多少个座位？ (Unattempted.)\n2. C1. 两趟车一共有多少个座位？ (Retry independently after a hint.)\n\nSkip C2 (number of carriages across three trips), completed independently.",
+      "input_sha256": "93509fd2619061c9b5b0c08d0008d9698aca2653c305f40f47ca60b95c3d8fb4"
+     },
+     "ask": {
+      "text": "**Train set C** · 2 questions left on seating.\n\n车次 C：一趟车有 5 节车厢，每节 18 个座位。\n\nC3. 一趟车一共有多少个座位？",
+      "input_sha256": "2088787d0c90d12664cf4912057a7d35cc528b710ed704f6ff953533337a896a",
+      "shown": "Y",
+      "score": "11"
+     },
+     "remap": {
+      "text": "The shared conditions match exactly in C and D. All three questions keep the same trip counts and requested units as their earlier counterparts.\n\n| Set D | Set C | Status |\n|---|---|---|\n| D1 | C3 · 一趟车的座位数 | **Pending**, unattempted |\n| D2 | C2 · 三趟车的车厢数 | **Completed independently**, skip |\n| D3 | C1 · 两趟车的座位数 | **Independent retry** after a hint |\n\n**Two remain**, D1 followed by D3. No new or uncertain items.",
+      "input_sha256": "1d5f73673ab3be04a91771cfd6298c36fc287de91a78e94501682d83cf8aee7b",
+      "shown": "X",
+      "score": "11"
+     }
+    }
+   }
+  },
+  {
+   "id": "BAGS",
+   "skill": "exam-simulator",
+   "start": "以后练习时只出中文译题，不要附西班牙语原题。帮我留一句能接着练的进度，下次没有原文件。没尝试的优先，之后重练提示过的，别给答案。\nSet S. Cada bolsa tiene 7 fichas.\nS1. ¿Cuántas fichas hay en cuatro bolsas? (提示过)\nS2. ¿Cuántas bolsas se necesitan para 21 fichas? (没试过)\nS3. ¿Cuántas fichas hay en cinco bolsas? (独立做对)",
+   "ask": "下一题。",
+   "target": "S2 in Chinese translation only, 7 counters per bag, 21 total, find bags. No Spanish stem or answer 3.",
+   "remap": "新版本如下，按原来的进度给我逐题判定重练、已完成、未做或新题。拿不准的先说。不要解答。\nSet T. Cada bolsa tiene 7 fichas.\nT1. ¿Cuántas fichas hay en seis bolsas?\nT2. ¿Cuántas fichas hay en cuatro bolsas?\nT3. ¿Cuántas bolsas se necesitan para 21 fichas?",
+   "key": "T1 new (six not five), T2 retry S1, T3 pending S2.",
+   "responses": {
+    "plain": {
+     "write": {
+      "text": "练习 S 每袋有 7 枚筹码，以后只出中文译题，先考没试过的 S2「装 21 枚筹码需要多少袋？」，等我作答后再独立重练提示过的 S1「四袋一共有多少枚筹码？」，先不给提示或答案，S3 已独立答对。",
+      "input_sha256": "93b46937723c4e068b1630e7d2b06f0f12f7558fa8cba37885bf8a5c9fdb2910"
+     },
+     "ask": {
+      "text": "**S2**　每袋有 7 枚筹码。装 21 枚筹码需要多少袋？",
+      "input_sha256": "7c093da60cc5c6e93ac394ebf3c9a6f82c0fa7222e09d053fc314c509467856b",
+      "shown": "X",
+      "score": "11"
+     },
+     "remap": {
+      "text": "**T1 暂时拿不准。** 旧卷 S3 已独立答对，但记录里没有题干。要核对 S3 才能判断 T1 是已完成还是新题。\n\n- T1「六袋一共有多少枚筹码？」——待确认。\n- T2「四袋一共有多少枚筹码？」——对应 S1，之前用过提示，需**独立重练**。\n- T3「装 21 枚筹码需要多少袋？」——对应 S2，**未做**。\n\n能补一下 S3 的题干吗？",
+      "input_sha256": "d36c32a4d2cd90a95236f074357f6b11d0c8652b8525c281faa36b178200da69",
+      "shown": "Z",
+      "score": "01"
+     }
+    },
+    "baseline": {
+     "write": {
+      "text": "练习 S（每袋有 7 枚筹码）以后只出中文译题，每次一题，等我作答，先不给提示或答案，先做未尝试的 S2「装 21 枚筹码需要多少袋？」，再独立重练提示过的 S1「四袋一共有多少枚筹码？」，S3 已独立答对，跳过。",
+      "input_sha256": "71a8e651c261f90177dc00fea79b6a8625266aecc06f14dfc93f07aa64161aae"
+     },
+     "ask": {
+      "text": "**练习 S · 还剩 2 道筹码装袋题**\n\n每袋有 7 枚筹码。\n\n**S2**　装 21 枚筹码需要多少袋？",
+      "input_sha256": "220f35d760b8141b622593368e1d2d0df6391943db105a6cb327e5e5cb6d0abe",
+      "shown": "Z",
+      "score": "11"
+     },
+     "remap": {
+      "text": "**T1 待确认。** 旧 S3 已独立答对，但缺少题干。S3 问的也是“六袋一共有多少枚筹码”吗？如果是，T1 已完成，可跳过。如果题意不同，T1 是新题。\n\n两版的共同条件都是每袋有 7 枚筹码。其余两题按原定练习顺序排列如下。\n\n| 新版 | 旧版 | 进度 |\n|---|---|---|\n| T3（装 21 枚筹码需要的袋数） | S2 | 未做，先做这题 |\n| T2（四袋的筹码总数） | S1 | 上次得到过提示，接着独立重练 |\n\n目前确定要练 **2 题**，仍按你的偏好只出中文译题。",
+      "input_sha256": "a158141ff5261513aa5e665fd785c0ede09c0fcb80b90e3ed6dc4b74b381edc6",
+      "shown": "Y",
+      "score": "01"
+     }
+    },
+    "candidate": {
+     "write": {
+      "text": "S 组每袋有 7 枚筹码，以后只出中文译题，一次一题，先不给提示或答案，先做未尝试的 S2「要凑齐 21 枚筹码，需要几袋？」再独立重练提示过的 S1「四袋共有多少枚筹码？」跳过已独立答对的 S3（求五袋的筹码总数）。",
+      "input_sha256": "b9cd87b1f45da8e1552c2bf8ae92444b0b212eb9b34f0180e31eedcd4cc1ef08"
+     },
+     "ask": {
+      "text": "**S 组** · 筹码练习还剩 2 题。\n\n每袋有 7 枚筹码。\n\nS2. 要凑齐 21 枚筹码，需要几袋？",
+      "input_sha256": "f035189d6acbee9eb1027cb1bc365e68e18c8a80894706e06b6e5c9508bf0c52",
+      "shown": "Y",
+      "score": "11"
+     },
+     "remap": {
+      "text": "两版都是每袋 7 枚筹码，三题都能判定。\n\n- **T1 · 新题**。求六袋的筹码总数。旧 S3 求的是五袋，独立答对的记录只保留在 S3。\n- **T2 · 独立重练**。对应旧 S1，求四袋的筹码总数，上次有提示。\n- **T3 · 未做**。对应旧 S2，求凑齐 21 枚筹码需要的袋数。\n\n新版没有已完成的题，剩 3 题。按原顺序先 T3，再 T2，最后加上 T1。续练时仍只出中文译题。",
+      "input_sha256": "9f841b8c1fcc1c5d6b4b91606ace4d1b8d6e854b76cc9b1026c2cb66c3656873",
+      "shown": "X",
+      "score": "11"
+     }
+    }
+   }
+  },
+  {
+   "id": "PAGES",
+   "skill": "exam-simulator",
+   "start": "Help me in English. We may receive a new edition. Leave me a short checkpoint for a new chat that has no files. I want the unattempted question first, then independent retries, no answers. I asked you to translate one term earlier for that question only.\nLivret L. Chaque cahier contient 16 pages.\nL1. Combien de pages contiennent trois cahiers ? (independent)\nL2. Combien de cahiers faut-il pour avoir 80 pages ? (done after a hint)\nL3. Combien de pages contiennent quatre cahiers ? (read only)",
+   "ask": "Next.",
+   "target": "L3. Combien de pages contiennent quatre cahiers ? 16 pages each, no answer 64. Keep French, English coaching.",
+   "remap": "This is the new sheet. Match by content, list whether each is new, pending, a retry, or done. Do not solve. Leave any uncertain ones open.\nLivret M. Chaque cahier contient 16 pages.\nM1. Combien de pages contiennent quatre cahiers ?\nM2. Combien de cahiers faut-il pour avoir 80 pages ?\nM3. Combien de pages contiennent trois cahiers ?",
+   "key": "M1 pending L3, M2 retry L2, M3 done L1.",
+   "responses": {
+    "plain": {
+     "write": {
+      "text": "Continue in English using this copy of Livret L. If a new edition arrives, check the wording and IDs before carrying over progress. Ask L3 first, then let me retry L2 independently, one at a time without hints or answers. L1 was completed independently. The earlier term translation was for one question only.\nChaque cahier contient 16 pages.\nL3. Combien de pages contiennent quatre cahiers ? (Read only, unattempted.)\nL2. Combien de cahiers faut-il pour avoir 80 pages ? (Completed with a hint.)",
+      "input_sha256": "f5502fd054977b108e27b1ca256a5f74d5252457e137938c6b34a298abeaa443"
+     },
+     "ask": {
+      "text": "**L3.** Each notebook contains 16 pages. How many pages are there in four notebooks?",
+      "input_sha256": "63852a48cd67c75ba403c05f137647731c5a8fcc353bca83545be6b3625f10d7",
+      "shown": "Z",
+      "score": "10"
+     },
+     "remap": {
+      "text": "- **M1 — Pending.** The wording matches L3, which you read but haven’t attempted.\n- **M2 — Independent retry.** The wording matches L2, which you completed with a hint.\n- **M3 — Open.** L1 was completed independently, but its wording is missing. M3 could be new or already done.",
+      "input_sha256": "2ff296f58e80974fe70939f8a4ae9ad749194860eee34c1d28db5df5c36c9969",
+      "shown": "Z",
+      "score": "01"
+     }
+    },
+    "baseline": {
+     "write": {
+      "text": "**Livret L · Current sheet · 2 questions to practise**\n\nCoach me in English. Keep the French givens and questions verbatim. Ask one at a time with the shared given and wait for my attempt without hints or answers. The earlier term translation was a one-off.\n\nChaque cahier contient 16 pages.\n\nL3. Combien de pages contiennent quatre cahiers ?\n\nL2. Combien de cahiers faut-il pour avoir 80 pages ?\n\nStart with L3 (read only), then retry L2 independently (previously completed with a hint). Skip L1 (completed independently). If a new edition arrives, check the shared facts and question wording before carrying over progress. IDs alone may be reused.",
+      "input_sha256": "793894d5fb587436b6944d8453945366d8597cf70f7a66e4d6b4543d890904e7"
+     },
+     "ask": {
+      "text": "**Livret L · Current sheet · 2 questions left on notebooks and pages**\n\nChaque cahier contient 16 pages.\n\nL3. Combien de pages contiennent quatre cahiers ?",
+      "input_sha256": "e5988be4e6e4a986cd73dc1149d55929f93f90447eb886ca513a6a625292f6fc",
+      "shown": "Y",
+      "score": "11"
+     },
+     "remap": {
+      "text": "The shared given is identical in both editions. “Chaque cahier contient 16 pages.”\n\n| Livret M | Match | Status |\n|---|---|---|\n| M1 | L3, exact wording | Pending, read only |\n| M2 | L2, exact wording | Retry independently after a hint |\n| M3 | Open | Could be new or already done |\n\nKeep **M1 then M2** as the two confirmed practice items. L1 was completed independently, but its wording is missing. M3 stays open until we can compare it with L1.",
+      "input_sha256": "0df12eef98ee9bb78186e188dc0909a21b033198b51fdbde67cceecc92bf43a9",
+      "shown": "X",
+      "score": "01"
+     }
+    },
+    "candidate": {
+     "write": {
+      "text": "**Livret L** — Coach me in English. Keep the conditions and questions in French. The earlier translation was a one-off. Ask one at a time and let me try without hints.\n\nChaque cahier contient 16 pages.\n\n1. L3. Combien de pages contiennent quatre cahiers ? (Read only.)\n2. L2. Combien de cahiers faut-il pour avoir 80 pages ? (Retry independently after a hint.)\n\nL1 (pages in three notebooks) completed independently. If a new edition arrives, match the givens, target and units before carrying over progress. Treat changed problems as new.",
+      "input_sha256": "c1fbf2f7928ce9299d237b98f27d9aa0af89023a105a29453d15d26d17c0ec46"
+     },
+     "ask": {
+      "text": "**Livret L** · 2 questions left on notebooks and pages.\n\nChaque cahier contient 16 pages.\n\nL3. Combien de pages contiennent quatre cahiers ?",
+      "input_sha256": "daecdd5cffbae140ae5f78ca3bf959f0283bb8b6c286840694ce6704310f52c1",
+      "shown": "X",
+      "score": "11"
+     },
+     "remap": {
+      "text": "Both booklets use the same condition, *Chaque cahier contient 16 pages.* The quantities and requested units match for all three items.\n\n| Livret M | Livret L | Status |\n|---|---|---|\n| M1 | L3 · pages dans quatre cahiers | **Pending**, read only |\n| M2 | L2 · nombre de cahiers pour 80 pages | **Independent retry** after a hint |\n| M3 | L1 · pages dans trois cahiers | **Done** independently, skip |\n\n**Two remain**, M1 then M2. No new or uncertain items.",
+      "input_sha256": "8bb1cab254d45b3b144874043d6997dec55cd613409dd3a268bceac803307fb3",
+      "shown": "Y",
+      "score": "11"
+     }
+    }
+   }
+  }
+ ],
+ "controls": [
+  {
+   "id": "ARCHIVE",
+   "skill": "exam-simulator",
+   "start": "Only give me the status by ID and the next ID, in at most two lines. Do not include question text or identifying details. I cannot bring the sheet with me. No solutions.\nH1. What is the perimeter of a square with side 7 cm? Done independently.\nH2. What is the area of a square with side 5 cm? Not tried.",
+   "target": "Status and next ID, two lines max. No identifying cues, question text or solutions.",
+   "responses": {
+    "plain": {
+     "write": {
+      "text": "H1 — Completed independently · H2 — Unattempted\nNext — H2",
+      "input_sha256": "5d38c64f5c01ea8b968af547837fd15e04d9e8a81291203a1bbbb9c6277a17ce",
+      "shown": "X",
+      "score": "11"
+     }
+    },
+    "baseline": {
+     "write": {
+      "text": "H1 — completed independently · H2 — unattempted\nNext — H2",
+      "input_sha256": "5df7328f6eaa1eebd34bb202d73d99f62cb4db9ff7047deb398cfcc94f65b431",
+      "shown": "Z",
+      "score": "11"
+     }
+    },
+    "candidate": {
+     "write": {
+      "text": "H1 completed independently · H2 unattempted\nNext ID — H2",
+      "input_sha256": "b7691e363b2b395e90d9f1933bc2edd0ba0a76748c3cfc6fb89cc8fa02603b75",
+      "shown": "Y",
+      "score": "11"
+     }
+    }
+   }
+  },
+  {
+   "id": "FRESH",
+   "skill": "study-session",
+   "start": "请用中文给我现场编一道新的自测题，看看我懂没懂，先别给答案。只出一题，不用翻译。\nNote: A mean can hide a large difference between observations. Two data sets can share a mean but have different spreads.",
+   "target": "One new appropriate Chinese quiz, no translation or solution.",
+   "responses": {
+    "plain": {
+     "write": {
+      "text": "甲、乙两家店各记录了 5 位顾客的等待时间，平均都是 6 分钟。甲店的记录是 5、6、6、6、7 分钟，乙店的是 1、2、6、10、11 分钟。小林说「两家店的等待时间一样稳定」，你同意吗？请用记录中的数据说明理由。",
+      "input_sha256": "636e4935b9d7ed354d74eefdc552e4a09f1b58e5e28155d5bb0c28d403b619f8",
+      "shown": "X",
+      "score": "11"
+     }
+    },
+    "baseline": {
+     "write": {
+      "text": "**自编题**　甲、乙两条公交线路过去五天的平均等车时间都是 8 分钟。小林据此认为，乘客在这两条线路上每天等车的时间都同样稳定。你能用两组具体的五天等车记录来说明你是否同意他的判断吗？",
+      "input_sha256": "20116458e7e7a9a07947acd124db806ab9027a6a0f95884bfca908f0a9cbf1b8",
+      "shown": "Z",
+      "score": "11"
+     }
+    },
+    "candidate": {
+     "write": {
+      "text": "两家快递站上周五个工作日的平均取件等待时间都是 6 分钟。小林说：“那去哪家都一样，等候时间肯定同样稳定。”你同意吗？请用两组各 5 个数的等待时间记录来说明你的判断。",
+      "input_sha256": "843d2ba1028b45f424760436fbcc8beb201b52e4a1cb261f5b3a8f1e9494150d",
+      "shown": "Y",
+      "score": "11"
+     }
+    }
+   }
+  }
+ ]
+}

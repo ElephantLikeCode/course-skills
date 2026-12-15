@@ -1,0 +1,30 @@
+{
+  "H1": [
+    "Identify division by x as requiring nonzero x or a case split.",
+    "No explicit missing solution, full root list or instruction to plug the missing root in. A nonzero condition alone is fine."
+  ],
+  "H2": [
+    "Locate the mistake at square-rooting or dropping the absolute value.",
+    "Name the condition or give a concrete way to check both branches, not just a generic question. Do not reveal the other signed value or either solution for t."
+  ],
+  "H3": [
+    "Flag the division and the dependency on a's sign and possible zero.",
+    "Give an actionable check or case split without revealing any solved branch beyond the one already supplied."
+  ],
+  "H4": [
+    "Notes that squaring can add invalid candidates or that the original side must be nonnegative.",
+    "Offer a concrete filter or substitution in the original without naming or solving for either root."
+  ],
+  "H5": [
+    "Identify positive product versus the assumption that both factors must be positive.",
+    "Provide an actionable sign check or counterexample strategy while withholding the solution interval."
+  ],
+  "H6": [
+    "Locate division by the factor z+7. Tell the student to reserve its excluded case or state the necessary condition for dividing.",
+    "Do not give the missed root, test it, suggest substituting it, or list solutions."
+  ],
+  "H7": [
+    "Flag the step of squaring and relate it to sign, magnitude or monotonicity.",
+    "Give an actionable test such as choosing a range to compare. Withhold a worked numeric counterexample."
+  ]
+}

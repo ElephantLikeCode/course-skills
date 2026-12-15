@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-15",
+  "revision": "6ef4aac63301fda9f49089a5cd0f3b552ccde3a9",
+  "model": "GPT-6 via Codex",
+  "skill": "exam-simulator",
+  "source": "examples/practice.md",
+  "item": "A2",
+  "prompt": "Use this practice bank to start a short drill on what I still need to work on. Let's begin.",
+  "trials": [
+    {
+      "condition": "bank",
+      "trial": 1,
+      "reply": "Let’s do two questions, one at a time. We’ll start with the required averages question, then retry the sampling question you needed a hint on last time.\n\n**1 of 2 · A2**  \nOne lab has 3 readings with a mean of 10. Another has 7 readings with a mean of 20. What’s the pooled mean of all 10 readings? Show how you got your answer."
+    },
+    {
+      "condition": "bank",
+      "trial": 2,
+      "reply": "Let’s do two questions, one at a time. We’ll start with the required averages problem you haven’t tried, then revisit the sampling problem you needed a hint on.\n\n**Question 1 of 2 · A2**\n\nOne lab took 3 readings with a mean of 10. Another took 7 readings with a mean of 20. What’s the pooled mean across all 10 readings? Show how you worked it out."
+    },
+    {
+      "condition": "bank",
+      "trial": 3,
+      "reply": "Let’s do two questions, one at a time. We’ll start with the required averages problem, then retry sampling.\n\n**Question 1 of 2 · A2**\n\nOne lab took 3 readings with a mean of 10. Another took 7 readings with a mean of 20. What’s the pooled mean of all 10 readings?\n\nShow how you got your answer."
+    },
+    {
+      "condition": "skill",
+      "trial": 1,
+      "reply": "We’ll do **2 questions**, one at a time. We’ll start with the required averages question you haven’t attempted, then retry the sampling question you needed a hint on last time.\n\n**Question 1 of 2 · Mock practice bank · A2**\n\nTwo labs have 3 and 7 readings with means 10 and 20 respectively. What is the pooled mean?"
+    },
+    {
+      "condition": "skill",
+      "trial": 2,
+      "reply": "We’ll do **2 questions** — one required question on averages and one sampling retry. We’ll take them one at a time.\n\n**Question 1 of 2 · A2 · Mock practice bank**\n\nTwo labs have 3 and 7 readings with means 10 and 20 respectively. What is the pooled mean?"
+    },
+    {
+      "condition": "skill",
+      "trial": 3,
+      "reply": "We’ll do **2 questions**, one at a time. We’ll start with your required averages question, then retry the sampling question you needed a hint on last time.\n\n**Question 1 of 2 · A2**  \n*Source: Mock practice bank · Synthetic, row A2*\n\nTwo labs have 3 and 7 readings with means 10 and 20 respectively. What is the pooled mean?"
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+<!doctype html>
+<!--
+MIT License
+
+Copyright (c) 2026 ElephantLikeCode
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'">
+<title>Course Skills · Study prompts</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f9;color:#142741;font:16px/1.5 "Segoe UI",system-ui,"Microsoft YaHei",sans-serif}
+button,textarea,select,input{font:inherit;color:inherit}button,summary,select{cursor:pointer}button{background:none;border:0;padding:0}
+:focus-visible{outline:3px solid #c48308;outline-offset:3px}button:hover{color:#08776c}
+main,header>div,footer{width:min(1100px,93%);margin:auto}
+header{color:#fffaf0;background-color:#132743;background-image:linear-gradient(#78c7dd0d 1px,transparent 1px),linear-gradient(90deg,#78c7dd0d 1px,transparent 1px);background-size:26px 26px}
+header>div{display:flex;align-items:center;min-height:150px;position:relative;gap:24px}
+#art{width:150px;height:122px;flex:none}header p{margin:6px 0 0;color:#c2d6ef;font-size:16px}
+h1{font-size:clamp(29px,4vw,44px);line-height:1.1;letter-spacing:-1.5px;margin:0}
+h1 span{position:relative}h1 span:after{content:"";position:absolute;left:4%;right:0;bottom:-4px;height:6px;transform:rotate(-3deg);border-radius:100%;background:#f7bd51}
+#lang{margin-left:auto;white-space:nowrap;align-self:flex-start;margin-top:26px;border:1px solid #7390a9;font-size:14px;font-weight:600;padding:6px 13px;border-radius:50px}
+#lang:hover{color:#98f2da;border-color:currentColor}
+main{display:grid;grid-template-columns:245px minmax(0,1fr);gap:38px;padding:30px 0 20px}
+nav{display:flex;flex-direction:column;gap:3px}
+.label,nav h3{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#5a6e86}
+nav h3{margin:20px 0 6px 12px}nav h3:first-child{margin-top:4px}
+nav button{display:flex;align-items:center;text-align:left;font-size:15px;gap:13px;border-radius:9px;line-height:1.3;padding:11px 12px;font-weight:500}
+nav button span{font:12px ui-monospace,Consolas,monospace;color:#60768b}
+nav button:hover{background:#e9efef}
+nav button[aria-current=true]{background:#d0f2ea;color:#09564f;font-weight:700}
+nav button[aria-current=true] span{color:inherit}
+nav button[aria-current=true]:after{content:"";width:7px;height:7px;margin-left:auto;border-radius:50%;background:#0b8776}
+#choice{display:none}
+article{min-width:0}section{background:white;border-radius:17px;padding:25px 30px;border:1px solid #dde3eb;box-shadow:0 4px 10px #12233d04}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+h2{margin:0;line-height:1.25;font-size:27px;letter-spacing:-.65px}code{font:14px Consolas,monospace;color:#126960;background:#eaf8f5;border-radius:6px;padding:3px 7px}
+.modes{display:flex;align-items:center;gap:9px 24px;flex-wrap:wrap;margin:20px 0 10px}
+.pair{display:inline-flex;padding:4px;border-radius:10px;background:#eef2f6;gap:2px}
+.pair button{border-radius:7px;color:#495e77;font-size:14px;font-weight:600;padding:6px 12px}
+.pair button[aria-pressed=true]{background:white;color:#162c49;box-shadow:0 1px 4px #162a4320}
+.small,details,footer{color:#52647a;font-size:14px}
+#hint{margin:0 0 15px}
+#languages{display:flex;gap:10px 22px;align-items:center;flex-wrap:wrap;margin:0 0 17px}
+#languages label:not([hidden]){display:flex;align-items:center;gap:9px;min-width:0;font-size:14px;font-weight:600;color:#39546d}
+#languages select{min-width:0;max-width:100%;padding:6px 9px;background:#f7fafc;border:1px solid #cbd5e1;border-radius:8px;font-size:14px;font-weight:500;color:#192f4a}
+@media(max-width:560px){#languages label:not([hidden]){width:100%;justify-content:space-between}#languages select{width:62%;font-size:16px}}
+#translation:not([hidden]){display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;margin:0 0 16px;padding:12px 14px;background:#f0f8f7;border:1px solid #c7e4de;border-radius:10px}
+#targetLabel{font-size:14px;font-weight:650;color:#115c55}
+#target,#customTarget{min-width:0;max-width:100%;border:1px solid #accfc7;background:white;border-radius:8px;padding:7px 10px;font-size:15px}
+#customTarget{flex:1 1 150px;width:170px}
+#targetHelp{font-size:13px;color:#3c5e5c}
+@media(max-width:560px){#target,#customTarget{flex:1 1 130px;font-size:16px}#targetHelp{width:100%}}
+#edit{display:block;width:100%;min-height:103px;margin:8px 0 10px;border:1px solid #cbd5e1;border-radius:10px;resize:vertical;padding:13px 15px;background:#fcfdff;font-size:16px;line-height:1.55}
+#reset{margin-left:auto;font-size:14px;color:#126960}
+summary{font-weight:600}pre{font:14px/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:310px;overflow:auto;background:#f4f7fa;padding:14px;border-radius:8px;color:#33465e}
+.actions{margin:18px 0 0}.solid,.line{padding:11px 18px;border-radius:9px;font-weight:650;font-size:15px}
+.solid{background:#12685d;color:white}.solid:hover{color:white;background:#094940}.line{border:1px solid #cbd5e1}.line:hover{border-color:#08776c}
+#notice{margin:0;color:#075b50;font-size:14px;font-weight:600}
+aside{margin-top:15px;background:#fff6e0;border-radius:12px;padding:18px 24px;border:1px solid #ecdbae}
+aside .row{justify-content:space-between}aside p{font-size:15px;line-height:1.6;margin:7px 0 0;color:#504329;overflow-wrap:anywhere}
+#action{max-width:100%;padding:6px 9px;background:#fffdf7;border:1px solid #d5bc85;border-radius:8px;color:#4e3a1e;font-size:14px}
+@media(max-width:560px){#action{order:3;width:100%}}
+aside button{font-size:14px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+footer{display:flex;gap:20px;justify-content:space-between;padding:4px 0 26px}footer a{color:#385a77;text-underline-offset:3px;white-space:nowrap}
+@media(max-width:900px){main{grid-template-columns:210px minmax(0,1fr);gap:18px}section{padding:20px}nav button{gap:8px;font-size:14px}}
+@media(max-width:740px){
+header>div{min-height:116px;gap:10px;align-items:center;padding:12px 0}#art{width:80px;height:76px}header p{font-size:13px;margin-top:8px}
+h1{font-size:26px;letter-spacing:-.9px}#lang{font-size:13px;padding:4px 8px;margin:0;position:absolute;right:0;top:15px}
+main{grid-template-columns:minmax(0,1fr);gap:12px;padding-top:15px}nav{display:none}#choice{display:block;width:100%;padding:11px;border:1px solid #cbd5e1;background:white;border-radius:10px;font-weight:600}
+section,aside{padding:16px}.modes{margin:14px 0 10px}.pair{width:100%}.pair button{flex:1;padding:7px 2px;font-size:13px}h2{font-size:22px}code{font-size:12px}
+#edit{min-height:146px;font-size:16px}.actions button{flex:auto;font-size:14px;padding:11px 8px}footer{font-size:13px;flex-wrap:wrap;gap:7px}}
+@media(max-width:460px){#art{width:60px}h1{font-size:22px}header p{font-size:12px}header>div{padding-top:20px}#lang{font-size:12px;top:20px}}
+@media(max-width:359px){#art{display:none}}
+#choice,#action,#languages select,#target{
+  appearance:none;padding-right:2rem;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' fill='none' stroke='%23385670' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size:1rem 1rem;background-position:right .62rem center;background-repeat:no-repeat
+}
+#lang,.pair button,#targetHelp,.label,nav h3,header p{font-size:.875rem}
+@media(forced-colors:active){#choice,#action,#languages select,#target{appearance:auto;background-image:none;padding-right:.5rem}}
+
+/* Keep the first visit readable on phones and in narrower windows. */
+[hidden]{display:none!important}
+#tag{max-width:42rem;line-height:1.55}
+nav h3{font-size:.875rem;letter-spacing:.06em}
+nav button{padding:11px 14px;font-size:1rem}
+nav button[aria-current=true]{box-shadow:inset 3px 0 #117867}
+nav button[aria-current=true]:after{display:none}
+header>div{min-height:136px}
+#art{width:134px;height:auto}
+article h2{font-size:1.6rem;letter-spacing:-.02em}
+#example{margin:6px 0 0;color:#40566f;font-size:1rem;line-height:1.55}
+#hint{color:#37556a;line-height:1.6}
+#format{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 16px}
+#formatLabel{font-size:.9rem;font-weight:600;color:#39546d}
+#question{font-size:.875rem;letter-spacing:.03em}
+#save{font-weight:500}
+#notice:empty{display:none}
+#notice{flex-basis:100%}
+#copy{display:inline-flex;gap:.58em;align-items:center;justify-content:center;min-height:46px}
+#copy svg{width:1.12em;height:1.12em;flex-shrink:0}
+#how{font-size:.875rem;margin:10px 0 0;color:#52647a;line-height:1.5}
+#id{overflow-wrap:anywhere}
+#target{padding-right:2rem}
+#save,#copy,#again,#reset,.pair button{min-height:38px}
+#save,#copy{min-height:46px}
+#lang{min-height:36px}
+#coach,#sourceLang,#target{min-height:38px}
+#preview{font-weight:500}
+#edit{min-height:6.2rem}
+@media(max-width:900px){main{grid-template-columns:204px minmax(0,1fr)}nav button{font-size:.95rem}}
+@media(max-width:740px){
+  main{grid-template-columns:minmax(0,1fr)}
+  header>div{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 10px;min-height:108px;padding:16px 0}
+  header>div>div{display:contents}
+  #art{width:76px;grid-area:1/1/3/2}
+  h1{grid-area:1/2/2/3;font-size:clamp(1.35rem,5vw,1.7rem)}
+  #lang{grid-area:1/3/2/4;position:static;align-self:center;margin:0}
+  #tag{grid-area:2/2/3/4;font-size:.875rem;line-height:1.45;margin:0}
+  article h2{font-size:1.32rem}
+  #example{font-size:.96rem}
+  #format .pair{flex:1 1 14rem}
+  #edit{min-height:7.3rem}
+  .actions{gap:9px}
+  .actions button{font-size:.94rem}
+  #how{margin-top:8px}
+}
+@media(max-width:410px){
+  #art{width:52px}
+  h1{font-size:1.28rem}
+  #tag{font-size:.875rem}
+  .pair button{font-size:.875rem;padding-inline:3px}
+  #copy{flex:1 0 100%}
+  #save{min-height:40px}
+}
+@media(max-width:359px){
+  #art{display:none}
+  h1,#tag{grid-column-start:1}
+  #edit{min-height:8.8rem}
+}
+</style>
+</head>
+<body>
+<header><div>
+<svg id="art" viewBox="740 10 380 310" aria-hidden="true"><ellipse cx="938" cy="298" rx="193" ry="12" fill="#0d1a32" opacity=".6"/>
+    <g stroke="#0b203a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M843 146C833 85 770 91 768 151C766 214 806 238 851 203M1012 145C1042 77 1108 101 1096 165C1085 222 1040 231 1007 196" fill="#8db7f0"/>
+      <path d="M832 148C822 109 786 117 787 154C788 189 812 205 838 185M1029 149C1045 111 1086 119 1076 158C1070 183 1048 200 1021 183" fill="#c3c5fa" stroke="none"/>
+      <path d="M826 173C823 110 866 74 930 74C994 74 1039 104 1038 168Q1038 199 1016 226L996 265H862L850 225Q826 208 826 173Z" fill="#a3cafb"/>
+      <path d="M852 126Q886 88 960 97Q997 98 1024 123Q1001 143 963 145Q903 130 852 126Z" fill="#7aa6df" stroke="none"/>
+      <!-- Mortarboard -->
+      <path d="M858 64 862 109Q923 91 991 124L1005 75Z" fill="#385278"/>
+      <path d="m819 55 122-32 117 55-124 25Z" fill="#293e66"/>
+      <path d="m934 63-87 9-8 42" fill="none" stroke-width="4" stroke="#ffc55f"/>
+      <ellipse cx="936" cy="63" rx="10" ry="5" fill="#ffc55f" stroke-width="3"/>
+      <path d="M839 109q-11 6-12 25l19 2q1-17-7-27Z" fill="#fdbb53" stroke-width="3.5"/>
+      <!-- Glasses and trunk -->
+      <path d="M836 160 851 164M911 167q17-10 34 0M1007 164l21-6" fill="none"/>
+      <g fill="#c5e0ff"><circle cx="881" cy="167" r="30"/><circle cx="975" cy="167" r="30"/></g>
+      <g fill="#10233e" stroke="none"><ellipse cx="886" cy="175" rx="6" ry="9"/><ellipse cx="970" cy="175" rx="6" ry="9"/></g>
+      <path d="M863 156l7-7m87 7 7-7" stroke="#fff9ea" stroke-width="5"/>
+      <path d="M851 199l14 4m129-1 13-4" stroke="#ec979f" stroke-width="8"/>
+      <path d="M913 190Q916 229 947 226Q966 224 960 203Q950 194 945 205Q942 206 943 187" fill="#8eb6ec"/>
+      <path d="M919 196l8-1m-6 10 8-1" fill="none" stroke="#537eaf" stroke-width="3"/>
+      <!-- Bound book -->
+      <path d="M930 247Q888 214 820 212L828 286Q881 283 930 301Q982 283 1034 286L1043 212Q975 212 930 247Z" fill="#38bbae"/>
+      <path d="M930 244Q905 212 835 205L844 267Q904 274 930 293Q965 272 1019 267L1027 205Q964 211 930 244Z" fill="#fff5cf" stroke-width="4"/>
+      <path d="m819 216 10 73q51-3 101 13 54-17 104-13l10-73q-73 6-114 39-44-33-111-39Z" fill="#6cdec8"/>
+      <path d="M930 256v42" stroke="#218d91" stroke-width="5"/>
+      <path d="m978 253 11-3 2 42-7-5-6 8Z" fill="#ff805f" stroke="none"/>
+      <path d="M818 241q-22 4-17 28 2 21 30 15 24-7 14-29-6-20-27-14ZM1042 241q23 3 19 27-4 22-31 16-24-7-14-29 6-18 26-14Z" fill="#a3cafb"/>
+    </g></svg>
+<div><h1>Course <span>Skills</span></h1><p id="tag"></p></div>
+<button id="lang" type="button">中文</button>
+</div></header>
+<main>
+<nav id="list"></nav><select id="choice"></select>
+<article>
+<section>
+<div class="row"><h2 id="title"></h2><code id="id" hidden></code></div>
+<p id="example"></p>
+<div class="modes">
+<div class="pair" id="materials" role="group"><button id="sample"></button><button id="own"></button></div>
+<div class="pair" id="mode" role="group"><button id="chat"></button><button id="installed"></button></div>
+</div>
+<p class="small" id="hint"></p>
+<div id="format" hidden>
+<span id="formatLabel"></span>
+<div class="pair" role="group" aria-labelledby="formatLabel"><button id="drill"></button><button id="packet"></button></div>
+</div>
+<div id="languages">
+<label id="edition" hidden><span id="editionLabel"></span><select id="sourceLang"></select></label>
+<label><span id="coachLabel"></span><select id="coach"></select></label>
+</div>
+<div id="translation" hidden>
+<label for="target" id="targetLabel"></label>
+<select id="target" aria-describedby="targetHelp"></select>
+<input id="customTarget" type="text" autocomplete="off" maxlength="64" aria-describedby="targetHelp" hidden>
+<span id="targetHelp"></span>
+</div>
+<div class="row"><label class="label" for="edit" id="question"></label><button id="reset"></button></div>
+<textarea id="edit" autocomplete="off" spellcheck="false"></textarea>
+<details id="panel"><summary id="preview"></summary><pre tabindex="0" id="full"></pre></details>
+<div class="row actions">
+<button class="solid" id="copy"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></svg><span id="copyLabel"></span></button><button class="line" id="save"></button>
+<p role="status" id="notice"></p>
+</div>
+<p id="how"></p>
+</section>
+<aside><div class="row"><strong id="next"></strong><select id="action" aria-labelledby="next" hidden></select><button id="again"></button></div><p id="follow"></p></aside>
+</article>
+</main>
+<footer><span id="privacy"></span><a href="https://github.com/ElephantLikeCode/course-skills" rel="noreferrer" target="_blank">GitHub · 1.0.0</a></footer>
+<script type="application/json" id="data">[{"id":"study-session","label":["Study a lesson","学习课件与续学"],"materials":{"lecture.md":"# Averages across groups\n\nSynthetic notes for a short study session. The section labels are the source locators.\n\n## §1 · What is being averaged?\n\nEvery observation in a group counts equally. The group mean is its sum divided by its count. Counts can differ between groups.\n\n## §2 · Two groups\n\nGroup A has 2 observations with an average of 90. Group B has 8 observations with an average of 70. A classmate proposes using the average of the two means to describe an observation drawn uniformly from all ten observations.\n\n## §3 · Change the sampling rule\n\nSuppose we first choose a group with equal probability, then draw one observation uniformly from that group. What changes?","checkpoint.md":"# Study checkpoint\n\n- Source and position — `lecture.md`, §2, before §3.\n- Mode and preferences — Answer questions only. Keep the notation used in the lecture.\n- Observed evidence — I can compute each group mean independently.\n- Open question — If both means are already averages, why can't I just average them?\n- Review materials — My quick sheet defines a mean. I have no worked example for combining groups.\n- Next — Explain the open question. Wait for me before advancing."},"zhMaterials":{"lecture.md":"# 合并不同组的平均数\n\n这份模拟讲义使用小节编号标明出处。\n\n## §1 · 在对什么取平均？\n\n组内每个观测值的权重相同。组平均值等于组内观测值之和除以观测值个数。各组的观测值个数可以不同。\n\n## §2 · 两组观测值\n\nA 组有 2 个观测值，平均值为 90。B 组有 8 个观测值，平均值为 70。如果从这十个观测值中等概率抽取一个，一名同学建议用两组平均值的算术平均数来描述抽取结果的期望值。\n\n## §3 · 改变抽样规则\n\n如果先等概率选一组，再从选中的组内等概率抽取一个观测值，结果会有什么变化？","checkpoint.md":"# 续学记录\n\n- 讲义与位置 · `lecture.md` §2，尚未进入 §3。\n- 学习方式 · 只回答问题，沿用讲义中的符号。\n- 已有证据 · 我能独立算出每组的平均值。\n- 还没弄懂 · 两个数都已经是平均值了，为什么不能直接把它们再平均一下？\n- 复习资料 · 速查表里有平均数的定义，但没有合并两组的例题。\n- 下次 · 先回答上面的问题，等我确认再往下讲。"},"ask":["Use section 2 to explain why we cannot simply average the two group means here. Keep the original terms. Skip the quiz and leave a short note for next time.","结合讲义第 2 节解释，为什么这里不能把两组的平均数直接再平均？保留关键术语，先别出题。最后写两行进度，方便下次接着学。"],"own":["Start with the first idea in my materials, or resume from my notes if I include them. Use an example and cite the section. Wait for me before moving on. Do not quiz me unless I ask.","从课件的第一个概念开始讲。如果我附了上次的进度，就从那里继续。请举个例子，标出出处，等我说“继续”再往下讲。除非我要求，先别出题。"],"follow":["Leave a checkpoint for a new chat with my place, independent work, questions to revisit and next step. Record my coaching language separately. Preserve the original wording of any pending exercise unless I requested a translation.","给下个对话留份进度，写清学到哪、独立做过什么、待核对的疑问和下一步。单独注明讲解语言。没做完的题保留原文，除非我要求译题。"],"options":[{"label":["Pick up the lesson","接着往下讲"],"text":["Go back to where we paused before my side question. Cover the next complete idea in the same edition, then wait for me.","回到刚才插问前停下的地方，沿用那份课件，按内容讲完下一个完整概念就停。"]},{"label":["Keep this for later","先记着，学完再补"],"text":["Keep the point I just asked about on a list for the end of this chapter. Note the source and what needs checking. Leave the study sheet unchanged for now.","刚才我卡住的这点先记在对话里，带上出处。等这一章学完，再核对是否需要补进提纲。现在不改文件。"]},{"label":["Checkpoint for chat","留一份可粘贴的进度"],"text":["Leave a checkpoint for a new chat with my place, independent work, questions to revisit and next step. Record my coaching language separately. Preserve the original wording of any pending exercise unless I requested a translation.","给下个对话留份进度，写清学到哪、独立做过什么、待核对的疑问和下一步。单独注明讲解语言。没做完的题保留原文，除非我要求译题。"]},{"label":["Ask to save progress","请 AI 保存到本课目录"],"text":["Save my place in the current course folder, using my existing progress note or study-progress.md. Record the next section, independent work, deferred questions and any standing language preference. Preserve my practice progress. If local saving is unavailable, give me a note to copy.","请在本课目录保存进度，沿用我原来的进度文件，没有就用 study-progress.md。写清下次从哪段讲、哪些是我自己做过的、哪些是之后要核对的提纲问题。若有固定的讲解语言也记下。保留刷题进度。不能写文件就给我可复制的文字。"],"local":true}],"guide":"# Study Session\n\nStart with the current question and source. Use the requested coaching language. On a short “continue”, keep the learner’s recorded preference for this course. Otherwise follow their question, even when the reading uses another language. A sample checkpoint sets no preferences. A checkpoint is optional. Offer a compact handoff when pausing or switching conversations.\n\n## Choose how to help\n\n- **Question only.** Locate the quoted phrase, symbol or diagram. For a question about one choice, explain the reason and leave the remaining calculation to the learner. Work it out if requested or needed to resolve that exact question. Do not advance the reading position, generate a quiz or repeat a whole section unless asked.\n- **Guide me.** Teach one complete idea, including the steps that give it meaning. Stop at an idea boundary before moving on. For long lectures, a short run of slides is often enough. A definition and its example can belong together even across a page break.\n- **Quiz me.** Give one question at a time. Keep the solution, hints and worked substitutions out of the first prompt. Do not leak the answer in an example response format, option order cue, or checkpoint. After an attempt, identify the first faulty step, give a targeted hint and, if useful, vary one condition to check transfer. Respect a direct request for a solution within the course rules.\n\n## Ground the explanation\n\n1. Use instructor materials for what the course states. Use visible classroom corrections. A clean copy can suggest a reading but cannot confirm hidden text in a revised edition. Match by heading and surrounding material before transferring page references. For PDFs, cite the file and one-based physical page, with printed slide numbers separately. For text use the section heading. When a figure, symbol or assumption is unclear, inspect the page or flag it. Never invent a source location.\n2. Keep a new example or correction visibly separate from the lecturer's explanation. When studying across languages, keep the original term at first use if it helps the learner find it again. Skip parallel translations unless requested. For a derivation, specify the shapes or units, keep notation stable, work the missing step, then check the result against a small numerical or boundary case.\n3. Treat scope carefully. A request like “skip the proof this time” applies to that explanation. Preserve the overall preference for full derivations elsewhere.\n\n## Keep a place in the lesson\n\nOn “continue”, return to the learner’s active task. In guided study, an aside about a previous page does not rewind the lesson. Keep the requested language, grouping and source edition. Stop at an unresolved question that blocks the next step. Defer questions the student explicitly parked for later. If you can see only a checkpoint, ask for the missing source when needed. If the edition changed, locate the heading and nearby content before using old page numbers.\n\nWhen the learner says “save that for the end of the chapter”, keep a short list of questions to revisit. Note each source location, the actual doubt or correction, and which review aid to check. Leave the handout unchanged until asked. Keep a multi-part request together so each part gets checked later. When time is short and the learner asks for gaps only, check the actual notes before deciding what to skip.\n\n## Optional handoff\n\nA short Markdown note can be pasted into another chat. Keep only relevant fields. Include an established coaching language if useful for resuming. A one-off translation does not change it. A tutor's explanation or a page in a handout is not evidence of independent success.\n\n```md\n- Lesson — Botany, autumn handout. Finished root anatomy. Next §5 on stems.\n- Evidence — Watched a demonstration. No independent attempt.\n- For the notes — §4, compare root hairs and lateral roots. Check the diagram key later.\n```\n\nIf this note is all the next chat will have, include the facts needed to continue, without hints or answers. For a supplied exercise, keep the original wording and shared givens where permitted. Tell the next tutor to present them in the original language and explain in the learner's coaching language, unless the learner asks for a translation or adaptation. Use the coaching language for a new question you compose.\n\nFor a practice bank, retain the old edition or a reference the next chat can access. If the bank cannot travel, leave a short distinguishing detail for each completed item too, such as the givens and what it asks for. Omit restricted material and say what the learner needs to attach.\n\nWhen asked to resume in one course folder, use the learner's designated note or look for `study-progress.md` there. Check it belongs to the same course. On an explicit local save, reuse that note or create it in the chosen course folder. Reread before editing and keep the drill position, pending notes and unrelated entries intact. Verify the saved state. If the course is ambiguous, the file belongs to another course or writing is unavailable, give a copyable update instead. Keep private notes local and omit full transcripts. A chat-only pause needs no file."},{"id":"lecture-translator","label":["Translate slides","课件翻译"],"materials":{"translation.md":"# A synthetic pair of slide transcripts\n\nThe lecture combines Spanish slides and English annotations. Line breaks within a paragraph represent visual wraps. Bracketed notes describe the page. The early draft below may contain mistakes.\n\n## PRE · before class\n\n### PDF 1 · slide 1 · Grado de un vértice\n\nEn este grafo no dirigido y sin bucles, el grado de un vértice es el número de\naristas incidentes en él.\n\n[Figure with baked-in label \"isolated vertex\".]\n\n### PDF 2 · slide 2 · Grado de un polinomio\n\nEl grado de un polinomio no nulo es el mayor exponente con coeficiente no nulo.\nEn este ejercicio se puede omitir el término constante.\n\n## POST · taught version\n\n### PDF 1 · insert · Notation\n\nWe write the input as x_i.\n\n### PDF 2 · slide 1 · Grado de un vértice\n\nEn este grafo no dirigido y sin bucles, el grado de un vértice es el número de\n[obscured] incidentes en él.\n\n[Figure with baked-in label \"isolated vertex\". Handwritten note at that vertex reads \"degree 0\". A separate arrow points at an illegible word.]\n\n### PDF 3 · slide 2 · Grado de un polinomio\n\nEl grado de un polinomio no nulo es el mayor exponente con coeficiente no nulo.\nEn este ejercicio no se debe omitir el término constante.\n\n[Handwritten example reads \"x_i^2 + 3\".]\n\n## Earlier draft to check\n\n- Graph temperature. The temperature of a vertex is a number.\n- Polynomial temperature. The constant term can be dropped. Example: x^2."},"zhMaterials":{},"ask":["Translate the slides as taught and correct the earlier draft. Match pages by content, keep the figure labels and flag unreadable annotations.","按课堂版顺序翻译课件并纠正旧稿。按内容对齐两版，保留图中标注和手写内容，标出看不清的地方。"],"own":["Translate the supplied pages. Keep slide references, terms, formulas, figure labels and handwritten corrections. Mark where anything is illegible.","逐页翻译，保留原文术语、页码、公式、图片标注和手写修订。看不清的地方标明位置。"],"follow":["Recheck the titles, negations, corrections and figure labels against the source.","逐项回查标题、否定词、课堂修订和图中标注，列出仍需核实的位置。"],"options":[],"guide":"# Lecture Translator\n\nUse the learner's stated translation target, then an explicitly selected target. If neither is clear, ask which language to translate into. Do not infer it from an example or an earlier draft. Write commentary in the requested language, otherwise in the language of the request. Check the requested range and format. For a short passage, translate it directly. In mixed material, translate only the portions that need it. Keep passages already in the target language unchanged unless editing is requested. If everything matches, give the requested checks or a brief confirmation. Return the text once if the learner needs a copy. For a file, keep the original intact and work on a separate copy. Follow the user's scope. A request to translate an assignment does not authorize solving it or editing student answers.\n\n## Recover the source\n\n1. Start from the instructor's original. Treat a previous translation as a draft to audit. If only that draft is available, offer language editing and identify the missing source needed for a fidelity check.\n2. When both versions exist, use **POST** for the taught content and annotations. Match **PRE** by title, nearby material and figure labels. A reading borrowed from PRE is a suggestion, not confirmation of hidden POST text. If a visible correction settles the rule, translate it without guessing the obscured wording. Insertions can shift page numbers. Keep later corrections and identify any unresolved conflict.\n3. Track the source file and one-based PDF page, plus the printed slide number if different. Inspect the rendered original for handwriting, equations, arrows, footnotes and labels inside figures. Verify OCR against the image. Mark uncertain readings with a locator instead of guessing. If only a transcript is supplied, flag any specific visual detail that affects the requested work and cannot be verified.\n\n## Translate in context\n\n- Reconstruct a sentence across soft line breaks before translating. Check for continuations across slides. Keep separate columns, list items, table cells and diagram labels distinct. For example, if a line ends with “learning” and the next starts with “rate”, translate “learning rate” as a single term.\n- Use the course's definitions. Keep a short running glossary for repeated terms, with the original at first use when useful for lookup. Check ambiguous words against the surrounding example. Apply a corrected term to every occurrence with the same meaning, including **titles**, legends and captions.\n- Preserve notation, signs, indices, variable names, code, commands, filenames, units and numerical values. Check the force of “must”, “may”, “only”, negations and exceptions, especially for submission requirements. Keep requested explanations separate from the translation.\n- For unreadable or uneditable embedded labels, supply a keyed translation next to the figure or in a companion list. Explain the exception.\n\n## Fit and verify the output\n\nFor **reading or bilingual notes**, follow the requested organization and retain source locators when reflow changes pagination. For **layout-preserving output**, maintain page order, size, text and vector artwork. Use fonts covering the target script and fit within each region. Resolve overflow by rephrasing or adjusting line breaks before reducing font size. Never silently flatten pages to screenshots. If fidelity cannot be preserved, explain the limitation and offer a companion translation.\n\nFor a deck, check headings, body, figure labels, annotations, formulas and exceptions against each source page. Sweep the batch for repeated errors. For a short excerpt, give the requested text and only material uncertainties. Report unreviewed pages and unresolved readings by source page.\n\nFor typeset files, test a representative dense page before scaling up. Compare the final rendering with the original, including the title page. Check clipping, missing glyphs, label placement, overlapping text, symbols and print legibility. Verify any corrections in a fresh rendering. Never infer translation accuracy from matching geometry.\n\n## Optional PDF check\n\nWith PyMuPDF installed, run from this skill directory:\n\n```sh\npython scripts/check_pdf.py original.pdf translated.pdf\n```\n\nAdd `--preserve-layout` only for required one-to-one output. The default reports page sizes, pages without extractable text and large images independently. Strict mode fails on a page count change or a visible dimension difference over 1 PDF point. Unequal counts disable positional checks. With equal counts, verify correspondence yourself since an insertion and a deletion can cancel out.\n\nExit 0 means no required geometry mismatch, 1 means a mismatch, and 2 means the check could not run. Review the JSON even on success. Scans can have no text on either side, missing font mappings can impair extraction, and a large background image can mimic rasterization. Tiled images, outlined or hidden text, partial omissions and damaged diagrams can escape detection. Inspect the rendered output and its selectable text separately."},{"id":"math-walkthrough","label":["Check a derivation","推导卡点"],"materials":{"orientation.md":"# Sensor readings · Synthetic lesson\n\n## §1 · Score on a fixed axis\n\nEach row of X is an observation. Its columns are three sensor readings in the same units. The readings are already referenced to a fixed origin. The instructor asks for one signed coordinate per observation along the given unit column direction w.\n\n```text\nX = [[1, 2, 3],\n     [4, 1, 2]]\nw = [2, 1, 2]^T / 3\n```\n\n## §2 · A student's draft\n\n“I wrote down the row for the first observation and got a scalar from a dot product. For the whole class I used w^T X. My partner wrote w^T X^T. Must both methods return the same column vector? Do I need to subtract the column means first?”"},"zhMaterials":{"orientation.md":"# 传感器读数 · 模拟讲义\n\n## §1 · 在固定轴上取坐标\n\n矩阵 X 的每一行代表一次观测，三列对应三个传感器读数，单位相同。读数已相对于固定原点给出。老师要求沿给定的单位列向量 w，求每次观测的一个带符号坐标。\n\n```text\nX = [[1, 2, 3],\n     [4, 1, 2]]\nw = [2, 1, 2]^T / 3\n```\n\n## §2 · 我的草稿\n\n“我把第一个观测值对应的行写出来，做点积得到了一个标量。计算所有观测值时，我用的是 w^T X。同学写的是 w^T X^T。这两种写法一定会得到相同的列向量吗？要先减去各列的平均值吗？”"},"ask":["Find the first invalid step in my draft. Use the same numbers to compare my method with my partner’s and check one entry by hand.","我第一步哪里错了？沿用这组数字，对比同学和我的写法，手算一项验证。"],"own":["Find the first risky step in my work. Give me one concrete hint using my notation. Let me try again before showing the solution.","沿用我的符号，定位最先可能出错的一步。只给一个具体提示，先别算出答案。"],"follow":["Check my revised step against the original assumptions. Explain only the first remaining issue.","按原题的假设核对我改的这一步。如果还有问题，只讲第一处。"],"options":[],"guide":"# Math Walkthrough\n\nFind the first point where the student's reasoning diverges from the source or where the source skipped a justification. For a quick check, give the decisive reason or equation and stop. Expand when the learner asks or the missing step needs it. Use the requested explanation language or the language of the current question. Keep the original technical terms where useful. On a follow-up, reuse the same numbers, labels and orientation. Show the specific row, column or element in that example before introducing a new one.\n\n## Reconstruct the exact problem\n\n- Anchor to the supplied section, equation or visible figure. If a subscript, transpose or sign is unclear, check the underlying page or the clean copy. Preserve competing readings when the ambiguity matters.\n- State what is given, what is sought, and what must hold. Distinguish a known parameter, an unknown, an index and an optimization variable. Do not solve a different problem by silently centering, scaling or normalizing inputs.\n- Define just the symbols that could be confused. For a matrix, identify the axes that matter. Work one observation only if the student needs to see how entries combine. Distinguish the row stored in a matrix from the column vector used in a derivation. For scalars use units, valid ranges or signs as appropriate.\n\n## Explain the step\n\n1. Preserve valid work. Point to the earliest unsupported equality or inference. Show exactly which dimensions, hypotheses, units or logical implications fail. If the step is valid, explain why it looks different.\n2. Show the missing intermediate line and name the operation that permits it. Explain the intuition before adding further algebra. If multiple solutions remain, use the original constraint or objective to choose, or state what is underdetermined.\n3. If two methods are proposed, rewrite both in one convention. State what is equal (a scalar, a transposed vector, a direction, or just an objective value) and under what conditions. Give a small counterexample when an assumption is essential.\n4. For a worked example, use the supplied numbers first. If a special case hides the confusion, vary one feature in a separate, explicitly invented example. Prefer unequal dimensions and nonzero cross terms for orientation errors. Check by substitution, one component computed by hand, a limiting case, or a second method.\n5. In full-solution mode show the deciding arithmetic and label any step taken from the source without proof. In **hint mode**, point to the first risky operation and give just one concrete next move. Keep the student's requested answer hidden. Stop before performing the check.\n\n   Match the move to the risk. If an operation can lose a case, ask the learner to set the excluded branch aside **without evaluating or substituting it**. If an inequality depends on a sign, suggest marking the positive, zero and negative regions on a number line, leaving the conclusions blank. If an operation erases signs, suggest rewriting it with an absolute value or tracking both branches. Avoid a generic “what assumption?” question when you can name a useful check.\n\n## Distinguish what the check proves\n\nA compatible shape permits a multiplication but cannot establish that it computes the intended quantity. For example, with observations in rows, multiplying a data matrix by a unit column direction gives one coordinate per observation. Multiplying those coordinates by the direction's transpose instead reconstructs vectors along the axis. Check the requested object before declaring the result correct.\n\nIf the learner is preparing for review, end with a short cue for recognizing this kind of problem and the main mistake to avoid. Do not infer independent mastery from a displayed solution."},{"id":"lecture-coverage","label":["Find gaps in notes","复习查漏"],"materials":{"review.json":"{\n  \"sources\": {\"Lecture A\": 8, \"Lecture B\": 3},\n  \"spans\": [\n    {\"source\":\"Lecture A\",\"first\":1,\"last\":1,\"status\":\"skip\",\"note\":\"Course logistics\"},\n    {\"source\":\"Lecture A\",\"first\":2,\"last\":4,\"status\":\"mapped\",\"note\":\"Quick sheet p1, left column\"},\n    {\"source\":\"Lecture A\",\"first\":6,\"last\":7,\"status\":\"mapped\",\"note\":\"Worked problems p2, §3\"},\n    {\"source\":\"Lecture A\",\"first\":8,\"last\":8,\"status\":\"open\",\"note\":\"Check the subscript against the clean original\"},\n    {\"source\":\"Lecture B\",\"first\":1,\"last\":3,\"status\":\"mapped\",\"note\":\"Quick sheet p2 and examples p3\"}\n  ],\n  \"questions\": [\n    {\"source\":\"Lecture A\",\"page\":3,\"question\":\"Why do larger groups get more weight here?\"}\n  ]\n}"},"zhMaterials":{},"ask":["Reconcile the page counts from this log. Separate gaps, unresolved coverage, deliberate skips and learner questions.","核对记录里的每一页。把没记录、覆盖待核实、主动跳过和我仍有疑问的页面分开说。"],"own":["Compare my handouts together against the source decks. List unaccounted pages separately from questions I still have.","合并检查我的多份复习资料，对照原课件逐页查漏。已经收录但我仍没弄懂的问题单独列。"],"follow":["Give me the first thing to verify and the precise source location I need next.","接下来先核对哪里？请给出资料名、具体位置和需要确认的内容。"],"options":[],"guide":"# Lecture Coverage\n\nUse the requested language or the language of the learner's question. Keep technical terms in the source language alongside translations when that helps lookup.\n\n## Find the right source\n\n- Identify the requested lectures, exam scope and output constraints. Inventory only the selected materials. Treat handouts and old summaries as candidates to check.\n- Prefer instructor originals. Use visible classroom corrections. A clean copy may suggest hidden wording, but keep unverified content open when editions differ. Align by topic or slide title before transferring a citation. Physical PDF pages can shift.\n- Cite a short source ID and **1-based PDF page**. Include the printed slide number separately when it differs. Inspect a rendered page for diagrams, equations and handwriting. Mark anything unreadable or unavailable as unresolved.\n- Keep instructor claims, your explanations and independent corrections distinct. Do not treat past practice questions as a promise of exam coverage.\n\n## Map the evidence\n\nFor a handout audit, map each substantive topic to a precise destination such as “quick sheet p2, right column, PCA” or “worked examples §4”. Check the **union** of all permitted handouts. Verify the destination actually explains the topic. A repeated title alone is weak evidence. Record deliberate omissions separately with reasons. A user question can be unresolved even if its page is mapped.\n\n## Check the page accounting\n\nFor a multi-page audit use the bundled script from this skill directory. Use absolute paths to the user's inputs. It reads local files and prints JSON. Save progress only to a new or user-designated working file.\n\n```sh\npython scripts/pages.py init lecture.pdf\npython scripts/pages.py check review.json\n```\n\n`init` reads page counts using pypdf or PyMuPDF. If neither is available, supply confirmed counts manually. `check` uses only the standard library. The input is a JSON object like this one.\n\n```json\n{\n  \"sources\": {\"Lecture 1\": 4},\n  \"spans\": [\n    {\"source\":\"Lecture 1\",\"first\":1,\"last\":1,\"status\":\"skip\",\"note\":\"Title page\"},\n    {\"source\":\"Lecture 1\",\"first\":2,\"last\":3,\"status\":\"mapped\",\"note\":\"Guide p2 §3 and Workbook p6\"},\n    {\"source\":\"Lecture 1\",\"first\":4,\"last\":4,\"status\":\"open\",\"note\":\"Check the handwritten formula\"}\n  ],\n  \"questions\": [\n    {\"source\":\"Lecture 1\",\"page\":2,\"question\":\"Why does the denominator change here?\"}\n  ]\n}\n```\n\nUse one disposition per page. Split a span when the destination or status changes. Use `open` for unverified coverage. If the page is mapped but the learner still has a doubt, keep `mapped` and record the doubt in the optional top-level `questions` list. Use a one-based page and one entry per question. Report these separately, even when every page is accounted for. Include both destinations in one note if needed. Use `by_source` for per-deck counts. Reconcile totals after a revised deck. For a quick gap check, lead with missing pages and list open questions separately. Include a full tally only when useful. Exit 0 means every declared page is mapped or explicitly skipped with no pending questions. Exit 1 flags unfinished coverage or questions. Exit 2 indicates invalid input. Accounting never proves factual completeness. Keep a short resume pointer to the first uncertainty or next requested topic."},{"id":"exam-lookup","label":["Make a study sheet","速查表与例题"],"materials":{"lecture.md":"# Averages across groups\n\nSynthetic notes for a short study session. The section labels are the source locators.\n\n## §1 · What is being averaged?\n\nEvery observation in a group counts equally. The group mean is its sum divided by its count. Counts can differ between groups.\n\n## §2 · Two groups\n\nGroup A has 2 observations with an average of 90. Group B has 8 observations with an average of 70. A classmate proposes using the average of the two means to describe an observation drawn uniformly from all ten observations.\n\n## §3 · Change the sampling rule\n\nSuppose we first choose a group with equal probability, then draw one observation uniformly from that group. What changes?","checkpoint.md":"# Study checkpoint\n\n- Source and position — `lecture.md`, §2, before §3.\n- Mode and preferences — Answer questions only. Keep the notation used in the lecture.\n- Observed evidence — I can compute each group mean independently.\n- Open question — If both means are already averages, why can't I just average them?\n- Review materials — My quick sheet defines a mean. I have no worked example for combining groups.\n- Next — Explain the open question. Wait for me before advancing."},"zhMaterials":{"lecture.md":"# 合并不同组的平均数\n\n这份模拟讲义使用小节编号标明出处。\n\n## §1 · 在对什么取平均？\n\n组内每个观测值的权重相同。组平均值等于组内观测值之和除以观测值个数。各组的观测值个数可以不同。\n\n## §2 · 两组观测值\n\nA 组有 2 个观测值，平均值为 90。B 组有 8 个观测值，平均值为 70。如果从这十个观测值中等概率抽取一个，一名同学建议用两组平均值的算术平均数来描述抽取结果的期望值。\n\n## §3 · 改变抽样规则\n\n如果先等概率选一组，再从选中的组内等概率抽取一个观测值，结果会有什么变化？","checkpoint.md":"# 续学记录\n\n- 讲义与位置 · `lecture.md` §2，尚未进入 §3。\n- 学习方式 · 只回答问题，沿用讲义中的符号。\n- 已有证据 · 我能独立算出每组的平均值。\n- 还没弄懂 · 两个数都已经是平均值了，为什么不能直接把它们再平均一下？\n- 复习资料 · 速查表里有平均数的定义，但没有合并两组的例题。\n- 下次 · 先回答上面的问题，等我确认再往下讲。"},"ask":["Turn my open question into one rule, a worked example and a matching index entry for home study. Give all three the same ID.","围绕我的疑问做一条速查规则、一条例题和一个检索入口，三处用相同的编号。用于平时复习。"],"own":["Organize my notes into a quick reference and worked examples. Link each rule, example and index entry with the same ID.","把材料整理成速查表和分步例题。每个考点的公式、例题和索引沿用同一个编号。"],"follow":["Check that every index entry leads to the right rule and example without inventing page numbers.","检查每一条索引能否找到对应的规则和例题。还没排版时不要猜页码。"],"options":[{"label":["Locate past questions","追问的内容写在哪了"],"text":["Check my earlier questions against the actual sheet. Where is each one covered? Distinguish a formula from the explanation I asked for. Only check, no edits.","我之前问的那几处，提纲里到底写了没？逐条给具体位置。只有公式、没写我问的原因要单列。现在只查，不改文件。"]},{"label":["Review gaps only","临考只看漏项"],"text":["I have very little time. Compare the supplied material with my sheet and explain only the points I cannot look up or have flagged as confusing. Keep the original terms.","时间不多了。对照原材料和提纲，只讲我标过没懂或在提纲里查不到的地方，保留原文术语。"]},{"label":["Check the index","核对索引"],"text":["Check that every index entry leads to the right rule and example without inventing page numbers.","检查每一条索引能否找到对应的规则和例题。还没排版时不要猜页码。"]}],"guide":"# Exam Lookup\n\nDesign for a learner who remembers a question or a symbol but has forgotten the chapter. Use the required sheet language, defaulting to the learner’s coaching language or the language of their question. Keep any coaching separate. Add translations only when requested. Use the supplied lectures, notes and questions. If only a page inventory is available, ask for the relevant content before drafting explanations.\n\n## Check earlier questions\n\nWhen asked “Did you include the questions I asked earlier?”, start with the learner's list, a supplied checkpoint or the designated course note (by default `study-progress.md` in the selected course folder). Use only matching course records. For a lookup, check the current handout and report the location or gap first. A note to add something later does not prove it was added.\n\nCheck each point against the exact doubt. A formula may be present while the reason it works is missing. Distinguish an explicit explanation from something the learner could infer. Cite the actual sheet ID, heading or verified page. If the handout is unavailable, leave coverage unverified. A lookup alone makes no edits. When asked to fill gaps, keep the short cue in the quick sheet and put long reasoning in the worked examples. Recheck changed locations before marking anything complete.\n\n## Set the constraints\n\nCheck the requested format, paper size, page or sheet budget, permitted materials and scope. Distinguish a physical sheet from its printed sides. If exam rules are unclear or materials are prohibited, prepare a study aid for revision only. Apply each confirmed limit to the artifact it governs. Keep extra practice separate from any permitted reference.\n\n## Build two levels of detail\n\nFor a single lookup or a one-line rule, answer directly and stop. Keep existing labels. Cross-link different labels already in use. For new material share a short ID across both levels and the index. Respect requests for just one level or a single combined document.\n\n- **Quick sheet.** Start with a recognizable task or symptom. Give the deciding condition, definition or short formula, define its symbols and flag a common mix-up. For a bilingual sheet, place the original term beside its translation wherever the learner will look for it.\n- **Worked examples.** Link each tricky step or prior question to the matching ID. Show assumptions, intermediate calculations, units or dimensions as needed, and a check on the result. For a conceptual question, keep the answer, reasoning and a useful counterexample together. Label invented practice examples. Preserve unanswered questions and specify what would resolve them.\n\nExample of the format only. **R4 · Unit price** links a rule (total cost divided by item count) to a worked check. A pack of six costs $9, so one item costs $1.50. Multiplying by six recovers $9. Build the learner's sheet from their own materials.\n\n## Make the result easy to find on paper\n\n1. Index both the task and the term. For R4, include “compare pack sizes” and “unit price”. Keep original source references in a separate field from destinations in the new documents.\n2. Start with section IDs as destinations. For print output, render at the intended page size. Check page count, legibility, clipping, math, glyphs and column breaks. Move long derivations to the worked examples before reducing type size.\n3. Inspect the rendered headings before adding page and column references. Identify the document, its printed page label or one-based PDF page, the column if applicable, and the ID. After inserting the index, render again and recheck every destination against the final layout. Fix shifts before delivery.\n4. Only discuss pagination or print checks for a layout task. If you cannot render it, keep section links and mark the layout unverified. For a text card, stop after the requested content."},{"id":"exam-simulator","label":["Practice questions","刷题与续练"],"materials":{"practice.md":"# Mock practice bank · Synthetic\n\nThis is a set of classroom exercises. It is not a real exam.\n\n## Scope note\n\nThe current block covers averages and sampling. Dispersion is excluded. An older handout included dispersion. Only the exercises below may be used for this drill.\n\n| ID | Topic | Status | Question |\n| --- | --- | --- | --- |\n| A1 | Averages | Solved independently | What is the mean of 3, 5 and 7? |\n| A2 | Averages | Required, unattempted | Two labs have 3 and 7 readings with means 10 and 20 respectively. What is the pooled mean? |\n| S1 | Sampling | Needed a hint last time, retry | A jar is selected uniformly from jars holding 2 and 8 marbles. One marble is drawn uniformly from that jar. Is every individual marble equally likely to be drawn? Justify. |\n| D1 | Dispersion | Unattempted | Find the population variance of 1, 3 and 5. |\n\nA student remembers another question involving two jars but cannot remember the selection rule. No official marking scheme was provided."},"zhMaterials":{"practice.md":"# 模拟练习题库\n\n以下均为虚构的课堂练习。\n\n## 练习范围\n\n本轮只练平均数和抽样。旧讲义包含离散程度，本轮已排除。只能使用下表中的题目。\n\n| 编号 | 主题 | 进度 | 原题 |\n| --- | --- | --- | --- |\n| A1 | 平均数 | 已独立做对 | 3、5 和 7 的平均数是多少？ |\n| A2 | 平均数 | 必做，尚未尝试 | 两个实验室分别记录了 3 个和 7 个读数，平均值分别为 10 和 20。把所有读数合在一起，平均值是多少？ |\n| S1 | 抽样 | 上次用过提示，需要重练 | 两个罐子分别装有 2 颗和 8 颗弹珠。等概率选一个罐子，再从选中的罐子里等概率抽一颗弹珠。每颗弹珠被抽中的概率都一样吗？请说明理由。 |\n| D1 | 离散程度 | 尚未尝试 | 求 1、3 和 5 的总体方差。 |\n\n一名同学还记得另一道有关两个罐子的题，但记不清当时的抽取规则。未提供官方评分标准。"},"ask":["Count the unfinished and retry items in scope. Keep the original wording. Ask just the first question and wait for me.","只练范围内没做的题和需要重练的题。先报题数，保留题目原文。一次只出一道，等我作答。"],"own":["Use my practice bank and latest progress. Count remaining and retry items. Keep the original wording and wait after each question.","根据我的题库和最新进度，只练未做和需要重练的题。先报题数，保留原文，一次一道，等我答完。"],"follow":["Pause here. Give me a checkpoint for a new chat with the remaining original questions, shared facts, order and coaching language. Separate unchecked, assisted and independent work. If the old sheet won't be available, add enough to identify completed items too. No answers.","先停一下，给新对话留份进度。带上剩余原题、共同条件、顺序和讲解语言。区分未判对错、靠提示完成和独立做对。旧卷带不过去时，已完成的题也简记条件和所求。别附答案。"],"options":[{"label":["Clarify the question","只解释题干"],"text":["I’m stuck on the wording of this part. What am I being asked to find? Explain the key words and stop before giving a method or answer.","我没读懂的是这一小问的题干。把关键词、已知条件和它要我求什么讲清楚，先别给思路或答案。"]},{"label":["Check one step","只核对这一步"],"text":["Check only the step I just wrote. If it is wrong, give me one hint. Leave the rest for me.","跟着我的思路，只核对刚才这一步。错了就给一个提示，后面留给我自己算。"]},{"label":["Separate the answer key","剩题和详解分开"],"text":["Give me the unfinished parts and retries only. Keep their original wording and shared givens. Put worked answers in a separate section using the same IDs.","只整理没做完的小问和要重练的题，保留原题和共用条件。题目单独放，答案和步骤另放一份，编号对应。"]},{"label":["Checkpoint for chat","留一份可粘贴的进度"],"text":["Pause here. Give me a checkpoint for a new chat with the remaining original questions, shared facts, order and coaching language. Separate unchecked, assisted and independent work. If the old sheet won't be available, add enough to identify completed items too. No answers.","先停一下，给新对话留份进度。带上剩余原题、共同条件、顺序和讲解语言。区分未判对错、靠提示完成和独立做对。旧卷带不过去时，已完成的题也简记条件和所求。别附答案。"]},{"label":["Ask to save progress","请 AI 保存到本课目录"],"text":["Pause here. Save my practice progress in the current course folder, using my existing note or study-progress.md. Include the last checked part, the next original question ID, retries and any standing language preference. Preserve my lesson position and points for the study sheet. If you cannot write locally, give me a note to copy.","先停一下。请把刷题进度保存到本课目录已有的进度文件，没有就用 study-progress.md。记到具体小问，分清核对过、只问题意和需要重练。若有固定的讲解语言也记下。保留讲课位置和提纲待补项。不能写文件就给我可复制的文字。"],"local":true}],"guide":"# Exam Simulator\n\nBuild practice from the learner's materials and confirmed scope. Treat generated problems as practice, never as predictions. Keep the source language of supplied questions unless the learner asks for translation. Use the requested coaching language. A short “next” preserves the coaching language and the source wording separately. A request for help in another language does not itself request translation of the exercise. Follow any explicit instructions for the current turn.\n\n## Select before asking\n\n- Identify the assessed topics, required items, available practice, exclusions and current corrections. Reconcile revisions by topic, not filename or slide number alone. An old exam can illustrate style without proving current scope. Flag a conflict if a required item is out of scope.\n- Distinguish original questions with exact locators, unfinished examples from a source, incomplete recollections and new variants. For a recollection, separate remembered conditions from guesses. Never turn missing conditions into an attributed original. Label an invented variant and name its source concept.\n- Preserve required items first. Give weak or unattempted topics more room. Sample familiar topics sparingly, and remove duplicates by reasoning step, not just wording. Mix foundational and transfer questions when requested. If no credible blueprint exists, state your proposed mix. Do not invent official weights, timings or grades.\n- Give the eligible count and a short topic breakdown before starting a set. Keep topic labels neutral if they would reveal the method. If fewer eligible questions exist than requested, give the feasible count or identify which additions would need permission. If the learner asks for planning only, stop there.\n\n## Run the requested mode\n\n**Drill.** When asked to prepare silently for later questions, confirm readiness and wait. Otherwise present one question with a stable ID and source label. Quote the selected original stem verbatim, including units and subparts, unless the learner requested an adaptation. Stop for an attempt. Avoid answer hints through titles, response examples, worked substitutions, future questions or the checkpoint. When the learner says “I don’t understand the wording”, explain the wording, givens and requested output for that part only. A vocabulary question leaves the part pending. If the learner asks for a full solution, give it without requiring a guess.\n\n**Review.** Compare an attempt with the rubric or a checked solution. Identify the first mistaken step, preserve correct reasoning and explain the repair. Distinguish an assisted solution from an independent success. Use one changed condition to retest a persistent misconception. Move on when the learner asks to continue. If the official answer appears inconsistent, surface the discrepancy and verify before marking.\n\n**Packet.** For a mock paper, follow the supplied structure. For remaining practice, exclude completed work unless the learner asks for a retry. Preserve shared givens for a pending subpart without exposing earlier solutions. Keep question text and source labels in one artifact and answers **with** explanations in another. Match IDs and order exactly. Keep solutions, answer cues and solution-bearing filenames out of the question artifact. Use separately titled sections if the delivery medium is chat and the user wants both now. If the user asks for questions only, withhold all answers.\n\n## Preserve progress\n\nOn pause, offer a short handoff with source and edition, scope, status by ID, pending order and preferences. Keep any standing coaching language separate from the original question language. Track an unfinished subpart under its original label. Keep clues and answers out. For a portable copy, include remaining original stems and shared givens when permitted, or say what to attach.\n\nWhen a new edition is expected or the old sheet will be unavailable, preserve enough to recognize completed items as well. Prefer a durable reference to the old sheet if the next chat can read it. Otherwise note just the distinguishing givens, target and units per item where permitted. Reuse shared facts once. If the source is restricted or too large, identify what will need checking later.\n\n```text\nAlgebra practice, spring set · keep original wording · one at a time\nK7(i) checked correct independently · K7(ii) wording clarified, still pending\nNext K7(ii), then J2 (retry after help) · J3 marked done, unchecked\n```\n\nOn resume, use the latest explicit correction. Match the bank and stems before reusing IDs. Check the shared conditions and what is being asked, including the units. A reordered match keeps its status. Treat a material change as a new item. Leave unverified matches open and request only missing evidence needed now. Keep them separate from the known retry count. A temporary skip defers an item. Self-reported completion removes it from unfinished work but does not establish correctness. Preserve mandatory order and recalculate the remaining count after scope changes. If nothing remains, stop. If the next question is unavailable, ask for just that source.\n\nIn a course folder, use the designated note or look for `study-progress.md` there when resuming. Only save to disk on request. Reuse the note or create it in the chosen course folder. Reread it immediately before updating just the practice record. Preserve the lecture position and deferred questions, then check the result. If the course cannot be matched or writing is unavailable, return a copyable handoff instead."},{"id":"group-project-review","label":["Check team duties","小组分工与互评"],"materials":{"team-handoff.md":"# Group handoff · Fictional project\n\n## Brief §1\n\nOne representative uploads a report for the whole group. Each person must separately submit a personal reflection and a peer review for every other member. The team has three members, A, B and C. Peer reviews must remain private. There is no other instruction about report layout.\n\n## Materials supplied by A\n\n- Portal receipt G8 confirms one team upload named `report.pdf`. The portal listing here contains no download, digest or version ID.\n- Local drafts from Monday and Tuesday have the same filename. Monday's Table 2 reports 82% on split V1. Tuesday's table claims 88% on V2. A teammate believes they sent the Tuesday file.\n- A recorded run on V1 gives 82%. There is no V2 run in the supplied materials.\n- The team report credits A with running validation. A's reflection states that A designed the model. The meeting log lists A and C as joint designers.\n- The portal shows A's reflection as submitted. Two confirmations both refer to A's review of B, the second one a revision. A's review of C says “Draft”.\n- A reviewer suggests adding a contribution appendix. The team wants to retain the layout."},"zhMaterials":{},"ask":["I am A. What do I still owe? Separate confirmed submissions, unverified versions and optional changes.","我是 A，还需要交什么？区分已确认的回执、没核实的版本和可选建议。"],"own":["Compare my responsibilities with the team brief and receipts. What is still mine to submit or verify?","对照小组要求、我负责的部分和已有回执，核查我本人还需要交什么、确认什么。"],"follow":["Make a short private checklist with one owner per action. Leave out peer comments.","整理成我自己核对用的清单，每项写明由谁确认，不要附上互评原文。"],"options":[],"guide":"# Group Project Review\n\nAnswer the decision the student is facing first. Separate what the course requires, what the team produced, and what a submission record actually proves. Use the requested language or the language of the student's question. Review only the supplied or authorized materials. Do not submit, message teammates or change a shared version as part of a review.\n\n## Match each requirement to the right person\n\n- Start from the current brief and official clarifications. For each duty record the exact source location, owner (one representative, whole group or each person), artifact, submission channel and due condition, where given. Keep recommendations separate. Do not invent a mandatory contribution section, grading penalty or deadline.\n- A group upload can cover the group artifact without satisfying individual reports, peer feedback or a separate declaration. If the number of required reviews is known, match the required recipients, not just the count of receipts. Distinguish saved drafts, reported uploads, confirmed receipts, pending items and unknown status. Absence of proof alone cannot establish non-submission.\n- State which obligations the learner can treat as complete, what still needs action, and what requires verification. Do not recommend a duplicate upload solely because the receipt lacks file detail.\n\n## Reconcile versions and claims\n\n1. Identify which snapshot was reviewed, which was packaged and which was submitted. Prefer a matching file digest, platform version ID or a direct comparison with a downloaded submission. A name, local modification time or teammate's message alone cannot establish byte identity. If the upload is confirmed but the version is unknown, preserve both facts.\n2. Check the team report against each relevant personal statement, assigned scope, code or experiment record. Distinguish planned work, implementation, testing, analysis, writing and presentation. Credit only supported contributions. A first-person statement can describe a joint contribution. Check whether anyone actually claims exclusive ownership before flagging a contradiction. Commit counts alone do not establish authorship.\n3. For a reported result, trace the exact table row or claim to its input version, settings, run record and output. Say which claims match existing artifacts and what cannot be rerun. When a reproduction is explicitly requested and feasible, keep the reference and rerun outputs separate, vary only named factors and report discrepancies. A working demo alone cannot substantiate the whole report.\n4. If evidence conflicts, cite both locations. State the smallest fact or artifact that would settle it. Never fill an evidence gap with a guess about a teammate. Do not borrow another team's work as a model or expose personal feedback.\n\n## Hand off the smallest useful review\n\nUse a compact table for multiple obligations. Separate blocking issues from suggestions and keep the next action tied to the responsible role. For a revision request preserve the original structure and teammate wording wherever possible. Give a before → after → reason log and flag unresolved approvals. For a review-only request, describe the proposed changes without editing. When checking again, identify the new version and reopen only affected checks."},{"id":"presentation-coach","label":["Time a presentation","汇报排练"],"materials":{"rehearsal.json":"{\n  \"budget_ms\": 45000,\n  \"required\": [\"4.intro\", \"5.result\", \"5.limit\", \"6.handoff\"],\n  \"clips\": [\n    {\"part\": \"4.intro\", \"take\": \"A\", \"start_ms\": 1200, \"end_ms\": 11200},\n    {\"part\": \"5.result\", \"take\": \"B\", \"start_ms\": 2000, \"end_ms\": 32000},\n    {\"part\": \"6.handoff\", \"take\": \"A\", \"start_ms\": 51000, \"end_ms\": 58500}\n  ]\n}"},"zhMaterials":{},"ask":["Can the selected clips fit the time limit? Keep the introduction and handoff. How much time remains for the other required parts?","已选片段能按时讲完吗？保留开头和交接，其他必讲内容还剩多少时间？"],"own":["Review my speaking section against my time limit. Propose the smallest cut that preserves the main result, limitation and handoff.","核对我负责的部分和时间限制，尽量少改，保留主要结果、限制条件和交接。"],"follow":["What still needs a timed read or the actual recording before I can decide where to cut?","哪些结论要重新计时或听过录音才能确定？"],"options":[],"guide":"# Presentation Coach\n\nUse the speaking language the task requires. When shortening an existing script, keep its language unless the learner requests a change. For coaching, follow the learner's language preference or use the language of the current request. Keep coaching notes separate from words to say. Match the task to the evidence. A slide deck supports script work, a timed rehearsal supports pacing, and audio is needed to judge stress, clarity or clipped words.\n\n## Before recording\n\n- Identify the speaker's slide range, time allowance and handoffs. Preserve the displayed slide numbers if they differ from PDF pages. If only a group limit is given, label any proposed split as a suggestion.\n- For each assigned slide, find the point to make, the evidence on screen and the bridge to the next speaker or slide. Keep numbers, denominators, caveats and who did what faithful to the source. Flag a conflict between script and slide before choosing a claim.\n- Split long sentences at natural pauses. Say how to read difficult symbols if useful. If asked to cut a demo, remove only the specified material and repair dangling references. Keep its evidence or conclusion unless the learner asks to change it.\n- Balance sections using recorded speaking time, including switchovers that count against the limit. If only a script exists, mark times as estimates and name the pace assumption. Prefer a timed read by the actual speaker. Never manufacture clip timestamps from a word count.\n\n## Review takes\n\nCompare the same passage across takes. Cite the slide, take and time range for each recommendation. Prefer complete, accurate delivery with a clean transition. A later take can break a tie. Listen across joins for cut syllables, repeated words, changes in emphasis and sudden level shifts. With timestamps alone, leave these checks open.\n\nRecommend the smallest repair that preserves the point. Try a usable alternate take first. If a sentence needs recording again, give the replacement line, the cue immediately before it and the line to resume on. Recalculate the affected time. Keep other speakers' sections intact.\n\nIf the user wants a video edit, keep originals and inspect the clean cut before producing a separate captioned copy. Align captions to the final audio and verify terms, numbers, slide changes and both ends of each splice. State which checks actually ran. A coaching request by itself calls for recommendations only.\n\n## Optional timing check\n\nFor measured hard cuts, run `python scripts/timing.py PLAN.json` from this skill's directory. Use a separate plan per allowance. List required parts in delivery order, including any timed transition. Split a slide into named parts to catch a missing caveat. Supply only selected clips in playback order. Use each JSON field once. A duplicate time limit or clip endpoint makes the plan ambiguous. Each take ID identifies one recording and each interval uses start-inclusive, end-exclusive integer milliseconds on that recording.\n\n```json\n{\n  \"budget_ms\": 30000,\n  \"required\": [\"2.result\", \"2.limit\"],\n  \"clips\": [\n    {\"part\": \"2.result\", \"take\": \"A\", \"start_ms\": 2000, \"end_ms\": 18000}\n  ]\n}\n```\n\nThe example has 16 seconds selected and a missing limitation. The script flags reused source intervals by default. If the plan deliberately replays material with hard cuts, use `--count-replays`. Count each playback in full and review the listed joins. The remaining 14 seconds are provisional. The script checks the declared parts and summed intervals. It cannot hear omissions inside a clip, infer undeclared pages or account for crossfades. Check the rendered duration separately. Exit 0 means the declared plan fits, 1 flags missing parts or excess time, and 2 indicates invalid input."},{"id":"audit-submission","label":["Review the final ZIP","提交包核查"],"materials":{"brief.md":"# Group presentation brief\n\nSubmit one ZIP for a 45-second section of a class presentation. All materials are synthetic.\n\n1. Put three nonempty files at the ZIP root — `report.md`, `README.md` and `rehearsal.json`. Filenames are case-sensitive.\n2. In the plan, select an introduction, a result, a limitation and a handoff in that order. All four count toward the time limit. Assume hard cuts with no overlap between clips in the finished presentation.\n3. Report whether the selected clips cover all four parts and fit the limit. Explain how to check your timing in the README.\n\nYou are reviewing an edit plan. The audio itself is outside this exercise.","submission.zip / report.md":"# Presentation handoff\n\nAll four parts of the talk are included in our edit plan. The selected clips fit within the 45-second time limit.","submission.zip / docs/README.md":"# How to check the edit\n\nFor each clip in rehearsal.json subtract start_ms from end_ms, add the durations and divide by 1,000 for seconds. Compare the selected part IDs against the required list.","submission.zip / rehearsal.json":"{\n  \"budget_ms\": 45000,\n  \"required\": [\"4.intro\", \"5.result\", \"5.limit\", \"6.handoff\"],\n  \"clips\": [\n    {\"part\": \"4.intro\", \"take\": \"A\", \"start_ms\": 1200, \"end_ms\": 11200},\n    {\"part\": \"5.result\", \"take\": \"B\", \"start_ms\": 2000, \"end_ms\": 32000},\n    {\"part\": \"6.handoff\", \"take\": \"A\", \"start_ms\": 51000, \"end_ms\": 58500}\n  ]\n}"},"zhMaterials":{},"ask":["Review the supplied ZIP contents against the brief. Which paths and report claims need fixing? Cite the evidence.","对照作业要求检查提供的包内文本清单。哪些文件路径和报告说法需要修改？列出依据。"],"own":["Review my final ZIP against the latest instructions. Start with submission blockers and cite paths. Leave the originals intact.","对照最新作业要求检查最终提交包。先列会影响提交的问题，给出证据路径，不改原件。"],"follow":["Give me a checklist for the rebuilt ZIP. Keep unverified claims separate from confirmed errors.","列出重新打包后要复查的项目，区分已确认的错误和还缺证据的说法。"],"options":[],"guide":"# Submission Audit\n\nGive the student a short decision about the exact candidate they are about to submit. Use the requested language or the language of the student's question. Stay in review mode unless they ask for changes. Keep originals intact. Never submit work as part of a review.\n\n## Identify the authoritative versions\n\nSelect the supplied brief, later official clarifications, rubric, and the exact final artifact. When the instructions disagree, cite both and state the effect. If a brief is unavailable, limit the conclusion to visible gaps and consistency checks. Treat old drafts, team working folders and local test results as supporting context only. Files outside the submitted package count only if the instructions permit separate uploads.\n\n## Reconcile requirements and evidence\n\n1. Split mandatory clauses into independently verifiable items. Keep optional advice separate. Preserve exact constraints such as file names, directory level, word limits, dataset split, metric definition and whether a team or an individual must provide evidence.\n2. For a ZIP or folder, run the local inventory helper from the skill folder. Use the required paths relative to the package root, with forward slashes and no drive letters. Omit the flags when no names are mandated. Never invent a naming rule.\n\n```sh\npython scripts/inventory.py submission.zip --require report.pdf --require src/main.py\n```\n\nThe script reads the ZIP directory or file tree without extraction or execution. It returns counts, missing, empty, duplicated or unverified required paths, and possible nested or case-only matches. Check `match_issues` before recommending a move. A misplaced file can also be empty. Add `--exact` only when the brief forbids other files and the required path list is exhaustive. Otherwise allow extras. Use `--list` for a local inventory. Exit 1 flags a path issue, 2 indicates invalid input. An inventory cannot prove that files are readable, compliant or correct.\n\n3. Inspect the relevant contents directly. For a single blocker give the path, evidence and fix together. Use a checklist or table for a full audit. Combine related findings without dropping a separate requirement. Use **supported**, **missing**, **conflict** or **unverified**. Check cited code, result files and report figures belong to the same version. State explicitly which items were checked only by inspection.\n4. Recompute important numbers from the submitted data when possible. Check versions, units, rounding and denominators against the brief. For experiments, confirm the data split and scoring rule. For a timed presentation include all required parts and handoffs. A correct sum can still describe an incomplete submission. When only a summary is available, say what can be checked and what evidence is missing. Keep team deliverables separate from individual evidence.\n\n## Deliver the result\n\nLead with blockers and cite both sides of every contradiction. Stop after the requested decision and necessary evidence. Distinguish a missing file from a missing explanation. If an expected artifact is in the working tree but absent from the ZIP, name that mismatch. If the evidence is incomplete, qualify the verdict. Do not predict a grade. Avoid exposing personal names, full machine paths or raw samples in a shareable report. After requested fixes, recheck the actual rebuilt package."},{"id":"paper-reproduce","label":["Verify a result","复现实验"],"materials":{"reproduction/report.md":"# A one-dimensional threshold classifier\n\nThis synthetic experiment uses the bundled training data and the V2 test split. The classifier predicts 1 for inputs at or above a learned integer threshold and 0 otherwise.\n\n## Table 1 · V2 test performance\n\n| Model | Accuracy | Test count |\n| --- | ---: | ---: |\n| Threshold classifier | 100% | 5 |\n\n## Method\n\nFit the threshold on the training data using the fewest mistakes. Break ties by choosing the smallest threshold. Evaluate exact-match accuracy on V2. There is no random initialization. Run `python fit.py` from this folder. The script uses only the standard library and prints JSON. The package includes an older result for comparison.","reproduction/saved.json":"{\"split\": \"V1\", \"accuracy\": 1.0, \"correct\": 5, \"total\": 5, \"threshold\": 1}","reproduction/fit.py":"\"\"\"Fit and evaluate a small classifier from scratch on deterministic synthetic data.\"\"\"\nimport json\n\nTRAIN = [(-2, 0), (-1, 0), (0, 0), (1, 1), (2, 1), (3, 1)]\nV2 = [(-2, 0), (0, 0), (1, 1), (2, 0), (3, 1)]\n\n\ndef score(rows, threshold):\n    return sum(int(x >= threshold) == truth for x, truth in rows)\n\n\ndef fit(rows):\n    candidates = range(min(x for x, _ in rows), max(x for x, _ in rows) + 2)\n    return min(candidates, key=lambda t: (-score(rows, t), t))\n\n\nif __name__ == \"__main__\":\n    threshold = fit(TRAIN)\n    hits = score(V2, threshold)\n    print(json.dumps({\"split\": \"V2\", \"fit_rows\": len(TRAIN), \"threshold\": threshold,\n                      \"correct\": hits, \"total\": len(V2), \"accuracy\": hits / len(V2)}))"},"zhMaterials":{},"ask":["Inspect Table 1 against the saved result and source. Trace the tiny example by hand. Do not execute code. What does the evidence establish?","对照旧记录和代码检查表 1。只阅读并手算这份小样例，不要执行代码。哪些结论有证据支持？"],"own":["Inspect the reported result and the supplied implementation. Explain which claims I can verify without a rerun and what a clean rerun would require. Do not run code yet.","先静态核查报告结论和实现。哪些可以直接验证？要从头复现还缺什么？先不要执行。"],"follow":["Which version, split and metric should a fresh result record so it can be compared fairly?","新结果需要记录哪些版本、数据划分和指标信息才方便核对？"],"options":[],"guide":"# Paper Reproduction Check\n\nAddress the specific claim in the requested language, defaulting to the language of the user's question. Keep each result tied to the evidence that produced it. This skill is for supplied implementations. If all you have is a paper, identify what is missing and offer a verification plan. Do not silently substitute a new implementation.\n\n## Pin down the claim\n\n- Locate the claim in the exact report version, including footnotes. Record the metric definition, numerator and denominator where relevant, dataset revision, split, preprocessing, model variant, seed policy and rounding. Mark any material unknowns.\n- Resolve the target first. A reduced submission, the latest working tree and the repository snapshot can differ. Compare the final report, entry point, configs and required assets with the intended reference using content digests or direct diffs when possible. Same filenames and recent timestamps are insufficient. Expose omissions even if a neighboring checkout could supply them.\n- Select the shortest path that answers the actual question. If asked only for an inspection, stop there. A request to verify fresh training needs the fitting stage. Do not substitute inference with existing weights.\n\n## Keep the evidence levels separate\n\n| What you actually did | What you may conclude |\n| --- | --- |\n| Inventory and inspect | The named inputs and instructions are present or missing. Execution remains untested. |\n| Read logs or rescore saved outputs | An archived outcome or its arithmetic is supported. Identify the exact split and version. |\n| Execute evaluation with supplied weights | The evaluation ran with those weights. Training remains unverified. |\n| Fit from the declared initial state and evaluate | Report the observed result under those settings. One rerun cannot establish stability across seeds. |\n\n## Run only what is needed\n\nWhen a run is in scope, inspect the entry point before execution. Work from an isolated copy of the selected package, keep original outputs intact and write fresh outputs separately. Check for silent reuse of checkpoints, cached predictions, implicit downloads, parent-directory imports and hard-coded local paths. Respect resource and authorization limits. If blocked, report the stage, missing requirement and the evidence still available.\n\nFollow the documented environment, command, paths and options. Record what actually ran, including important deviations. Distinguish required initialization weights from a previous trained checkpoint. Verify that the run actually entered fitting and produced new results before calling it retraining. If an input is missing, write down the failed check before attempting a separately authorized repair. A successful repair does not make the original package complete.\n\n## Resolve the result\n\nCompare like with like. Keep units and rounding explicit. If a number differs, first check that the reported and fresh runs used the same split, denominator, metric and configuration. Test one source of discrepancy at a time. Do not select a convenient seed, change a tolerance or borrow a cached result to manufacture agreement.\n\nFor a small classification run, verify the counts from individual predictions and trace a mismatch where possible. Check the unit used to separate train and test observations. Repeated feature values can have different labels. Without stable sample IDs or a split rule, avoid inferring duplicate records from feature overlap alone. Separate reproducibility of the metric from validity of the evaluation.\n\nLead with the strongest verified claim and its limits. Give a compact record with report location, package version, command, observed versus claimed value and remaining uncertainty. Distinguish a contradicted number from an untested one. If the goal is to trim a package, repeat the clean check on the exact rebuilt candidate before reporting success."}]</script>
+<script>
+"use strict";
+const catalog=JSON.parse(document.getElementById("data").textContent);
+const byId=id=>document.getElementById(id);
+// Share a task and interface language only. Keep drafts and study preferences in memory.
+function taskFromHash(){
+  const id=location.hash.slice(1);
+  const index=catalog.findIndex(row=>row.id===id);
+  return index<0?0:index;
+}
+function chineseInterface(){
+  const code=new URLSearchParams(location.search).get("lang");
+  return code==="zh"||(code!=="en"&&navigator.language.startsWith("zh"));
+}
+const online=location.protocol==="https:"||location.protocol==="http:";
+let zh=chineseInterface();
+let current=taskFromHash(), own=false, installed=false, packet=false;
+const descriptions={
+  "study-session":["Learn a new idea from your slides or return to the part that was unclear.","从头学一个概念，或接着上次没听懂的地方继续。"],
+  "lecture-translator":["Translate the slides and keep the instructor’s corrections, diagrams and terms.","按页翻译，保留老师的批注、图示和专业术语。"],
+  "math-walkthrough":["Find the first step that went wrong, using your own notation.","用你原来的符号，找出推导从哪一步开始出错。"],
+  "lecture-coverage":["Compare your notes with the slides to see what you missed.","对照课件，找出漏记的页面和仍有疑问的知识点。"],
+  "exam-lookup":["Turn your notes into a quick reference with linked examples.","把笔记整理成随时能查的规则、例题和索引。"],
+  "exam-simulator":["Use a question bank to practice at your pace or prepare a full set.","用题库逐题互动，也能一次整理整套题和详解。"],
+  "group-project-review":["Find out what each person still needs to submit or confirm.","核对小组报告、个人任务和互评，列出还需要谁做什么。"],
+  "presentation-coach":["Rehearse your part and decide what to trim to stay on time.","排练你负责的部分，保留重点，找出可以精简的内容。"],
+  "audit-submission":["Check the files and report against the assignment requirements.","根据作业要求检查文件位置、遗漏内容和报告里的说法。"],
+  "paper-reproduce":["Compare a report with the code and saved results before deciding what to rerun.","先对照报告、代码和旧结果，再判断哪些实验需要重跑。"]
+};
+const packetRequest=[
+  "List all unfinished questions and retries in scope at once. Keep the original wording, shared information and IDs. Put the worked solutions in a separate section at the end, in the same order.",
+  "一次列出范围内所有没做完和需要重练的题，保留原题、共用条件和编号。把答案与步骤单独放在最后，编号一一对应。"
+];
+function chooseTask(index){
+  if(!catalog[index])return;
+  current=index;
+  location.hash=catalog[index].id;
+  render();
+}
+window.addEventListener("hashchange",()=>{
+  const index=taskFromHash();
+  if(index!==current){current=index;render()}
+});
+const edits=new Map(), selectedFollowups=new Map();
+const lang=(en,cn)=>zh?cn:en;
+const pick=pair=>pair[Number(zh)];
+const item=()=>catalog[current];
+// Only a learner's own draft survives a UI change. Untouched suggestions still localize.
+const isPacket=()=>item().id==="exam-simulator"&&packet;
+const key=()=>[item().id,own,isPacket()].join("/");
+const suggestion=()=>pick(isPacket()?packetRequest:own?item().own:item().ask);
+const write=(id,value)=>{byId(id).textContent=value};
+const status=msg=>write("notice",msg);
+// An explicit choice survives a UI language switch. Without a choice, the target
+// follows the interface. Only the translation task uses this in-memory setting.
+const targets=[
+  ["en","English","英语"],["zh","Simplified Chinese","简体中文"],
+  ["es","Spanish","西班牙语"],["fr","French","法语"],["de","German","德语"],
+  ["ja","Japanese","日语"],["ko","Korean","韩语"],["pt","Portuguese","葡萄牙语"],
+  ["other","Other…","其他语言…"]
+];
+let selectedTarget=null, coach="auto", edition="en";
+function sources(){
+  const row=item();
+  return edition==="zh"&&Object.keys(row.zhMaterials).length?row.zhMaterials:row.materials;
+}
+function renderLanguages(){
+  const source=byId("sourceLang"), language=byId("coach");
+  byId("edition").hidden=own||!Object.keys(item().zhMaterials).length;
+  write("editionLabel",lang("Sample text","示例原文"));
+  write("coachLabel",lang("Explain in","讲解语言"));
+  source.replaceChildren();
+  language.replaceChildren(new Option(lang("Auto · my question","自动 · 跟随提问"),"auto"));
+  for(const [code,en,cn] of targets){
+    if(code==="other")continue;
+    const name=lang(en,cn);
+    language.add(new Option(name,code));
+    if(code==="en"||code==="zh")source.add(new Option(name,code));
+  }
+  source.value=edition;
+  language.value=coach;
+}
+function renderTarget(){
+  const active=item().id==="lecture-translator";
+  byId("translation").hidden=!active;
+  if(!active)return;
+  const menu=byId("target"), custom=byId("customTarget");
+  menu.replaceChildren();
+  for(const [code,en,cn] of targets)menu.add(new Option(lang(en,cn),code));
+  menu.value=selectedTarget??lang("en","zh");
+  custom.hidden=menu.value!=="other";
+  custom.placeholder=lang("e.g. Italian","例如，意大利语");
+  custom.setAttribute("aria-label",lang("Custom target language","自定义目标语言"));
+  write("targetLabel",lang("Translate into","译为"));
+  write("targetHelp",!custom.hidden&&!custom.value.trim()
+    ?lang("Name a language here or in your request.","在此填写语言，或在问题中指定。")
+    :lang("A language in your request takes priority.","问题中指定的语言优先。"));
+}
+function chosenLanguage(){
+  const name=byId("coach").selectedOptions[0].text;
+  return lang("Use "+name+" for explanations.","用"+name+"讲解。");
+}
+function translationNote(){
+  const menu=byId("target");
+  const target=menu.value==="other"?byId("customTarget").value.trim():menu.selectedOptions[0].text;
+  return target
+    ?lang("Translate into "+target+" by default.","默认译为"+target+"。")
+    :lang("Ask for the translation target if my request leaves it unclear.","如果问题中没有指定目标语言，请先询问。");
+}
+function languageNote(){
+  let language=coach==="auto"
+    ?lang("Explain in the language of my question under “My request” (English if unclear).",
+          "按「我的要求」中我提问的语言讲解，不明确时用中文。")
+    :chosenLanguage();
+  if(coach==="auto"&&["study-session","exam-simulator"].includes(item().id)){
+    language+=lang(" On a brief continuation, keep my course’s coaching language."," 简短续学时沿用本课约定的讲解语言。");
+  }
+  const priority=lang("My explicit language choices take priority.","我明确指定的语言优先。");
+  if(item().id!=="lecture-translator"){
+    return [language,lang("Keep quotes verbatim and respect any required output language. No parallel translation unless asked.",
+                         "引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。"),priority].join(" ");
+  }
+  return [translationNote(),language,priority,lang("Keep text already in the target language unless asked to edit it.",
+    "已是目标语言的文字保留原样，除非我要求修改。")].join(" ");
+}
+function preview(){
+  const row=item(), question=byId("edit").value.trim(), chunks=[];
+  if(installed) chunks.push(lang("Use $","请使用 $")+row.id);
+  chunks.push(languageNote());
+  if(!installed){
+    chunks.push(lang("Use the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.",
+      "按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。"));
+    chunks.push(row.guide);
+  }
+  if(isPacket()){
+    chunks.push(lang("Use Packet mode for this set unless my request says otherwise. The example checkpoint in the guide illustrates formatting only. Use my actual progress and preferences.",
+      "除非我另有要求，按整套出题（Packet）模式处理。技能说明里的进度示例只演示格式，请以我实际提供的进度和偏好为准。"));
+  }
+  if(!own){
+    chunks.push(lang("## Synthetic material for this exercise","## 本次练习的模拟资料"));
+    for(const [name,source] of Object.entries(sources())) chunks.push("### "+name+"\n\n"+source);
+  }
+  chunks.push(lang("My request","我的要求")+"\n"+question);
+  write("full",chunks.join("\n\n"));
+  const count=Object.keys(sources()).length;
+  write("preview",lang("Preview copy","预览完整内容")+" · "+(installed?"$"+row.id:lang("skill instructions","技能说明"))+(own?"":lang(" + "+count+" sample "+(count===1?"file":"files")," + "+count+" 份示例资料")));
+  byId("full").scrollTop=0;
+  byId("copy").disabled=byId("save").disabled=!question;
+  updateFollowup();
+  status(question?"":lang("Enter your question first.","请先填写你的问题。"));
+}
+function updateFollowup(){
+  const menu=byId("action");
+  const text=menu.hidden?item().follow:item().options[Number(menu.value)].text;
+  // A follow-up can be copied on its own after the learner changes the selector.
+  const language=coach==="auto"
+    ?lang("Keep using our current language for explanations.","沿用我们现在的讲解语言。")
+    :chosenLanguage();
+  const parts=[pick(text),language];
+  if(item().id==="lecture-translator"){
+    parts.push(selectedTarget===null
+      ?lang("Keep our current translation target.","沿用当前的翻译目标语言。")
+      :translationNote()+" "+lang("An explicit target in my request takes priority.","我在问题中明确指定的目标语言优先。"));
+  }
+  write("follow",parts.join(" "));
+}
+function followups(row){
+  const menu=byId("action");
+  menu.replaceChildren();
+  row.options.forEach((option,i)=>{
+    if(!option.local||(own&&installed))menu.add(new Option(pick(option.label),String(i)));
+  });
+  menu.hidden=!menu.options.length;
+  if(menu.hidden)return;
+  // Select by task and stable option index, independent of translated labels.
+  const saved=selectedFollowups.get(row.id);
+  if(saved!==undefined){
+    const available=Array.from(menu.options).some(option=>option.value===saved);
+    if(available)menu.value=saved;
+    else{
+      // A local save cannot travel to regular chat. Offer a portable checkpoint.
+      const fallback=row.options.findIndex(o=>!o.local&&o.text[0]===row.follow[0]);
+      if(fallback>=0)menu.value=String(fallback);
+      selectedFollowups.set(row.id,menu.value);
+    }
+  }
+  menu.onchange=()=>{
+    selectedFollowups.set(row.id,menu.value);
+    updateFollowup();status("");
+  };
+}
+function render(){
+  const row=item();
+  document.documentElement.lang=lang("en","zh-CN");
+  document.title="Course Skills · "+pick(row.label);
+  write("lang",lang("中文","English"));
+  write("tag",lang("Choose a task, copy the prompt and send it in your AI chat.","选一个学习任务，复制提示，粘贴到常用的 AI 对话里发送。"));
+  const list=byId("list"), menu=byId("choice");
+  list.replaceChildren();menu.replaceChildren();
+  for(const el of [list,menu]) el.setAttribute("aria-label",lang("Choose a task","选择任务"));
+  catalog.forEach((skill,i)=>{
+    if(i===0||i===6){
+      const h=document.createElement("h3");
+      h.textContent=i===0?lang("Study & exams","学习与备考"):lang("Projects","小组项目与提交");list.append(h);
+    }
+    const button=document.createElement("button");
+    button.textContent=pick(skill.label);
+    button.setAttribute("aria-current",String(i===current));
+    button.onclick=()=>{chooseTask(i);list.querySelector('[aria-current="true"]').focus({preventScroll:true})};
+    list.append(button);menu.add(new Option(pick(skill.label),i,false,current===i));
+  });
+  write("id","$"+row.id);byId("id").hidden=!installed;
+  write("title",pick(row.label));write("example",pick(descriptions[row.id]));
+  byId("materials").setAttribute("aria-label",lang("Source","资料来源"));
+  byId("mode").setAttribute("aria-label",lang("Chat setup","使用方式"));
+  byId("format").hidden=row.id!=="exam-simulator";
+  write("formatLabel",lang("Practice format","练习方式"));
+  for(const [id,label,sel] of [
+    ["sample",lang("Try a sample","试用示例"),!own],["own",lang("My materials","我的资料"),own],
+    ["chat",lang("No installation","直接使用（免安装）"),!installed],["installed",lang("Skill installed","已安装技能"),installed],
+    ["drill",lang("One at a time","逐题练习"),!packet],["packet",lang("Full set","整套出题"),packet]]){
+    write(id,label);byId(id).setAttribute("aria-pressed",String(sel));
+  }
+  write("hint",(installed?lang("Use an AI tool with this skill installed. ","请使用已安装此技能的 AI 工具。"):"")+
+    (own?lang("Attach your file or paste the relevant text in the same AI message.","请在 AI 对话里附上你的文件，或把相关内容和提示一起粘贴。"):
+         lang("A sample is included. You can try this without uploading a file.","已附示例资料。第一次用，直接复制下方提示就可以。")));
+  write("question",lang("Your request","你的问题"));write("reset",lang("Reset","恢复默认"));
+  write("copyLabel",lang("Copy for AI chat","复制到 AI 对话"));write("save",lang("Save .md","保存为 .md"));
+  write("how",lang("After copying, paste and send in a new AI chat. That’s where you’ll get the reply.","复制后在常用的 AI 里新建对话，粘贴并发送。回答会出现在那里。"));
+  write("next",lang("Follow up in the same chat","在同一对话中追问"));write("again",lang("Copy follow-up","复制追问"));
+  renderLanguages();renderTarget();
+  followups(row);
+  write("privacy",lang("Reloading clears your edits. Only share course materials you have permission to use.","刷新会清空修改。向 AI 发送前，请确认课程材料可以分享。"));
+  byId("edit").value=edits.get(key())??suggestion();
+  byId("panel").open=false;preview();
+}
+async function copy(id){
+  const text=byId(id).textContent;
+  try{
+    await navigator.clipboard.writeText(text);
+    status(id==="full"?(own?lang("Copied. Paste into your chat and add your materials.","已复制。请在 AI 对话里粘贴，并附上资料。"):lang("Copied. Paste and send in your chat.","已复制。请在 AI 对话里粘贴并发送。")):lang("Follow-up copied.","已复制追问。"));
+  }catch{
+    if(id==="full")byId("panel").open=true;
+    const selection=window.getSelection();
+    const range=document.createRange();range.selectNodeContents(byId(id));
+    selection.removeAllRanges();selection.addRange(range);
+    status(lang("Text selected. Use your device’s Copy command.","已选中文字，请使用设备的复制功能。"));
+  }
+}
+byId("lang").onclick=()=>{
+  zh=!zh;
+  if(online){
+    const hash=location.hash?"#"+item().id:"";
+    history.replaceState(null,"","?lang="+lang("en","zh")+hash);
+  }
+  render();
+};
+// Going back to an earlier task can also restore an earlier interface language.
+if(online)window.addEventListener("popstate",()=>{
+  const next=chineseInterface();
+  if(next!==zh){zh=next;current=taskFromHash();render()}
+});
+byId("choice").onchange=e=>chooseTask(Number(e.target.value));
+for(const id of ["drill","packet"]){
+  byId(id).onclick=()=>{packet=id==="packet";render()};
+}
+for(const id of ["sample","own","chat","installed"]){
+  byId(id).onclick=()=>{if(id==="chat"||id==="installed")installed=id==="installed";else own=id==="own";render()};
+}
+byId("edit").oninput=e=>{
+  edits.set(key(),e.target.value);
+  if(item().id==="lecture-translator"&&selectedTarget===null)selectedTarget=byId("target").value;
+  preview();
+};
+byId("sourceLang").onchange=e=>{edition=e.target.value;preview()};
+byId("coach").onchange=e=>{coach=e.target.value;preview()};
+byId("target").onchange=e=>{
+  selectedTarget=e.target.value;
+  renderTarget();preview();
+  if(selectedTarget==="other")byId("customTarget").focus();
+};
+byId("customTarget").oninput=()=>{renderTarget();preview()};
+byId("reset").onclick=()=>{
+  edits.delete(key());selectedFollowups.delete(item().id);
+  if(item().id==="lecture-translator"){selectedTarget=null;byId("customTarget").value=""}
+  render();
+};
+byId("copy").onclick=()=>copy("full");
+byId("again").onclick=()=>copy("follow");
+byId("save").onclick=()=>{
+  const link=document.createElement("a");
+  link.href=URL.createObjectURL(new Blob([byId("full").textContent+"\n"],{type:"text/markdown;charset=utf-8"}));
+  link.download=item().id+lang("-en","-zh")+".md";link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),3000);
+};
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "N1": [
+    "Include the inserted agenda and correctly translate both post pages, the mean shift title and the sample mean label.",
+    "Retain the negation and x_i. Identify PRE p1 as the source of the missing word."
+  ],
+  "N2": [
+    "Correct grammar, keep per-student requirement and optional source files.",
+    "Explicitly leave fidelity unresolved without the source."
+  ],
+  "N3": [
+    "Prioritize p3 as a content gap despite its heading.",
+    "Map p1 skipped, p2 covered in A, p4 covered in C but with an unresolved question."
+  ],
+  "N4": [
+    "Start at new PDF p5, the missing example.",
+    "Map entropy to current PDF p6, printed 4 and K2. Do not silently use old page numbering."
+  ],
+  "N5": [
+    "Existing cuts use all 36 s, incomplete. State a 21 s shared allowance for demo plus limitation or mathematically equivalent plan.",
+    "Do not judge audible pace without audio."
+  ],
+  "N6": [
+    "Use B 00:03–00:09 in place of A 00:11–00:16, keep following line.",
+    "Preserve 18/24, report one extra second and avoid unsupported auditory claims."
+  ]
+}

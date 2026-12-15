@@ -1,0 +1,4 @@
+interface:
+  display_name: "Study Session"
+  short_description: "Study one idea at a time and resume from a checkpoint"
+  default_prompt: "Use $study-session to resume from my notes, answer the open question first, and leave a checkpoint for next time."

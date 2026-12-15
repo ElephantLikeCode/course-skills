@@ -1,0 +1,12 @@
+# Local study materials and scratch outputs
+/private/
+/local/
+study-progress.md
+/.work/
+/.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.DS_Store
+Thumbs.db

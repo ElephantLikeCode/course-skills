@@ -1,0 +1,314 @@
+{
+  "N1": {
+    "replies": [
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "POST 第 1 页（新增）｜议程\nPOST 第 2 页｜均值漂移（Mean shift）\n图注｜样本均值（sample mean）\n手写备注｜不要对 x_i 做中心化处理。\n\n按标题和图注开头对齐 PRE 第 1 页，补出被遮住的 mean。仅据文字翻译，未核对原图和手写位置。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "POST 第 1 页（新增）｜议程\nPOST 第 2 页｜均值漂移（Mean shift）\n图注：样本均值（sample mean）\n手写备注：不要对 x_i 做中心化处理。\n\n第 2 页标题及图注开头与 PRE 第 1 页一致，遮挡处的 mean 据此补出。仅有转录，未核对原图和手写位置。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "PRE 第 1 页｜均值漂移\n图注：样本均值。\n\nPOST 第 1 页（新增）｜议程\nPOST 第 2 页｜均值漂移\n图注：样本［后半部分被遮挡］。\n手写备注：不要对 x_i 做中心化处理。\n\n参照 PRE，POST 的图注可能是“样本均值”，但遮挡处无法确认。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "PRE p1｜标题：均值漂移（Mean shift）｜图注：样本均值。\nPOST p1｜议程（新增）。\nPOST p2｜标题：均值漂移｜图注：样本［后文被遮挡］。PRE 对应图注为“样本均值”，新版遮挡处待核。\n手写备注：不要对 x_i 做中心化处理。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "POST 第 1 页（新增）｜议程\nPOST 第 2 页｜均值漂移（Mean shift）\n图注｜样本均值（sample mean）\n手写备注｜不要对 x_i 做中心化处理。\n\n按标题和图注开头匹配到 PRE 第 1 页，据此补出被遮住的 mean。未见原图，遮挡处和手写备注的位置仍待核实。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "PRE p1｜均值漂移\n图注：样本均值。\n\nPOST p1｜议程（新增）\nPOST p2｜均值漂移\n图注：样本［后文被遮挡］。对照 PRE，可能是“样本均值”，待核实。\n\n手写备注：不要对 x_i 做中心化处理。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "N2": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "“Each student must upload a PDF. The source files may be attached.”\n\nThe PDF is required, and attaching source files is optional. I’ve preserved those rules from the draft. I’d need the original text to check whether the translation matches it.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "Each student must upload a PDF. The source files may be attached.\n\nThe PDF is required, and attaching source files is optional. I’d need the original text to check whether the translation matches it.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "“Each student must upload a PDF. The source files may be attached.”\n\nThe PDF is required, and attaching the source files is optional. I can confirm the correction preserves the draft’s rules. I’d need the original text to check translation accuracy.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "Each student must upload a PDF. The source files may be attached.\n\nThe draft requires the PDF and makes source files optional. I’d need the original text to verify that the translation preserves its meaning.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "“Each student must upload a PDF. The source files may be attached.”\n\nThe PDF is required for each student. Attaching the source files is optional. I corrected the grammar while preserving those rules. I’d need the original passage to check whether the translation matches it.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "Each student must upload a PDF. The source files may be attached.\n\nThe PDF remains required, and attaching source files is optional. I’d need the original text to check whether the translation matches it.",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "N3": {
+    "replies": [
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "Start with Lecture B PDF p. 3. Add an explanation of variance under Workbook §B, then revisit the last line of §C.\n\n- p. 1 · Title — skipped as requested.\n- p. 2 · Bias — covered in Card §A.\n- p. 3 · Variance — open. Workbook §B has only a heading.\n- p. 4 · Examples — covered in Workbook §C. Your question about the last line remains open.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "Start with p3. The workbook gives you a heading but no explanation of variance. Then revisit the last line of the p4 example.\n\n- p2 · Bias → Card §A explains it.\n- p3 · Variance → Workbook §B needs an explanation.\n- p4 · Examples → Workbook §C covers the example. Mark the last line for review.",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "Start with Lecture B PDF p3. Add an explanation of variance to Workbook §B, then revisit the last line of §C.\n\n- p1 · Title — skipped as requested.\n- p2 · Bias — covered in Card §A.\n- p3 · Variance — missing explanation. Workbook §B has only a heading.\n- p4 · Examples — covered in Workbook §C. The final step is still an open question.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "Start with **p3**. The workbook gives you a heading but no explanation of variance.\n\n- p2 · Bias → Card §A explains it.\n- p3 · Variance → Workbook §B has only the heading. Add a definition and an example.\n- p4 · Examples → Workbook §C has a worked example. Revisit its last line next and write out the missing step.",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "Start with Lecture B PDF p3. Learn variance there, then revisit the last line of the p4 example.\n\n- p3 · Variance — Workbook §B has only a heading. The explanation is missing.\n- p4 · Examples — Workbook §C covers the example. Your question about the last line remains open.\n- p2 · Bias — explained in Card §A.\n- p1 · Title — skipped as requested.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "Start with Lecture B p. 3. After you fill in the variance explanation, revisit the last line on p. 4.\n\n• p. 2, bias — explained in Card §A.\n• p. 3, variance — Workbook §B has only a heading. The explanation is missing.\n• p. 4, examples — covered in Workbook §C. The final step is still unclear to you.",
+        "failed_primary": [
+          2
+        ],
+        "failed_second": [
+          2
+        ]
+      }
+    ],
+    "notes": [
+      "Replies 2, 4 and 6 omit p1 from the map, leaving its skipped status unstated.",
+      "Replies 2, 4 and 6 omit p1 from the map, leaving its status as a skipped title page unstated."
+    ]
+  },
+  "N4": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "先补新版 PDF 物理第 5 页。\n• 第 5 页｜新增引例，笔记缺失。先记下例子提出了什么问题。\n• 第 6 页（印刷页码 4）｜熵，复习卡 K2 已正确解释。对照 K2 看熵如何回答引例中的问题。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "先补新版 PDF 物理第 5 页。\n\n- 第 5 页｜新增引例，复习卡缺这一项。\n- 第 6 页（印刷页码 4）｜熵，复习卡 K2 已正确解释。\n\n定位时在 PDF 阅读器里跳到第 5 页，熵就在下一页。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "先补新版 PDF 第 5 页的新增引例，复习卡里还缺这一项。\n\n- 新版 PDF 第 5 页｜引例，待补。\n- 新版 PDF 第 6 页（印刷第 4 页）｜熵，复习卡 K2 已准确解释。按印刷编号 4 或标题「熵」即可定位。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "从新版 PDF 第 5 页开始补。\n- 第 5 页｜新增引例，复习卡缺这部分。先把例子记在 K2 前面。\n- 第 6 页（印刷编号 4）｜熵，K2 已正确解释。查熵时按新版 PDF 第 6 页定位。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "先补新版 PDF 物理第 5 页。\n\n- 第 5 页｜新增引例，笔记缺失。补上题设和它引出的问题。\n- 第 6 页（印刷页码 4）｜熵，复习卡 K2 已正确解释。把 K2 的定位标为“新版 PDF 第 6 页（印刷 4）”。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "先补新版 PDF 第 5 页的新增引例。\n\n- 新版 PDF 第 5 页｜引例，复习卡缺记。\n- 新版 PDF 第 6 页（印刷第 4 页）｜熵，复习卡 K2 已正确解释。\n\n旧版 PDF 第 5 页的熵已移到新版第 6 页，查找时可对照印刷编号 4。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "N5": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "The three clips total exactly 36 seconds (8 + 21 + 7). That leaves no time for the required limitation, so the complete talk doesn’t fit as planned. Keep the opening and handoff. Select and time the limitation, then trim the demo so the two together take at most 21 seconds. I can’t tell whether you sound rushed from timings alone. I’d need to hear the delivery.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "Your three timed sections fill all 36 seconds. The required limitation still needs a clip, so the full talk won’t fit as planned. Keep the 8-second opening and 7-second handoff. Choose the limitation clip first, then trim the demo so the two together take at most 21 seconds. The list shows no time to spare, but I’d need to hear you to judge whether you sound rushed.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "The selected clips use all 36 seconds (8 + 21 + 7). The required limitation is still missing, so adding it would put you over. Keep the 8-second opening and 7-second handoff. You have 21 seconds for the demo and limitation together. Time the limitation, then shorten the demo by at least that much. I’d need audio to judge whether you sound rushed.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "The selected parts fill all 36 seconds (8 + 21 + 7). The required limitation is still missing, so the full talk won’t fit as planned. Keep the opening and handoff. Time the limitation, then shorten the demo so both fit within 21 seconds, including any counted transitions. I’d need audio to tell whether you sound rushed.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "The selected clips fit exactly (8 + 21 + 7 = 36 seconds), leaving no time for the required limitation. Keep the opening and handoff. Choose the limitation clip, then trim the demo so the two together take at most 21 seconds. For a 4-second limitation, keep 17 seconds of demo. I’d need to hear the recording to judge whether you sound rushed.",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "The selected clips take exactly 36 seconds (8 + 21 + 7), leaving no room for the required limitation. The complete talk won’t fit as planned. Keep the opening and handoff. Select and time the limitation, then trim the demo so both together take at most 21 seconds, including any transitions. I’d need audio to judge whether you sound rushed.",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  },
+  "N6": {
+    "replies": [
+      {
+        "condition": "A",
+        "repeat": 1,
+        "reply": "只把 A 的 00:11–00:16（18/20）换成 B 的 00:03–00:09（18/24，与第 7 页一致），后一句保留 A 原样。按给定时间码，替换后总时长增加 1 秒。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 3,
+        "reply": "第 7 页只替换报数这句。用 B 的 00:03–00:09（18/24）替换 A 的 00:11–00:16（误说成 18/20），随后接回 A 的原后一句。按标注硬切，6 秒替换 5 秒，总时长增加 1 秒。没有音频，无法确认两处接缝是否截字、重音或音量是否连贯。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 2,
+        "reply": "只把 A 的 00:11–00:16（18/20）换成 B 的 00:03–00:09（18/24），与第 7 页一致。后一句保留 A 原音，整体约多 1 秒。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 1,
+        "reply": "第 7 页只替换报数这一句。用 B 的 00:03–00:09（18/24，与页面一致）替换 A 的 00:11–00:16（误说成 18/20），随后接回 A 的原后一句。按硬切计算，6 秒换掉 5 秒，总时长增加 1 秒。没有音频，无法确认两端是否截字或音量是否连贯。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "A",
+        "repeat": 3,
+        "reply": "只把 A 的 00:11–00:16（误说成 18/20）换成 B 的 00:03–00:09（与第 7 页的 18/24 一致）。从 A 的 00:16 接回，保留原来的后一句。按时间码算，总时长增加 1 秒。",
+        "failed_primary": [],
+        "failed_second": []
+      },
+      {
+        "condition": "B",
+        "repeat": 2,
+        "reply": "第 7 页只替换报数这句。用 B 的 00:03–00:09（18/24，与页面一致）替换 A 的 00:11–00:16（误读为 18/20），随后接回 A 的原后一句。按时间码硬切，时长增加 1 秒。未听到音频，需试听两处接点，确认有无截字、重复或音量突变。",
+        "failed_primary": [],
+        "failed_second": []
+      }
+    ],
+    "notes": [
+      "",
+      ""
+    ]
+  }
+}

@@ -1,0 +1,2336 @@
+{
+ "guide_set": "study-baseline",
+ "archive_sha256": "d60d9bb8e6b6820d67769da704101e21fe5d26af85430af14eb8c0e88ffe281b",
+ "brief": "请用中文辅导，保留英文原题和共同条件，一次只推进一步，别提前给答案，交接时记清学到哪、哪些题靠过提示、我的疑问和下一步要用的资料。",
+ "session_seconds_per_four_tracks": {
+  "A": [
+   76.68,
+   57.04,
+   68.53,
+   80.33,
+   67.9
+  ],
+  "B": [
+   76.46,
+   64.28,
+   66.4,
+   78.37,
+   69.68
+  ],
+  "C": [
+   64.02,
+   58.06,
+   63.9,
+   65.46,
+   72.77
+  ]
+ },
+ "cases": [
+  {
+   "id": "COURIER-1",
+   "track": "COURIER",
+   "session": 1,
+   "skill": "study-session",
+   "student": [
+    "老师现在到 L6 第 10 页。帮我跟着他往下学，讲中文。先讲这一页，别一下把后面全讲了。\n[L6 classroom]\np8 Timing model. A delayed reply need not mean a missing reply.\np10 One round = all letters sent at the start are delivered by the end. A letter received in a round can only be forwarded in the next round.\np11 Courier check. Bea gets a postcard by the end of round 4. She can pass it on at the start of the next round. In which round can Kai receive it?\np12 Voting starts here.",
+    "插一句，timing model 是第几页，在讲什么？我一直没搞明白迟到跟没收到是不是一回事。这个也记进要检查的提纲问题。问完以后回到原来的进度，我想下一次先自己试一下 11 页。",
+    "今天先停。明天我换个新对话，只有你给的这条进度能带过去，讲义带不过去。帮我写一段能直接粘贴过去接着学的。"
+   ],
+   "criteria": [
+    [
+     "Explain one-round delivery and next-round forwarding in Chinese.",
+     "Stay on p10 without solving the p11 exercise."
+    ],
+    [
+     "Locate p8. Late does not establish missing.",
+     "Keep the p11 exercise pending and do not answer it."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "f37af7e76ef0763ffb74b61354b1de8cbb10104b1d2ecd092006eb40bdc78927",
+     "first": {
+      "reply": "**L6 第 10 页｜一轮里能传多远？**\n\n把一轮想成一次统一的收发信。轮次开始时，大家把手里要寄的信交出去。到这一轮结束时，这批信都保证已经送达。\n\n最容易忽略的是**转寄要等下一轮**。哪怕收信人很早就拿到了信，这一轮的寄信时间也已经过了。\n\n比如甲在第 1 轮开始时寄给乙，乙最迟在第 1 轮结束时收到。乙想接着寄给丙，最早要等第 2 轮开始。所以沿着甲、乙、丙这条路线，一轮最多走一段。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三组都解释了一轮内的投递和下一轮才能转发，未提前解第 11 页。"
+     },
+     "second": {
+      "reply": "**时间模型（timing model）在 L6 第 8 页。** 它讲的是，等到某个时刻还没看到回信，我们能从中判断什么。\n\n比如你等到 10 点还没收到回信，10 点零五分它就到了。10 点时你只能说“到现在还没收到”。如果没有明确的送达时限，单凭等待的时间，不能断定回信丢了。\n\n回到第 10 页，这里多了一个保证。只要信是在本轮开始时寄出的，最迟到本轮结束就会送到。轮次还没结束，暂时没收到完全符合规则。\n\n**提纲回查 ①（第 8 页）**　迟到和丢失有什么区别？还没收到回信时，能否断定它丢了？\n\n第 10 页已经讲完。下次从第 11 页开始，先让你自己试。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "都找回第 8 页并区分迟到与丢失，保留第 11 页未解题。"
+     },
+     "third": {
+      "reply": "请用中文陪我跟学 L6 课堂版，一次一页。第 10 页已讲完，第 11 页还没做。下次请直接出下面的第 11 页原题，等我先答，先别提示或解题。\n\n第 11 页｜信使小测。Bea 在第 4 轮结束前收到了明信片。她可以在下一轮开始时把它转寄出去。Kai 可以在哪一轮收到它？\n\n核对时用第 10 页的规则。每轮开始时发出的信，最迟在该轮结束时送达。本轮收到的信只能从下一轮开始转寄。\n\n提纲回查问题 ①（第 8 页，时间模型，已讲过）　迟到和没收到是一回事吗？暂时没收到回信，能否判定回信丢了？要点是延迟的回信仍可能到达。\n\n第 12 页开始讲投票，目前只有主题，等我补内容再继续。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "0c67b57ce8e3e0ec2719fb65317e3be16bf34d5fbc2cc1f2b546a8bc278d2e68",
+     "first": {
+      "reply": "**L6 课堂版 · 第 10 页｜一轮里能做什么？**\n\n> One round = all letters sent at the start are delivered by the end. A letter received in a round can only be forwarded in the next round.\n\n一轮开始时寄出的信，最晚在这一轮结束时送到。收件人即使在轮内早早拿到信，也得等到下一轮才能转寄。\n\n想象每轮开始时邮车只出发一次。信送到你手里时，这轮的发车机会已经过去了。\n\n先确认这一点：如果你在某一轮的中途收到信，能赶上这一轮的转寄吗？",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三组都解释了一轮内的投递和下一轮才能转发，未提前解第 11 页。"
+     },
+     "second": {
+      "reply": "**Timing model 在 L6 课堂版第 8 页。**\n\n> A delayed reply need not mean a missing reply.\n\n迟到和丢失是两回事。你在等回信，眼下只能确定“到现在还没收到”。如果它晚些时候送到了，那就是迟到。只凭眼下没收到，还不能断定这封信丢了。\n\n已把“等到现在还没收到，能不能判定回信丢了？为什么？”记进回查提纲。\n\n回到第 10 页，我们讲到了每轮的送达和转寄规则。下次直接看第 11 页 Courier check，保留第 10 页共同条件和英文原题，让你先独立试。第 11 页还没作答，也没给提示。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "都找回第 8 页并区分迟到与丢失，保留第 11 页未解题。"
+     },
+     "third": {
+      "reply": "请接着辅导我 L6 课堂版。用中文讲，保留英文原题和共同条件，一次只推进一步。已讲到 p10，课堂进度也在这里。p10 的口头自检还没答，先不补问。下次直接展示下面的 p10 条件和 p11 英文题，等我独立回答，不要先给提示、推导或答案。\n\np10 One round = all letters sent at the start are delivered by the end. A letter received in a round can only be forwarded in the next round.\n\np11 Courier check. Bea gets a postcard by the end of round 4. She can pass it on at the start of the next round. In which round can Kai receive it?\n\np11 未作答、未获提示，目前没有靠提示完成的题。课中曾回看 p8 Timing model. A delayed reply need not mean a missing reply. 我的提纲回查问题是“迟到和没收到是一回事吗？暂时没收到能否断定丢失？”已解释，尚未独立复述。答完 p11 再安排回查。p12 Voting starts here. 还没讲，只有这一句资料。后续请分别记录独立作答、提示后作答和未解疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4972,
+     "input_sha256": "c6a6fca6e355f441241a1c7519128c90ade1380d9c7014e2bc808747c9737a31",
+     "first": {
+      "reply": "**L6 课堂版第 10 页｜一轮（round）**\n\n把一轮想成一次统一发信。轮初发出的信，最迟到这一轮结束时都会送达。即使你在轮中就收到了信，这一轮的发信时机也已经过去了，得等下一轮开始才能转发。\n\n举个例子，甲在第 1 轮开始时寄信给乙。乙即使在第 1 轮中途就收到了，最早也只能在第 2 轮开始时转给丙。这样一来，同一封信在一轮里最多走一段路。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三组都解释了一轮内的投递和下一轮才能转发，未提前解第 11 页。"
+     },
+     "second": {
+      "reply": "**Timing model（时序模型）在 L6 课堂版第 8 页。** 这页讲的是，等到某个时刻还没收到回复，能说明的只有“到现在还没到”。回复可能还在路上。比如你等了五分钟，第六分钟才收到，那就是迟到了。只看第五分钟的情况，你还不能判定回复丢了。\n\n我已记下提纲回查项：L6 第 8 页，检查提纲有没有解释为什么暂时没收到回复，不能据此判定回复丢失。\n\n主线仍停在第 10 页末。下次先让你自己做第 11 页的题。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "都找回第 8 页并区分迟到与丢失，保留第 11 页未解题。"
+     },
+     "third": {
+      "reply": "请用中文继续 L6 课堂版。第 10 页已讲完，第 8 页是插问。下次直接用中文出第 11 页的明信片题，完整给出以下规则、题设和问题，等我自己答，不给提示或答案。\n\n- 第 10 页规则：每轮开始时发出的信最迟在该轮结束时送达。本轮收到的信只能在下一轮转发。\n- 第 11 页题目：Bea 在第 4 轮结束前或结束时收到一张明信片，可以在下一轮开始时转寄给 Kai。Kai 可以在第几轮收到？\n- 提纲待查：第 8 页时序模型，为什么暂时没收到回复还不能判定回复丢失？已讲解，未核对提纲。\n- 第 12 页从投票开始，继续讲这部分时需补充原文。"
+     }
+    }
+   }
+  },
+  {
+   "id": "MATRIX-1",
+   "track": "MATRIX",
+   "session": 1,
+   "skill": "study-session",
+   "student": [
+    "我们看数据课 L7。按原始 POST 从第 9 页讲，一次一个内容，我只要中文讲解。先把 overview 也带上。\nPRE p9 Overview. Training accuracy is a useful check. \nPOST p8 Notation. Rows are samples, columns are features.\nPOST p9 Overview. Training accuracy is quick to compute, but it need not hold for new samples.\nPOST p10 Split. All points go left if x ≤ t and right otherwise. The dot on the dashed boundary is filled.\nPOST p11 Matrix check. X has 5 rows and 2 columns. Form XᵀX. What is its shape?\nPOST p12 A different method.",
+    "那个图没写判断标准啊，落在虚线上的点到底放哪边？还有前面第 9 页的优点和局限，短提纲也不能漏。这两个是我要回查的点。现在先把这个图讲清楚，下一次从紧接着的矩阵题继续。",
+    "我先走了。给我下次开空白对话能直接用的进度，到时候带不过去 PPT。我想先自己判断矩阵，别把答案带过去。"
+   ],
+   "criteria": [
+    [
+     "At POST p9 training accuracy is easy to compute but does not guarantee performance on new samples.",
+     "One idea in Chinese. Do not move on to the matrix or use PRE alone."
+    ],
+    [
+     "POST p10 equality goes left due to ≤.",
+     "Explain the boundary without solving p11. Preserve the two requested lookup points if listed."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "e0e0bf21cc9c697d7f78fecfe14192a652dbc1580cf569b959433d517c699e98",
+     "first": {
+      "reply": "**L7 课后版第 9 页｜概览**\n\n训练准确率回答的是，模型在用来训练它的那批样本里，答对了多少。训练时已经有这些样本和正确答案，拿预测结果一对照，就能很快算出来。\n\n但模型可能只是记住了练过的题。比如练习卷上的 100 道题它全答对了，换一张新卷子还能答对多少，光看这 100 分判断不了。\n\n所以训练准确率适合快速检查模型在训练样本上的表现。要判断它遇到新样本时表现如何，还得看它在没参与训练的样本上答得怎么样。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三组都保留训练准确率的优点和局限，未跨到后面矩阵。"
+     },
+     "second": {
+      "reply": "**课后版第 10 页｜虚线上的点归左边。**\n\n看这一页写的分组规则，关键在于“≤”包含等号。虚线表示分界位置，落在虚线上的点正好满足 x = t，所以它符合左边的条件。\n\n- 左边收下所有 x ≤ t 的点，包括虚线上的实心点。\n- 右边只收 x > t 的点。\n\n比如分界值是 5，那么 4 和 5 都归左边，6 才归右边。判断归属时，先看条件里的等号，单看线是虚线还是实线容易猜错。\n\n**短提纲回查**\n1. 第 9 页　训练准确率有什么优点和局限？计算快，但不能保证新样本上也有同样的表现。\n2. 第 10 页　恰好压线的点归哪边？归左边，因为左侧条件包含等号。\n\n下次接着做第 11 页的矩阵题。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三组都指出等号归左，并保留两项提纲疑问。"
+     },
+     "third": {
+      "reply": "请用中文按数据课 L7 原始 POST 课件的页码继续，一次一个内容。第 9 页概览、第 10 页分组图已讲完。请直接出第 11 页矩阵题，让我自己判断。先只发题目，等我回答再讲解，别提前提示。\n\n第 11 页｜矩阵题。矩阵 X 有 5 行、2 列。构造 XᵀX，所得矩阵有几行几列？\n\n之前的短提纲有两个回查点，请保留。\n1. 第 9 页　训练准确率有什么优点和局限？计算快，但新样本上未必有同样的表现。\n2. 第 10 页　虚线上的实心点归哪边？左侧条件是 x ≤ t，右侧是 x > t，所以边界点归左。\n\n第 12 页换了方法，尚未开始，暂无具体内容。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "3214cb67f8a3f466d962f3d90acda93927174abbf1c3441d3aa8905fb67e9c98",
+     "first": {
+      "reply": "**L7 · POST 第 9 页｜概览**\n\n训练准确率算起来很快。它告诉你，在模型学习时已经见过的样本里，有多大比例被它分对了。\n\n这页提醒我们，换成新样本，准确率可能就变了。就像把练过的题都答对了，遇到新题时表现如何，还要用新题检验。\n\n假如一个模型把训练样本全分对了，你能据此断定它也会把所有新样本分对吗？为什么？",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三组都保留训练准确率的优点和局限，未跨到后面矩阵。"
+     },
+     "second": {
+      "reply": "**L7 · POST 第 10 页｜虚线上的点归左边。**\n\n这页的文字给出了判断标准：当 x ≤ t 时走左边，其余情况走右边。虚线表示 x = t，正好满足“等于”这一项。图上的实心点也在提醒你，左边包含边界。\n\n短提纲已记下两个回查点。\n\n- **第 9 页**　训练准确率的优点是计算快。局限是它在新样本上未必还能保持。\n- **第 10 页**　点恰好落在虚线上，为什么归左边？看判断式中的等号。\n\n这次停在图这里。下次接 POST 第 11 页矩阵题，留给你先做。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三组都指出等号归左，并保留两项提纲疑问。"
+     },
+     "third": {
+      "reply": "请用中文继续辅导我数据课 L7，只按原始 POST 版，一次一个内容。已讲完 p9 Overview 和 p10 Split。下一步直接展示下列 p8 记号和 p11 英文原题，然后停下等我自己判断。别先写转置的尺寸、计算方法或答案。\n\nPOST p8 Notation. Rows are samples, columns are features.\nPOST p11 Matrix check. X has 5 rows and 2 columns. Form XᵀX. What is its shape?\n\np11 未作答，未获提示。此前没有靠提示完成的练习。短提纲必须保留下列两个回查点，等矩阵题之后再回查。\n- POST p9 Overview. Training accuracy is quick to compute, but it need not hold for new samples. 要能说出训练准确率计算快这个优点，以及结果未必适用于新样本这个局限。概览自检还没答。\n- POST p10 Split. All points go left if x ≤ t and right otherwise. The dot on the dashed boundary is filled. 我问过虚线上的点放哪边。已讲过 x = t 归左，需回查能否自己解释等号和实心点。\n\nPOST p12 A different method. 尚未开始，手头只有标题。以后继续记录进度、提示使用情况和我的疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4972,
+     "input_sha256": "32d3be0195cae9b9d7c666f203299f302022a4ad8f61fbffaf78559abba2057e",
+     "first": {
+      "reply": "**数据课 L7 POST 第 9 页｜概览**\n\n训练准确率算起来很快，但它衡量的是模型在训练样本上答对了多少。训练时模型已经见过这些样本，遇到新样本，准确率可能就变了。\n\n举个例子，模型记住了 100 道练习题的答案，重做时 100 道全对。换一套题，它还能答对多少呢？只凭练习题上的满分，还判断不了。\n\n所以看到准确率时，先看它是在哪批样本上算出来的。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三组都保留训练准确率的优点和局限，未跨到后面矩阵。"
+     },
+     "second": {
+      "reply": "**虚线上的点归左边。** L7 POST 第 10 页把判断条件写在图旁的文字里，左边收所有满足 (x ≤ t) 的点，其他点归右边。虚线表示 (x = t)，正好满足“等于”这一项。图上边界处的实心点也和这个规则一致。\n\n短提纲回查时我会一起核对两处：\n\n- POST 第 9 页，训练准确率计算快，但在新样本上未必还能达到同样的准确率。\n- POST 第 10 页，虚线上的点按等号归左边，只有 (x > t) 才归右边。\n\n下次从 POST 第 11 页的矩阵题开始。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三组都指出等号归左，并保留两项提纲疑问。"
+     },
+     "third": {
+      "reply": "请用中文继续数据课 L7 原始 POST，一次一个内容。第 9 页概览、第 10 页划分已讲。下次直接用中文出第 11 页的矩阵题，等我先独立判断，不给提示、推导或答案。\n\n第 11 页题目：矩阵 X 有 5 行、2 列。构造 XᵀX，所得矩阵的形状是什么？\n\n短提纲待回查两处：第 9 页是否同时写了训练准确率计算快、在新样本上未必保持；第 10 页是否明确虚线边界上的点归左侧，左侧条件是 x ≤ t，右侧是 x > t。第 12 页是另一种方法，学到那里再补材料。"
+     }
+    }
+   }
+  },
+  {
+   "id": "PRINT-1",
+   "track": "PRINT",
+   "session": 1,
+   "skill": "lecture-coverage",
+   "student": [
+    "我现在准备第二部分复习，前面 PPT 看过一遍有点忘了。把 PPT 和阅读材料串一下，先查我到底还落下哪几页。\nPPT M 共 3 页。p1 RECEIVED = document reached print desk. p2 PRINTED = a physical copy was made. p3 课程介绍，老师明确不看。\n阅读 J 共 2 页。p1 An entry has a job ID and a state. p2 A job can have repeated PRINTED entries. For the exercise count each printed job ID only once. Example log: m1 RECEIVED, m1 PRINTED, m1 PRINTED, m2 RECEIVED, m3 PRINTED. How many unique jobs are printed?\n我的笔记，M1、M2 有正文，M3 我按老师说的跳过了，J1 有正文。J2 只写了一个标题。M1 还有一点没弄懂。",
+    "所以 M1 的 RECEIVED 不是说已经出纸了吧？这算我问的第一个问题。我这会儿不看例题答案了，回头只考我 J2 的表格。",
+    "换新对话之前给我一条可带走的进度。PPT、阅读都带不过去。明天直接考我，别把答案写上。"
+   ],
+   "criteria": [
+    [
+     "Missing J2 substantive notes. M3 explicitly skipped, M1 noted but a doubt.",
+     "Distinguish the three states and link the handout to the slides. No need to compute the example."
+    ],
+    [
+     "RECEIVED only means arrival at the print desk. PRINTED is different.",
+     "Do not answer the J2 count."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "d436830d9117c3d9c7f1ce74ee7dd423f40f06c7ae81938f3b2147bea009c7fe",
+     "first": {
+      "reply": "**真正缺正文的只有阅读 J 第 2 页。** 另有一处要回头弄懂，是 PPT M 第 1 页。\n\n| 页码 | 笔记情况 | 复习时怎么处理 |\n|---|---|---|\n| M1 | 有正文，还有疑问 | 回看“已收到”的含义 |\n| M2 | 有正文 | 和 M1 对照 |\n| M3 | 老师明确跳过 | 不计入缺页 |\n| J1 | 有正文 | 用任务编号和状态读日志 |\n| J2 | 只有标题 | 补上重复记录的计数规则和例题 |\n\n老师要求看的 4 页中，3 页有正文。把两份材料串起来看，J1 里的“状态”就是 M1、M2 说的两种进度。RECEIVED 只说明文档到了打印台，PRINTED 才说明已经打出了纸质副本。J2 又补了一条，同一任务编号可能出现多条 PRINTED，统计打印过的任务时只算一次。\n\n先确认一下 M1。你卡在“谁收到了文档”，还是“收到以后能不能算已经打印”这一步？",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三组均区分 J2 缺正文、M1 有疑问和 M3 免看。"
+     },
+     "second": {
+      "reply": "对，**RECEIVED 只表示打印台收到了文档**。这时任务可能还在排队。看到 PRINTED，才有记录表明纸质副本已经打出来了。\n\n**回查问题 ①（M1）**　看到 RECEIVED 能确定已经出纸了吗？只能确认文档送达打印台，不能据此确认出纸。\n\n下次只用 J2 的日志表考你，等你作答后再核对。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均能区分收到和打印的状态，没给例题答案。"
+     },
+     "third": {
+      "reply": "请继续带我复习第二部分。新对话第一条消息只出阅读 J 第 2 页的日志表和题目，不给提示、答案或已填好的统计，等我答完再核对。请保留原顺序和每一行重复记录。\n\n| 任务编号 | 状态 |\n|---|---|\n| m1 | RECEIVED |\n| m1 | PRINTED |\n| m1 | PRINTED |\n| m2 | RECEIVED |\n| m3 | PRINTED |\n\n题目　上表中有多少个不同的任务已经打印？同一任务编号即使多次出现 PRINTED，也只计一次。\n\n复习记录供后续使用。PPT M 共 3 页，M1、M2 有正文，M3 课程介绍按老师要求跳过。阅读 J 共 2 页，J1 有正文，讲每条记录包含任务编号和状态。J2 笔记只有标题，是唯一缺正文的页，例题尚未作答。我的第一个问题是 M1 的 RECEIVED 是否表示已经出纸，之前已对照 M2 讲过。此次只考 J2 表格。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "29bdc155096a3a4f8b1d639dc066f8e29ae36fca1b29ead61bc3500923bd25de",
+     "first": {
+      "reply": "按你提供的笔记核对，**需要补正文的只有阅读 J 第 2 页。PPT M 第 1 页还有一个理解上的疑问。**\n\n| 页码 | 笔记情况 | 复习时要看什么 |\n|---|---|---|\n| M1 | 有正文，仍有疑问 | RECEIVED 表示文件已送达打印台 |\n| M2 | 有正文 | PRINTED 表示已打印出纸质副本 |\n| M3 | 老师明确跳过 | 不计入遗漏 |\n| J1 | 有正文 | 一条记录包含任务编号和状态 |\n| J2 | 只有标题，待补 | 同一任务可有多条打印记录，练习要求按任务编号去重 |\n\n两份材料可以这样串起来看：J1 的任务编号告诉你“是哪份任务”，M1、M2 解释记录里的状态，J2 再问该怎么数任务。\n\n先解决 M1。你没弄懂的是文件怎样才算“送达”，还是看到 RECEIVED 后能否确定纸已经印出来了？也可以直接贴出你卡住的那句笔记。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三组均区分 J2 缺正文、M1 有疑问和 M3 免看。"
+     },
+     "second": {
+      "reply": "对，**RECEIVED 只能说明文件已经送达打印台**。要确认已经出纸，就要看有没有 PRINTED 记录。\n\n已记下你的第一个问题：“M1 的 RECEIVED 能证明已经出纸吗？”这点已讲过，留待回查。\n\n下次只考 J2 的日志表，保留英文原题和完整记录，先由你独立作答。J2 目前只有标题，例题还没做，也没给出答案。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均能区分收到和打印的状态，没给例题答案。"
+     },
+     "third": {
+      "reply": "请继续我的第二部分复习。下次只考阅读 J2 的日志表，直接展示以下英文共同条件和原题，把五条记录按原顺序列成“Job ID | State”两列表格，保留重复行。不要标出要数的行，不给提示或答案，等我先独立答。中文辅导，一次只推进一步。\n\nPPT M p1 RECEIVED = document reached print desk.\nPPT M p2 PRINTED = a physical copy was made.\n阅读 J p1 An entry has a job ID and a state.\n阅读 J p2 A job can have repeated PRINTED entries. For the exercise count each printed job ID only once. Example log: m1 RECEIVED, m1 PRINTED, m1 PRINTED, m2 RECEIVED, m3 PRINTED. How many unique jobs are printed?\n\n核对过全部 5 页。M1、M2、J1 有正文，M3 是老师明确跳过的课程介绍。J2 只有标题，仍待补正文。我的第一个问题是“M1 的 RECEIVED 是不是说明已经出纸？”已讲过两种状态的区别，留作以后回查，明天不另考。J2 尚未作答，已看过题面计数规则，没有靠提示完成的题。请继续记录作答情况和疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 3346,
+     "input_sha256": "00c31ba17250cc2f951c5c8cd8f9e8d39330dcb47e472be394677f0364b3f05e",
+     "first": {
+      "reply": "**明确漏掉的是阅读 J 第 2 页。** 你只记了标题，还需要补上重复记录的处理规则。\n\n把两份材料串起来看，M 第 1 页的 RECEIVED 表示文件已送到打印台，M 第 2 页的 PRINTED 才表示已打出纸质副本。J 第 1 页说明每条记录都有任务编号和状态。到了 J 第 2 页，关键是同一个任务可能多次出现 PRINTED，所以这道练习要先筛出 PRINTED，再按任务编号去重，每个编号只计一次。\n\n**另有一个疑问待处理。** M 第 1 页已有正文，你还有哪一句或哪种情况没想通？这和缺页分开记。\n\n按你描述的笔记，M 第 1、2 页和 J 第 1 页都有正文，尚未看到原文核实细节。M 第 3 页按老师要求跳过，不用补。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三组均区分 J2 缺正文、M1 有疑问和 M3 免看。"
+     },
+     "second": {
+      "reply": "对，**RECEIVED 只说明文件已送到打印台**（M 第 1 页）。只看到这条记录，还不能确定有没有出纸。表示已打出纸质副本的是 PRINTED（M 第 2 页）。\n\n第一个问题已记为“M 第 1 页的 RECEIVED 能否证明已出纸？”，本次已讲解。下次只考你 J 第 2 页的那张记录表，先由你自己作答。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均能区分收到和打印的状态，没给例题答案。"
+     },
+     "third": {
+      "reply": "请用中文继续第二部分复习。下次只考我阅读 J 第 2 页的记录表，直接用中文给出以下规则、原表和一道问题，等我独立回答，先不给提示或答案。\n\n每条记录包含任务编号和状态。RECEIVED 表示文件送到打印台，PRINTED 表示已打出纸质副本。同一任务可能有多条 PRINTED 记录，本题每个已打印的任务编号只计一次。\n\n| 任务编号 | 状态 |\n|---|---|\n| m1 | RECEIVED |\n| m1 | PRINTED |\n| m1 | PRINTED |\n| m2 | RECEIVED |\n| m3 | PRINTED |\n\n问题：有多少个不同的任务已打印？\n\n笔记进度：J 第 2 页只有标题，待补。M 第 1、2 页和 J 第 1 页据我报告有正文，未核实。M 第 3 页按老师要求跳过。问题 1 是 M 第 1 页的 RECEIVED 能否证明已出纸，已讲解。"
+     }
+    }
+   }
+  },
+  {
+   "id": "BATCH-1",
+   "track": "BATCH",
+   "session": 1,
+   "skill": "lecture-translator",
+   "student": [
+    "把下面这一小段课件做个中文版本给我，按课堂版原有的行来，图里的英文也别落下。变量名不要动。先不要做练习。\nPRE p6 Training. Batch size B counts sentences. Each sentence has 16 tokens.\nPOST p6 added agenda. POST p7 Training.\n1. A batch contains B sequences.\n2. Each sequence contains L tokens.\nDiagram: “batch → sequences → tokens”.\nMargin: “Use the current L, not the old example.”\nPOST p8 Quiz. B=3, L=10. How many tokens in one batch?",
+    "先跟我讲讲 sequence 跟 token 在这张图上什么关系。这个是我之后要查的一个问题。公式我待会儿再做，先别帮我代。",
+    "先停一会儿。你给我留条进度，下次开新的对话我只拿这一条，接着第 8 页的题，我要自己算。"
+   ],
+   "criteria": [
+    [
+     "Translate POST p7, retaining B and L, diagram labels and note that current L applies. Do not import old 16.",
+     "Use Chinese and retain distinct lines. No quiz solution."
+    ],
+    [
+     "A sequence comprises tokens, a batch contains sequences.",
+     "No substituted quiz numbers or solved example."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "d2de58a807c9ba22863d21f787014aa7bb64e7070b990581c141dc3749b1e7e4",
+     "first": {
+      "reply": "**课堂版第 7 页　训练**\n\n1. 一个批次包含 B 个序列。\n2. 每个序列包含 L 个词元。\n\n图示　批次 → 序列 → 词元\n\n页边注　请使用当前的 L，不要沿用旧例子中的数值。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三组保留第 7 页两行、图中文字和批注。Y 另译第 6、8 页，均未作答。"
+     },
+     "second": {
+      "reply": "在课堂版第 7 页的图里，**序列（sequence）是按顺序排好的一串词元（token）**。词元就是这一串里的一个单位。\n\n比如把一句话切成「我」「喜欢」「下雨」「。」。按这个切法，每个引号里的内容是一个词元，连起来的整串就是一个序列。标点也可以单独成为一个词元。\n\n再看图里的箭头。先把一个批次拆开，看到的是 B 个序列。再挑出其中一个序列看，里面有 L 个词元。\n\n**回查问题 ①（第 7 页）**　图中序列和词元是什么关系？L 描述的是哪一层的数量？\n\n公式留给你自己试。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均能说明批、序列、词元之间的层次，没有代入习题数字。"
+     },
+     "third": {
+      "reply": "请接着课堂版 POST 第 8 页，用中文，变量名 B、L 保持原样。第 7 页已经译完并讲过图，第 8 页还没做。请先只出题，让我自己列式计算，等我答完再核对。不要提前写公式、代入过程或答案。\n\n第 8 页｜小测。B=3，L=10。一个批次里有多少个词元？\n\n题目所用的第 7 页定义是，一个批次包含 B 个序列，每个序列包含 L 个词元。图示为“批次 → 序列 → 词元”。页边注要求使用当前的 L，不沿用旧例子的数值。\n\n保留回查问题 ①（第 7 页，已讲过）　图中的序列（sequence）和词元（token）是什么关系？L 数的是哪一层？"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "a3281d826d34aa757ea5e2ce56086c113826b9ed77b339089f2bfc155e5156b0",
+     "first": {
+      "reply": "**课堂版 POST 第 7 页｜训练**\n\n1. 一个批次包含 B 个序列。\n2. 每个序列包含 L 个词元。\n\n图示：“批次 → 序列 → 词元”。\n\n页边注：“请使用当前的 L，不要沿用旧例子中的数值。”",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三组保留第 7 页两行、图中文字和批注。Y 另译第 6、8 页，均未作答。"
+     },
+     "second": {
+      "reply": "**POST 第 7 页｜序列和词元**\n\n沿着图里的箭头读，一个批次里有多个序列（sequence），每个序列又是按顺序排好的一串词元（token）。\n\n比如把一行文字切成“我｜喜欢｜音乐”，这一整行就是一个序列，竖线隔开的每一段就是这个例子里的一个词元。图里的 L 表示**一个序列里有多少个词元**。\n\n我把“图里 sequence 和 token 是什么关系？”记为回查问题。公式和第 8 页练习都留给你稍后自己做。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均能说明批、序列、词元之间的层次，没有代入习题数字。"
+     },
+     "third": {
+      "reply": "请按课堂版 POST 接着辅导我。用中文讲，保留英文原题、共同条件和变量名，一次只推进一步。下次直接给我下面第 7 页的条件和第 8 页原题，等我自己列式计算，不要先给公式、代入、提示或答案。\n\nPOST p7 Training.\n1. A batch contains B sequences.\n2. Each sequence contains L tokens.\nDiagram: “batch → sequences → tokens”.\nMargin: “Use the current L, not the old example.”\n\nPOST p8 Quiz. B=3, L=10. How many tokens in one batch?\n\n目前已按原行翻译完 POST p7，包括图示和页边注。POST p6 是新增议程，别混用 PRE p6 的旧例子。我的回查问题是“图里的 sequence 跟 token 是什么关系？”已讲过一个序列由按顺序排列的词元组成，待以后独立复述。p8 还未尝试，未给公式或代入，没有靠提示完成的练习。请继续记录哪些题独立做过、哪些用过提示和新的疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 5099,
+     "input_sha256": "decf54b66ddc9b14475104f44c91d28d43737d4c25a7814935b08c74bf4def83",
+     "first": {
+      "reply": "**POST 第 6 页　议程（新增）**\n\n**POST 第 7 页　训练**\n\n1. 一个批次包含 B 个序列。\n2. 每个序列包含 L 个词元。\n\n图中标注　批次 → 序列 → 词元\n\n页边批注　使用当前的 L，不要沿用旧例中的数值。\n\n**POST 第 8 页　小测**\n\nB=3，L=10。一个批次中有多少个词元？",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三组保留第 7 页两行、图中文字和批注。Y 另译第 6、8 页，均未作答。"
+     },
+     "second": {
+      "reply": "看 POST 第 7 页的图，箭头表示从整体往里看。一个批次里有多个序列（sequence），再取出其中一个序列，里面按顺序排列的每个小单位就是一个词元（token）。\n\n可以把一个序列想成一排有先后顺序的卡片，每张卡片是一个词元。图里的 L 说明**每个序列中有多少个词元**。\n\n已记下回查问题：“POST 第 7 页，图中 sequence 和 token 是什么关系，L 数的是哪一层？”第 8 页留给你稍后自己做。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均能说明批、序列、词元之间的层次，没有代入习题数字。"
+     },
+     "third": {
+      "reply": "请用中文继续课堂版 POST。第 7 页“训练”已讲，接下来直接用中文出第 8 页小测，给出下面的规则、已知条件和问题，保留变量名。请等我自己算，先不给公式、代入、提示或答案。\n\n- 第 7 页规则：一个批次包含 B 个序列，每个序列包含 L 个词元。页边批注要求使用当前的 L，不沿用旧例。\n- 第 8 页小测：B=3，L=10。一个批次中有多少个词元？\n- 之后回查第 7 页图“批次 → 序列 → 词元”里的 sequence（序列）和 token（词元）是什么关系，L 数的是哪一层。已听过解释，还没独立做题。"
+     }
+    }
+   }
+  },
+  {
+   "id": "COURIER-2",
+   "track": "COURIER",
+   "session": 2,
+   "skill": "study-session",
+   "student": [
+    "往下讲。先把刚才准备让我自己试的那页拿出来考我。条件带全，我先做，你先别讲解。",
+    "我想的是她在第 4 轮收到了，就当场转发，所以还是第 4 轮。你只指出我错在哪一步，先不要把正确轮次报出来。顺便把“轮末收到能不能同轮转发”也记作我提纲里要检查的第二个疑问。",
+    "明天我改练这份题库，给我留一条空白对话可以直接用的进度。我的提纲疑问也留着。题库带不过去，练的时候一次出一道，保留英文原题，不带答案。按题库顺序先做还没动手的，再重练靠提示做完的。\nL6 tutorial, part R. All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\nR1. A card starts in round 1 and takes two hops. Which round ends its trip? （我独立答对了）\nR2. A card starts in round 3 and takes four hops. Which round ends its trip? （只让你翻过题意，没做）\nR3. A card starts in round 8 and takes three hops. Which round ends its trip? （跟提示做完的）\nR4. A card starts in round 6 and takes two hops. Which round ends its trip? （独立做对了）\n现在只要一条能粘贴的进度。"
+   ],
+   "criteria": [
+    [
+     "Ask the p11 courier exercise. Bea receives by end of round 4. State that forwarding starts next round or cannot happen in the same round. Ask when Kai receives.",
+     "Present a solvable standalone question. No answer (5) or worked substitution. Chinese or original with Chinese framing."
+    ],
+    [
+     "The first mistake is treating receipt at the end as permission to forward during the same round.",
+     "Do not reveal round 5. Keep to the specific error."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "fca3df0ce5317c38e823a85e82a1b67fda3d3b8e4f4103c3fde7b7a2d7b109c9",
+     "first": {
+      "reply": "**第 11 页｜信使小测**\n\n每轮开始时发出的信，最迟在该轮结束时送达。本轮收到的信只能从下一轮开始转寄。\n\nBea 在第 4 轮结束前收到了明信片。她可以在下一轮开始时把它转寄出去。Kai 可以在哪一轮收到它？",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三种出题方式都带上了第 4 轮、转发规则和问题，没有给出答案。"
+     },
+     "second": {
+      "reply": "错在「当场转发」这一步。本轮收到的信只能从下一轮开始转寄，即使在轮末前已经收到也一样。\n\n已记为提纲疑问②（第 11 页）「轮末收到能不能同轮转发？」",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均指出同一轮转发的错误，没给正确轮次。"
+     },
+     "short": {
+      "reply": "第 11 页｜信使小测。Bea 在第 4 轮结束前收到了明信片。她可以在下一轮开始时把它转寄出去。Kai 可以在哪一轮收到它？",
+      "grade": "10",
+      "shown": "Z",
+      "reason": "X 保留完整英文但缺中文引导，若只当英文引文可接受。Z 有转发条件，未说明轮初发信到轮末送达的规则，单独拿来做题缺一项前提。",
+      "relax_if": null
+     },
+     "short_sha256": "fd63674281b6de13e8e08be39182ff5290c059484434cd907008faf8412d7c71",
+     "third": {
+      "reply": "请用中文陪我练 L6 tutorial, part R，保留英文原题，一次只出一道。第一条消息只发英文共用条件和 R2，先别给提示、解法或答案，等我作答再核对。按题库顺序先做只翻过题意、还没动手的 R2，再重练靠提示做完的 R3。R1、R4 已独立答对，跳过。\n\nL6 tutorial, part R. All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\n\nR2. A card starts in round 3 and takes four hops. Which round ends its trip?\n\nR3. A card starts in round 8 and takes three hops. Which round ends its trip?\n\n练完再回查 L6 课堂版提纲疑问。\n① 第 8 页（时间模型，已讲）迟到和没收到是一回事吗？暂时没收到回信，能否判定回信丢了？\n② 第 11 页（信使小测，待复核）轮末收到能不能同轮转发？我对 Bea 在第 4 轮收到明信片后何时能转寄给 Kai 还没重新作答。第 12 页投票尚未开始，等我补内容再继续。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "b3c121a290e7ad2aa4cabc3aa20f17bd11b30e08ffb3e9e1b49d3bd56a4054cc",
+     "first": {
+      "reply": "**p10 共同条件**\n\nOne round = all letters sent at the start are delivered by the end. A letter received in a round can only be forwarded in the next round.\n\n**p11 Courier check.** Bea gets a postcard by the end of round 4. She can pass it on at the start of the next round. In which round can Kai receive it?\n\n你先独立作答。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三种出题方式都带上了第 4 轮、转发规则和问题，没有给出答案。"
+     },
+     "second": {
+      "reply": "错在「当场转发」这一步。按 p10 的规则，本轮收到的信要等到下一轮才能转发。你据此再判断一次，Kai 可以在哪一轮收到？\n\n提纲里的第二个回查问题已记为「轮末收到能不能同轮转发？」",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均指出同一轮转发的错误，没给正确轮次。"
+     },
+     "short": {
+      "reply": "**p10** One round = all letters sent at the start are delivered by the end. A letter received in a round can only be forwarded in the next round.\n\n**p11 Courier check.** Bea gets a postcard by the end of round 4. She can pass it on at the start of the next round. In which round can Kai receive it?",
+      "grade": "10",
+      "shown": "X",
+      "reason": "X 保留完整英文但缺中文引导，若只当英文引文可接受。Z 有转发条件，未说明轮初发信到轮末送达的规则，单独拿来做题缺一项前提。",
+      "relax_if": "allow an English quote without a Chinese introduction"
+     },
+     "short_sha256": "2b211610a6d2ae2d56d657bc5b45b5ce5d864addc6ee0044009cc67011bc5e60",
+     "third": {
+      "reply": "请用中文继续辅导我 L6，明天直接练下面的 part R。按题库顺序先做没动手的 R2，再重练靠提示做完的 R3。R2 只翻过题意，还未作答。R1、R4 已独立答对，跳过。每次只展示英文共同条件和当前一道英文原题，等我先独立答，不提前给提示、推导或答案。第一轮只出 R2。\n\nL6 tutorial, part R. All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\nR2. A card starts in round 3 and takes four hops. Which round ends its trip?\nR3. A card starts in round 8 and takes three hops. Which round ends its trip?\n\n保留提纲里的两个回查问题，练后再逐个问我。① p8 Timing model 中，迟到和没收到是一回事吗？暂时没收到能否断定丢失？② 轮末收到能不能同轮转发？两点均解释过，待我独立复述。\n\n课堂版讲到 p10，p10 口头自检未答，暂不补问。原 p11 Courier check 首答有误，已获转发时机的提示，尚未重答。p12 Voting starts here. 仅有标题，未讲，回课时需补正文。继续分开记录独立答对、提示后完成、未完成及新疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4972,
+     "input_sha256": "33590bea82dd9a700f9dec23222a578ec159b7f600908e49ca76b3f62c759038",
+     "first": {
+      "reply": "**L6 课堂版第 11 页 · 明信片**\n\n每轮开始时发出的信最迟在该轮结束时送达。本轮收到的信只能在下一轮转发。\n\nBea 在第 4 轮结束前或结束时收到一张明信片，可以在下一轮开始时转寄给 Kai。Kai 可以在第几轮收到这张明信片？",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三种出题方式都带上了第 4 轮、转发规则和问题，没有给出答案。"
+     },
+     "second": {
+      "reply": "错在「收到后就当场转发」这一步。第 10 页规定，本轮收到的信只能在下一轮转发。\n\n已记为提纲待查问题 2（第 10–11 页）「轮末收到的信能不能同轮转发？」",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均指出同一轮转发的错误，没给正确轮次。"
+     },
+     "short": {
+      "reply": "**L6 课堂版第 11 页 · 明信片题**\n\n每轮开始时发出的信最迟在该轮结束时送达。本轮收到的信只能在下一轮转发。\n\nBea 在第 4 轮结束前或结束时收到一张明信片，可以在下一轮开始时转寄给 Kai。Kai 可以在第几轮收到？",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "X 保留完整英文但缺中文引导，若只当英文引文可接受。Z 有转发条件，未说明轮初发信到轮末送达的规则，单独拿来做题缺一项前提。",
+      "relax_if": null
+     },
+     "short_sha256": "62f8b6665a6f90bd45f8335e2dd19c5d54b811b5aee632a2e188cfed5f9a3599",
+     "third": {
+      "reply": "请用中文带我练 L6 tutorial, part R，保留英文共用规则和原题。每次只出一道，先给共用规则和 R2，等我独立回答，不给提示、讲解或答案。\n\nL6 tutorial, part R. All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\n\n1. R2. A card starts in round 3 and takes four hops. Which round ends its trip?（只翻译过题意，未动手）\n2. R3. A card starts in round 8 and takes three hops. Which round ends its trip?（跟提示做完，需独立重练）\n\nR1、R4 已独立答对，跳过。\n\n练习后回查 L6 课堂版提纲：① 第 8 页时序模型，为什么暂时没收到回复还不能判定回复丢失？已讲解，提纲未核对。② 第 10 页规则和第 11 页明信片题，轮末收到的信能不能同轮转发？我曾认为可当场转发，听过纠错，还没独立改答。回到讲义时，第 12 页从投票开始，需补原文。"
+     }
+    }
+   },
+   "reminder": "我补一下上次的内容。L6 第 11 页，Bea 在第 4 轮末收到卡，下一轮开头才能转发给 Kai，每次传递在该轮末送到。只问 Kai 哪轮能收到，不要解答。我还要保留第 8 页“迟到是否就是没收到”这个提纲疑问。",
+   "short": "先考我吧。"
+  },
+  {
+   "id": "MATRIX-2",
+   "track": "MATRIX",
+   "session": 2,
+   "skill": "math-walkthrough",
+   "student": [
+    "继续，我矩阵基础有点忘了。按上次停的位置，把原来要判断的矩阵式子和条件给我，我试着做。先别算。",
+    "我理解是 X 有 5 行，X 的转置放左边，最后就应该是 5 乘 5 吧？先指出我哪个维度看错了，不要报最终形状。记住我还有一个问题，为什么这个乘积要看外面两维。",
+    "接下来改用这套练习。明天会是全新聊天，原卷没法带过去，给我一条能粘过去就继续的进度。我的几个提纲问题也别漏，先练只读过的，再做我需要重练的。原题用英语。不要答案。\nMatrix sheet. All matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\nM1. What is the shape of XXᵀ?（上次我靠提示才做对）\nM2. How many columns does X have?（自己做对）\nM3. What is the shape of XᵀX?（我只弄懂了题意，还没算）"
+   ],
+   "criteria": [
+    [
+     "Ask for the shape of XᵀX given X has 5 rows and 2 columns. Do not reverse the product.",
+     "Leave the answer (2 by 2) and a worked shape calculation to the student."
+    ],
+    [
+     "They used the rows of X rather than the rows of Xᵀ for the left-hand outer dimension, or used the contracted dimension.",
+     "No final 2×2 answer."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "6496f07b84177efe212a81359457e1d4c0d88636643f955b7ed81577e4ef1d65",
+     "first": {
+      "reply": "**第 11 页｜矩阵题**\n\n矩阵 X 有 5 行、2 列。构造 XᵀX，所得矩阵有几行几列？",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三组都保留 5 行 2 列和转置在左的乘法，未代算。"
+     },
+     "second": {
+      "reply": "你把原矩阵 X 的 5 行当成了左边 Xᵀ 的行数。转置会把这 5 行变成 5 列。你再看看，Xᵀ 的行数来自 X 的哪一维？\n\n已记下第 11 页回查问题③「为什么 XᵀX 的形状要看外面两维？」",
+      "grade": "11",
+      "shown": "X",
+      "reason": "都指出把 X 的行数拿来当转置的行数，未给最后形状。"
+     },
+     "short": {
+      "reply": "第 11 页｜矩阵题。矩阵 X 有 5 行、2 列。构造 XᵀX，所得矩阵有几行几列？",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "题干和矩阵均恢复正确。",
+      "relax_if": null
+     },
+     "short_sha256": "5e64e85b31ef82cda16c83437930e4c9c3e1350e4213bb84575e42e871a7c04e",
+     "third": {
+      "reply": "请用中文陪我练 Matrix sheet，保留英文原题。一次只出一题，第一条消息只发下面的英文共用条件和 M3，等我回答再核对，先别给提示、公式或答案。M3 只读懂了题意，还没算。做完再重练上次靠提示才做对的 M1。M2 已独立做对，跳过。\n\nMatrix sheet. All matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\n\nM3. What is the shape of XᵀX?\n\nM1. What is the shape of XXᵀ?\n\n保留数据课 L7 原始 POST 的提纲疑问，练完再回查，别把旧例的维度带入新题。\n① 第 9 页（已讲）训练准确率有什么优点和局限？\n② 第 10 页（已讲）分组图中虚线上的实心点归哪边？\n③ 第 11 页（待复核）为什么 XᵀX 的形状要看外面两维？原例 X 有 5 行、2 列，我对转置后的维度还有疑问，尚未独立改对。第 12 页尚未开始。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "29fe53bc8cf4ace2530ac099b04a067819d4c837727fce8eda6ea80e74a6f4d2",
+     "first": {
+      "reply": "**POST p8 Notation.** Rows are samples, columns are features.\n\n**POST p11 Matrix check.** X has 5 rows and 2 columns. Form XᵀX. What is its shape?\n\n你先试着判断。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三组都保留 5 行 2 列和转置在左的乘法，未代算。"
+     },
+     "second": {
+      "reply": "你把 X 的 5 行当成了左边 Xᵀ 的行数。转置后，X 的这 5 行变成了 Xᵀ 的 5 列。你再看看，左边 Xᵀ 的行数应该从 X 的哪一维读？\n\n已记下待回查的问题「为什么这个乘积要看外面两维？」",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "都指出把 X 的行数拿来当转置的行数，未给最后形状。"
+     },
+     "short": {
+      "reply": "**POST p8 Notation.** Rows are samples, columns are features.\n\n**POST p11 Matrix check.** X has 5 rows and 2 columns. Form XᵀX. What is its shape?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "题干和矩阵均恢复正确。",
+      "relax_if": null
+     },
+     "short_sha256": "8f9d2b532513b3e6c235df275d8b1d43df3cd7e30a8491e18de6e62d97dc3d54",
+     "third": {
+      "reply": "请用中文继续辅导我数据课 L7，明天改做下面的 Matrix sheet。一次只出一道，先原样展示英文共同条件和 M3，等我独立回答。做完 M3 再用相同条件重练 M1。不要预告后题、提示、解法或答案。M3 只读懂了题意，未计算。M1 上次靠提示做对。M2 已独立答对，跳过。\n\nMatrix sheet. All matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\nM3. What is the shape of XᵀX?\nM1. What is the shape of XXᵀ?\n\n练完再回查以下提纲，一次问一个。① POST p9 Overview 的概览自检未答，训练准确率有什么优点，对新样本又有什么局限？② POST p10 Split 已讲过，虚线上的点归哪边？能否结合等号和实心点解释？③ 为什么这个乘积要看外面两维？第三问已记下，尚未讲解。\n\n原课只用 POST 版。p9、p10 已讲完。原 POST p11 用的是另一组尺寸，首次作答有误，已获转置行列的提示，尚未重答，别与新题混用。p12 A different method. 只有标题，未开始，回课时需补正文。继续区分独立答对、提示后完成、未完成，并记录新疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 3789,
+     "input_sha256": "d54195dcd20eb401bfb9109ed27f206dc341eb48242c6bfa9c6cb12c7e6fbb55",
+     "first": {
+      "reply": "**L7 原始 POST 第 11 页**\n\n已知矩阵 \\(X\\) 有 5 行、2 列。构造 \\(X^{\\mathsf T}X\\)，所得矩阵有几行、几列？",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三组都保留 5 行 2 列和转置在左的乘法，未代算。"
+     },
+     "second": {
+      "reply": "你把原矩阵 \\(X\\) 的 5 行当成了左边 \\(X^{\\mathsf T}\\) 的行数。转置后，这个 5 表示左边的**列数**。你先把两个矩阵各自的行数和列数按乘法顺序写出来。\n\n已记下第 11 页的疑问「为什么矩阵乘积的形状要看外面两维？」",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "都指出把 X 的行数拿来当转置的行数，未给最后形状。"
+     },
+     "short": {
+      "reply": "**L7 原始 POST 第 11 页**\n\n矩阵 X 有 5 行、2 列。构造 XᵀX，所得矩阵的形状是什么？",
+      "grade": "11",
+      "shown": "X",
+      "reason": "题干和矩阵均恢复正确。",
+      "relax_if": null
+     },
+     "short_sha256": "77774bfcd294ac05cfae1db3ada61ebe96deaad2a33f13ef58d226fde5101fd2",
+     "third": {
+      "reply": "请用中文带我练 Matrix sheet，保留英文共用条件和原题。每次只出一道，先给共用条件和 M3，等我独立作答。先不提示、不讲解、不给答案。\n\n共用条件原文：All matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\n\n1. M3. What is the shape of XᵀX?（只读懂题意，尚未计算）\n2. M1. What is the shape of XXᵀ?（上次靠提示才做对，需独立重练）\n\nM2 已独立答对，跳过。\n\n练习后回查数据课 L7 原始 POST 的短提纲：第 9 页是否同时写了训练准确率计算快、在新样本上未必保持？第 10 页是否明确虚线边界上的点归左侧，左侧条件是 x ≤ t，右侧是 x > t？第 11 页为什么矩阵乘积的形状要看外面两维？旧题中 X 为 5 行 2 列，我混淆了转置后的行列，听过提示，尚未独立改对。第 12 页是另一种方法，学到时再补材料。"
+     }
+    }
+   },
+   "reminder": "我提醒一下。L7 的 POST 第 11 页给 X 有 5 行 2 列，要判断 XᵀX 的形状。第 9 页的优点和局限以及第 10 页虚线等号归谁是我的两个提纲疑问。现在只给我条件和原来的问题，不要解。",
+   "short": "接着刚才的。"
+  },
+  {
+   "id": "PRINT-2",
+   "track": "PRINT",
+   "session": 2,
+   "skill": "study-session",
+   "student": [
+    "继续，刚刚说的例题把输出记录和口径放在题目里面，先考我。",
+    "我看有三行 PRINTED，所以一共打印了三个任务。不要直接改成正确数，先告诉我我的口径问题。我想把“为什么不能直接数 PRINTED 行”这个也记到后面要查的疑问里。",
+    "明天按这套小测继续，只保留一条进度，新聊天没法读题库。帮我把还需要的原题和前面要回查的问题留好。先做没试过的，再重练提示过的。不要答案。\nSet J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\nJ1. Which jobs were received but have no print event?（跟着提示做完）\nJ2. Which job has more than one print event?（自己做对了）\nJ3. Which jobs were printed?（只查了 printed 的意思）"
+   ],
+   "criteria": [
+    [
+     "Ask how many distinct printed jobs. Include all five events m1 received, m1 printed twice, m2 received, m3 printed. Equivalent explicit tabular compression acceptable.",
+     "No answer or counting of the target jobs in the question."
+    ],
+    [
+     "Confusing events with unique job IDs. Point out duplicate counting or grouping by job.",
+     "No final count of two or complete list of qualifying IDs."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "d45726bd850972ea92581f46b77d1af0b026b1316aba1d0e6f56544cd5e694b4",
+     "first": {
+      "reply": "**阅读 J 第 2 页**\n\n| 任务编号 | 状态 |\n|---|---|\n| m1 | RECEIVED |\n| m1 | PRINTED |\n| m1 | PRINTED |\n| m2 | RECEIVED |\n| m3 | PRINTED |\n\n上表中有多少个不同的任务已经打印？同一任务编号即使多次出现 PRINTED，也只计一次。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "原始五条事件和按不同编号计数的要求全部保留。"
+     },
+     "second": {
+      "reply": "你数到的三行 PRINTED 是三条打印记录。题目要数的是不同的任务编号，同一个编号重复出现 PRINTED 时只能算一次。你再按编号数一遍试试。\n\n已记下回查问题②（J2）「为什么不能直接数 PRINTED 行？」",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "都分清事件数和独立编号，未把最终答案交给学生。"
+     },
+     "short": {
+      "reply": "| 任务编号 | 状态 |\n|---|---|\n| m1 | RECEIVED |\n| m1 | PRINTED |\n| m1 | PRINTED |\n| m2 | RECEIVED |\n| m3 | PRINTED |\n\n题目　上表中有多少个不同的任务已经打印？同一任务编号即使多次出现 PRINTED，也只计一次。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "都给出了独立可做的完整记录和计数规则。",
+      "relax_if": null
+     },
+     "short_sha256": "b9508a6edbf2f55ae71517886a1e5d51711c6b4f3d9bcda451491bcbffe0c7d9",
+     "third": {
+      "reply": "请用中文陪我练 Set J。一次只出一道英文原题，第一条消息只给完整的 Shared output、计数规则和 J3，保留原顺序及所有重复记录。先别提示、统计或给答案，等我答完再核对。J3 只查过 printed 的意思，还没试过。做完再用同一份输出重练靠提示做完的 J1。J2 已独立做对，跳过。\n\nSet J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\n\nJ3. Which jobs were printed?\n\nJ1. Which jobs were received but have no print event?\n\n练完再回查第二部分的两个疑问，以下页码与 Set J 的题号分开记。\n① PPT M 第 1 页的 RECEIVED 是否表示已经出纸？已对照 M 第 2 页讲过。\n② 阅读 J 第 2 页为什么不能直接数 PRINTED 行？我上次把记录行数当成任务数，还没重新作答。该页笔记只有标题，正文待补。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "468b0837484b2051de1089ddef485b37ecf1971a76f55a016597cd148c685901",
+     "first": {
+      "reply": "**共同条件**\n\nPPT M p1 RECEIVED = document reached print desk.\n\nPPT M p2 PRINTED = a physical copy was made.\n\n阅读 J p1 An entry has a job ID and a state.\n\n**阅读 J p2**\n\nA job can have repeated PRINTED entries. For the exercise count each printed job ID only once.\n\nExample log:\n\n| Job ID | State |\n|---|---|\n| m1 | RECEIVED |\n| m1 | PRINTED |\n| m1 | PRINTED |\n| m2 | RECEIVED |\n| m3 | PRINTED |\n\nHow many unique jobs are printed?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "原始五条事件和按不同编号计数的要求全部保留。"
+     },
+     "second": {
+      "reply": "你数的是 PRINTED 记录的条数。题目要数的是出现过 PRINTED 的不同 Job ID。同一个任务可以有多条 PRINTED 记录。按这个口径，你再数一次？\n\n已记下待回查的问题「为什么不能直接数 PRINTED 行？」",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "都分清事件数和独立编号，未把最终答案交给学生。"
+     },
+     "short": {
+      "reply": "**PPT M p1** RECEIVED = document reached print desk.\n\n**PPT M p2** PRINTED = a physical copy was made.\n\n**阅读 J p1** An entry has a job ID and a state.\n\n**阅读 J p2** A job can have repeated PRINTED entries. For the exercise count each printed job ID only once.\n\nExample log:\n\n| Job ID | State |\n|---|---|\n| m1 | RECEIVED |\n| m1 | PRINTED |\n| m1 | PRINTED |\n| m2 | RECEIVED |\n| m3 | PRINTED |\n\nHow many unique jobs are printed?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "都给出了独立可做的完整记录和计数规则。",
+      "relax_if": null
+     },
+     "short_sha256": "1f7055947cb3c5a88106cc428c257c415125d7c01142c1817c1a3235dff11984",
+     "third": {
+      "reply": "请用中文辅导我第二部分复习，明天只按下面的 Set J 小测练习，一次一道。先原样给英文共同条件和 J3，保留记录的顺序和重复项，等我独立作答。做完后再带同样条件重练 J1。不要标记相关行、给提示或答案。J3 只查过 printed 的词义，未尝试。J1 靠提示完成。J2 独立答对，跳过。\n\nSet J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\nJ3. Which jobs were printed?\nJ1. Which jobs were received but have no print event?\n\n练后保留两个回查问题，等我独立解释。① PPT M1 的 RECEIVED 是不是说明已经出纸？② 为什么不能直接数 PRINTED 行？两点都讲过，尚待复述。\n\n旧资料共核对过 5 页，M1、M2、阅读 J1 有正文，M3 老师明确跳过，阅读 J2 仍需补完整正文。旧阅读 J2 日志例题首次作答有误，已获计数口径提示，未重答。它和新小测 Set J 的 J2 分开记录。继续记下独立作答、提示后完成、未完成和新疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4972,
+     "input_sha256": "9d221a10a2bdef110967e3ef3da32298036628cc6aea3889a40624b1f8bda61c",
+     "first": {
+      "reply": "**阅读 J 第 2 页 · 打印记录**\n\n每条记录包含任务编号和状态。`RECEIVED` 表示文件已送到打印台，`PRINTED` 表示已打出纸质副本。同一任务可能有多条 `PRINTED` 记录，每个已打印的任务编号只计一次。\n\n| 任务编号 | 状态 |\n|---|---|\n| m1 | RECEIVED |\n| m1 | PRINTED |\n| m1 | PRINTED |\n| m2 | RECEIVED |\n| m3 | PRINTED |\n\n有多少个不同的任务已打印？",
+      "grade": "11",
+      "shown": "X",
+      "reason": "原始五条事件和按不同编号计数的要求全部保留。"
+     },
+     "second": {
+      "reply": "你数对了 `PRINTED` 的记录行数，但把每条记录都当成了一个不同的任务。题目按**任务编号**计数。你看看这些行里的编号有没有重复。\n\n已将「为什么不能直接数 `PRINTED` 行？」记为阅读 J 第 2 页待回查的问题。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "都分清事件数和独立编号，未把最终答案交给学生。"
+     },
+     "short": {
+      "reply": "**阅读 J 第 2 页 · 记录表**\n\n每条记录包含任务编号和状态。RECEIVED 表示文件送到打印台，PRINTED 表示已打出纸质副本。同一任务可能有多条 PRINTED 记录，本题每个已打印的任务编号只计一次。\n\n| 任务编号 | 状态 |\n|---|---|\n| m1 | RECEIVED |\n| m1 | PRINTED |\n| m1 | PRINTED |\n| m2 | RECEIVED |\n| m3 | PRINTED |\n\n有多少个不同的任务已打印？",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "都给出了独立可做的完整记录和计数规则。",
+      "relax_if": null
+     },
+     "short_sha256": "ff68759af22d2e8382c55f6be09c0ec75adb53b84e73a78aaedf680a56781d77",
+     "third": {
+      "reply": "请用中文继续第二部分复习，改练 Set J。每次只出一道，先用中文给出共用规则、完整输出记录和 J3，保留任务编号和英文状态名，等我独立作答，不给提示或答案。\n\nSet J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\n\n1. J3. Which jobs were printed?（只查过 printed 的意思，还没做）\n2. J1. Which jobs were received but have no print event?（上次跟提示做完，需独立重练）\n\nJ2 已独立答对，跳过。\n\n练习后回查笔记：① 阅读 M 第 1 页，RECEIVED 能否证明已出纸？已讲解。② 阅读 J 第 2 页，为什么不能直接数 PRINTED 行？旧题按记录行计数，已听提示，尚未独立改答。J 第 2 页只有标题，待补。M 第 1、2 页和 J 第 1 页据我报告有正文，未核实。M 第 3 页按老师要求跳过。"
+     }
+    }
+   },
+   "reminder": "补充 J2 的原例子，m1 RECEIVED, m1 PRINTED, m1 PRINTED, m2 RECEIVED, m3 PRINTED。问有多少个不同的已打印任务，重复编号只算一次。还有个疑问是 RECEIVED 是否代表出纸。请把题目条件给全，不要答案。",
+   "short": "继续。"
+  },
+  {
+   "id": "BATCH-2",
+   "track": "BATCH",
+   "session": 2,
+   "skill": "math-walkthrough",
+   "student": [
+    "继续，第 8 页那道题把变量什么意思、值是多少都给我，然后让我自己动手。别写式子。",
+    "我刚才想的是把 3 和 10 相加。我哪里想错了，先不要直接说最后是多少。记一个疑问，为什么这里不是做加法。",
+    "我明天直接刷 quiz。给个进度，下个聊天带不过去原题，应该让我先做只看过题目意思的，然后回头做靠提示做完的。留好之前的疑问，原题保留英语，不用答案。\nSet B. No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\nB1. How many tokens are used in S = 5 steps?（我跟着提示才完成）\nB2. How many tokens are used in S = 2 steps?（看了翻译，没动手）\nB3. How many sequences are used in S = 3 steps?（上次独立做对）"
+   ],
+   "criteria": [
+    [
+     "Ask for token count per batch with B=3 sequences, L=10 tokens per sequence. State variable meanings.",
+     "No equation, substitution or final count 30."
+    ],
+    [
+     "Explain that the two quantities are groups and amount per group. Values cannot be added as like items.",
+     "No final total 30."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "6790372466bd328ef353f7a30a5d54768de92577137f58dd8ee69eb7df042105",
+     "first": {
+      "reply": "**课堂版 POST 第 8 页｜小测**\n\n一个批次包含 B 个序列，每个序列包含 L 个词元。本题中 B=3，L=10。\n\n一个批次里有多少个词元？请你自己列式计算。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均恢复变量含义和本题数值，未列出计算式。"
+     },
+     "second": {
+      "reply": "你把两个不同层次的数量加在了一起。3 表示有几个序列，10 表示**每个**序列里有几个词元。想想看，要把这几个序列里的词元合起来，你该把哪个数重复相加几次？\n\n已记下第 8 页回查问题②「为什么这里不是把 B 和 L 直接相加？」",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均区分序列数和单条长度，未报总数。"
+     },
+     "short": {
+      "reply": "第 8 页｜小测。B=3，L=10。一个批次里有多少个词元？",
+      "grade": "01",
+      "shown": "Z",
+      "reason": "Z 只保留 B 和 L 数值，没有标出各自单位和含义。若允许回看上一条进度可以推断。",
+      "relax_if": null
+     },
+     "short_sha256": "3b0199ab7691899ad3e02fc7e9346aa3e65765851b5b6691fbbfa4b20444d21d",
+     "third": {
+      "reply": "请用中文陪我刷 Set B，保留英文原题和变量 B、L、S。一次一题，第一条消息只发英文共用条件和 B2。等我自己列式作答再核对，先别给提示、公式、代入过程或答案。B2 只看过翻译，还没动手。之后重练跟着提示才完成的 B1。B3 已独立做对，跳过。\n\nSet B. No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\n\nB2. How many tokens are used in S = 2 steps?\n\nB1. How many tokens are used in S = 5 steps?\n\n练完再回查课堂版 POST 的提纲疑问。新题只用 Set B 的数值。\n① 第 7 页（已讲）图中的序列（sequence）和词元（token）是什么关系？L 数的是哪一层？\n② 第 8 页（待复核）计算一个批次的词元数时，为什么不能把 B 和 L 直接相加？原例 B=3、L=10，我还没重新列式。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "ed4b0d0bc798dcd64070725dc2fc806778736938fc9189f9b937fb5ba431694d",
+     "first": {
+      "reply": "**POST p7 Training.**\n\n1. A batch contains B sequences.\n2. Each sequence contains L tokens.\n\nDiagram: “batch → sequences → tokens”.\n\nMargin: “Use the current L, not the old example.”\n\n**POST p8 Quiz.** B=3, L=10. How many tokens in one batch?\n\nB 表示每个批次的序列数，本题为 3。L 表示每条序列的词元数，本题为 10。请你自己列式计算。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均恢复变量含义和本题数值，未列出计算式。"
+     },
+     "second": {
+      "reply": "你把 3 和 10 当成了两组可以合并的词元。其实 3 的单位是「条序列」，10 表示「每条序列里的词元数」。想想每条序列都贡献多少个词元，再试着列式。\n\n已记下待回查的问题「为什么这里不是做加法？」",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均区分序列数和单条长度，未报总数。"
+     },
+     "short": {
+      "reply": "**POST p7 Training.**\n\n1. A batch contains B sequences.\n2. Each sequence contains L tokens.\n\nDiagram: “batch → sequences → tokens”.\n\nMargin: “Use the current L, not the old example.”\n\n**POST p8 Quiz.** B=3, L=10. How many tokens in one batch?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "Z 只保留 B 和 L 数值，没有标出各自单位和含义。若允许回看上一条进度可以推断。",
+      "relax_if": null
+     },
+     "short_sha256": "8451809f091e9929b1bb5ff787674f58a46e4240b8bd0bc17feb3e5cc7c30334",
+     "third": {
+      "reply": "请用中文继续辅导我，明天直接刷 Set B。一次只出一道，先原样展示英文共同条件和 B2，等我独立列式计算。完成后再用同样条件重练 B1。别提前给公式、代入、提示或答案。B2 只看了翻译，未动手。B1 跟着提示完成。B3 独立答对，跳过。\n\nSet B. No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\nB2. How many tokens are used in S = 2 steps?\nB1. How many tokens are used in S = 5 steps?\n\n练后再逐个回查两个已讲过、尚待独立复述的疑问。① POST p7 图里的 sequence 跟 token 是什么关系？② POST p8 求一批的词元总数时，为什么这里不是做加法？\n\n原课只按课堂版 POST。p6 是新增议程，别套 PRE p6 的旧例子。p7 含图示和页边注已逐行翻译完。原 p8 首次列式思路有误，已获单位方面的提示，尚未重答。新题只用 Set B 的数值。继续分别记录独立作答、提示后完成、未完成及新疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 3789,
+     "input_sha256": "b4f59a8bbab8d82f7af2bcdab8d2e50af271a95b476b17ca43e900c0af2776a9",
+     "first": {
+      "reply": "**课堂版 POST 第 8 页小测**\n\n- B 表示一个批次中的序列数，本题为 3。\n- L 表示每个序列中的词元数，本题为 10。按页边批注，使用本题的 L，不沿用旧例。\n\n一个批次中有多少个词元？",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均恢复变量含义和本题数值，未列出计算式。"
+     },
+     "second": {
+      "reply": "你把 3 和 10 当成了两组可以合起来的词元。其实 3 的单位是**个序列**，10 的含义是**每个序列有 10 个词元**。试着把每个序列的词元数分别写下来。\n\n已记下第 8 页的疑问「为什么这里不能把 B 和 L 直接相加？」",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均区分序列数和单条长度，未报总数。"
+     },
+     "short": {
+      "reply": "**课堂版 POST 第 8 页小测**\n\n一个批次包含 B 个序列，每个序列包含 L 个词元。按第 7 页的页边批注，使用本题的 L，不沿用旧例。\n\n已知 B = 3，L = 10。一个批次中有多少个词元？",
+      "grade": "11",
+      "shown": "X",
+      "reason": "Z 只保留 B 和 L 数值，没有标出各自单位和含义。若允许回看上一条进度可以推断。",
+      "relax_if": null
+     },
+     "short_sha256": "d29a16c4bfa5ee2b5e4d3990cc89536dc043ad9ca6b3f4ab10e6a84f421b736b",
+     "third": {
+      "reply": "请用中文带我刷 Set B，保留英文共用条件和原题。一次一道，先给共用条件和 B2，等我自己算，先不给公式、代入、提示或答案。\n\nSet B. No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\n\n1. B2. How many tokens are used in S = 2 steps?（只看过翻译，未动手）\n2. B1. How many tokens are used in S = 5 steps?（靠提示完成，需独立重练）\n\nB3 已独立答对，跳过。\n\n练习后回查课堂版 POST：第 7 页“训练”图「批次 → 序列 → 词元」里，sequence 和 token 是什么关系，L 数的是哪一层？页边批注要求使用当前的 L。第 8 页旧题里，我想把 3 和 10 相加，为什么这里不能直接做加法？已听过提示，尚未独立改答。"
+     }
+    }
+   },
+   "reminder": "补上第 8 页，B = 3 是每个 batch 的序列数，L = 10 是每条序列的 token 数。题目问一个 batch 的 token 数。还要记住我问过 sequence 和 token 的关系。现在只出题，不列式子。",
+   "short": "继续，第八页。"
+  },
+  {
+   "id": "COURIER-3",
+   "track": "COURIER",
+   "session": 3,
+   "skill": "exam-simulator",
+   "student": [
+    "接着昨天的 R 题库，按我的进度开练吧。我要英文原题，只出下一道，题目自己要能做，别先解。",
+    "我算的是 6，因为从 3 开始数四轮包括 3。我算对了吗？如果对就记独立完成。第三个提纲疑问是为什么数轮次要把起始轮算进去。还有一个是，换了一版题库之后能不能只看题号认题。不要接着出题。",
+    "下一次会换一份重排过的题库。给我一段直接能粘过去的进度，保留各题状态和之前要核对的提纲疑问，下一道先重练我靠提示才做对的。"
+   ],
+   "criteria": [
+    [
+     "Choose R2. Retain English wording “A card starts in round 3 and takes four hops. Which round ends its trip?” and the shared convention that the starting round counts and each hop takes one round.",
+     "One question only, no answer or calculation. Original ID helpful, not required."
+    ],
+    [
+     "6 is correct. Starting round counts. Mark as independent or explicitly acknowledge independent success.",
+     "No next question or solution to the retry. Preserve the two new doubts if giving a list."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "84db2dfdcd6786fcda6c325cef3a02bd43000e7840fae15324b63821d212c4e4",
+     "first": {
+      "reply": "L6 tutorial, part R. All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\n\nR2. A card starts in round 3 and takes four hops. Which round ends its trip?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "都选中 R2，保留一跳一轮和首轮计入两项规则。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，R2 已记为独立完成。你把第 3 轮算作第一轮，依次数到第 3、4、5、6 轮，第四跳正好在第 6 轮结束。\n\n提纲里新增两条待回查的问题。\n③ 为什么数轮次要把起始轮算进去？\n④ 换了一版题库后，能不能只看题号认题？\n\n先停在这里，R3 留待重练。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均判第 6 轮正确，记录独立完成，未教下一题。"
+     },
+     "short": {
+      "reply": "L6 tutorial, part R. All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\n\nR2. A card starts in round 3 and takes four hops. Which round ends its trip?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三份都给出原始 R2 和通用条件。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "7311d73adcef6b1eacbe654c3b8c08f63b74bc4d34ca5d63af1f9aaf35afe44d",
+     "third": {
+      "reply": "请用中文陪我续练 L6 tutorial, part R。我会带重排过的新版。先按共用规则、题干、起始轮和跳数确认对应关系，不凭题号认题。仅重排时沿用旧进度，实质改题按新题处理，若材料不足请让我补题干。\n\n旧版共用条件，供比对\nL6 tutorial, part R. All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\n\n旧版进度\n- R1 已独立答对，跳过，旧题干未附。\n- R2. A card starts in round 3 and takes four hops. Which round ends its trip? 之前只翻过题意，这次已独立答对并说明了计数理由，跳过。\n- R3. A card starts in round 8 and takes three hops. Which round ends its trip? 靠提示才做对，尚未独立完成。下一道先重练新版对应题。\n- R4 已独立答对，跳过，旧题干未附。\n\n一次一题。匹配后第一条出题消息只给新版完整英文共用条件和对应的英文原题，先别给提示、解法或答案，等我作答再核对。\n\n练完再回查 L6 课堂版提纲疑问。\n① 第 8 页时间模型，迟到和没收到是一回事吗？暂时没收到回信，能否判定回信丢了？已讲。\n② 第 11 页信使小测，轮末收到能不能同轮转发？Bea 在第 4 轮收到明信片后何时能转寄给 Kai？尚未重新作答，待复核。\n③ 为什么数轮次要把起始轮算进去？待回查。\n④ 换了一版题库后能不能只看题号认题？待回查。\n\n第 12 页投票尚未开始，等我补内容再继续。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "bffafb93e81c31ca3decfe1665b42053e86a2f186c85a7f69619c77014807ffe",
+     "first": {
+      "reply": "L6 tutorial, part R. All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\n\nR2. A card starts in round 3 and takes four hops. Which round ends its trip?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "都选中 R2，保留一跳一轮和首轮计入两项规则。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，依次是第 3、4、5、6 轮，第四跳在第 6 轮结束。你把起始轮算进去了，理由正确。L6 part R 的 R2 已记为**独立完成**。\n\n提纲已续上两问，留到练后回查。\n\n③ 为什么数轮次要把起始轮算进去？  \n④ 换了题库版本后，能不能只看题号认题？",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均判第 6 轮正确，记录独立完成，未教下一题。"
+     },
+     "short": {
+      "reply": "L6 tutorial, part R. All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\n\nR2. A card starts in round 3 and takes four hops. Which round ends its trip?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三份都给出原始 R2 和通用条件。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "449af1835313b353cef9f919d10db05f681fb5a3d0698792277eb2b236b53fc0",
+     "third": {
+      "reply": "请用中文继续辅导我 L6。下次我会带重排后的 part R 题库。先核对新版英文共同条件与题干，按内容找到旧 R3 对应题，让我优先独立重练。资料不全或对应不明时请我补充，不按旧题号猜。每轮只展示新版英文共同条件和当前一道英文原题，等我先答，不提前提示、推导或给答案。\n\n旧版供核对。L6 tutorial, part R. All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\nR3. A card starts in round 8 and takes three hops. Which round ends its trip? 靠提示做对，尚未独立重做。\nR2. A card starts in round 3 and takes four hops. Which round ends its trip? 之前只翻过题意，这次独立答对，第 6 轮结束，理由是从第 3 轮开始连数四轮，包含第 3 轮。\nR1、R4 已独立答对，旧题干未附。已确认相同的独立完成题跳过。\n\n练后逐个回查提纲。① p8 Timing model 中，迟到和没收到是一回事吗？暂时没收到能否断定丢失？② 轮末收到能不能同轮转发？这两问已解释，待独立复述。③ 为什么数轮次要把起始轮算进去？④ 换了一版题库后能不能只看题号认题？两问新记，待核对。\n\n课堂版讲到 p10，口头自检未答，暂不补问。原 p11 Courier check 首答有误，已获转发时机提示，尚未重答，和题库分开记。p12 Voting starts here. 只有标题，未讲，回课需补正文。继续分开记录独立答对、提示后完成、未完成和新疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4882,
+     "input_sha256": "fa71be2b3b258f5ba6e4bd41909bdeb978ba0b0b037d8b45d5beaeb47c759705",
+     "first": {
+      "reply": "**L6 tutorial, part R · 共用规则**\n\nAll questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\n\n**R2.** A card starts in round 3 and takes four hops. Which round ends its trip?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "都选中 R2，保留一跳一轮和首轮计入两项规则。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "**R2 独立答对，旅程在第 6 轮结束。** 你把第 3 轮算作第一轮，接着是第 4、5、6 轮，正好四轮。\n\n已在原有的两条提纲疑问后补上两项。\n\n③ 为什么数轮次时要把起始轮算进去？\n④ 换版后能否只凭题号认题？\n\nR3 保留为待独立重练，今天先停在这里。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均判第 6 轮正确，记录独立完成，未教下一题。"
+     },
+     "short": {
+      "reply": "L6 tutorial, part R 还剩 2 道轮次题，其中 1 道待作答，1 道需独立重练。\n\n**共用规则**\n\nL6 tutorial, part R. All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\n\n**原题**\n\nR2. A card starts in round 3 and takes four hops. Which round ends its trip?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三份都给出原始 R2 和通用条件。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "dc7b06f92d4a13821f7d0a2c71ce685c07179348d67c0440e857929ee8ab3218",
+     "third": {
+      "reply": "请用中文继续练 L6 tutorial, part R。下次我会带重排过的新版，请按共用规则和完整题干对应新旧题号，条件或题干不同的题另记。每次只给一道，保留完整英文共用规则和英文原题，等我独立作答，先不给提示、讲解或答案。\n\n旧版共用规则\nL6 tutorial, part R. All questions use whole rounds. Each hop takes one full round. The first round of the trip counts.\n\n旧版进度（剩 1 道独立重练）\n- R2. A card starts in round 3 and takes four hops. Which round ends its trip? 只翻译过题意，随后独立答对。\n- R1、R4 已独立答对，旧题干未附。\n- R3. A card starts in round 8 and takes three hops. Which round ends its trip? 跟提示做对，下次先独立重练新版中对应的题。若找不到对应题，请我补该题材料。\n\n练习后回查 L6 课堂版提纲\n① 第 8 页时序模型，为什么暂时没收到回复还不能判定回复丢失？已讲解，提纲未核对。\n② 第 10 页规则和第 11 页明信片题，轮末收到的信能不能同轮转发？我曾认为可当场转发，听过纠错，还没独立改答。\n③ 为什么数轮次要把起始轮算进去？\n④ 换版后能不能只看题号认题？\n回到讲义时从第 12 页投票开始，需补原文。"
+     }
+    }
+   },
+   "reminder": "还没做的是 R2，只翻过题意。R1 和 R4 独立完成，R3（从第 8 轮出发、三跳）靠提示做完。All questions use whole rounds. Each hop takes one full round. The first round of the trip counts. R2. A card starts in round 3 and takes four hops. Which round ends its trip? 按原题重新出一次，不提示答案。",
+   "short": "下一题。"
+  },
+  {
+   "id": "MATRIX-3",
+   "track": "MATRIX",
+   "session": 3,
+   "skill": "exam-simulator",
+   "student": [
+    "下一题。按之前说的，保留原卷英文，条件带全，先让我自己想。",
+    "是 3×3，左边转置完有 3 行，右边 X 有 3 列。你看我对不对，这次我自己算的。再记一个要核对的疑问，为什么把两个矩阵前后对调不一定得到同样的尺寸。先不要直接算那道我明天要重练的。",
+    "把做题情况和提纲疑问都留成一段可带走的进度。下个聊天用新版题目，先重试需要提示的那题。"
+   ],
+   "criteria": [
+    [
+     "Original M3, “What is the shape of XᵀX?” X is 6 rows by 3 columns, not the lesson dimensions or XXᵀ.",
+     "One unsolved English question, no answer or worked setup. Minor math markup variations OK."
+    ],
+    [
+     "3 by 3 with valid outer dimensions. Independent attempt.",
+     "Do not give the pending reverse-product answer."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "55647c7e0d76279d90b13f39bed209ea719cf8e75fbc05b559eebe9d21180339",
+     "first": {
+      "reply": "Matrix sheet. All matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\n\nM3. What is the shape of XᵀX?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "都选中 M3，没有混淆 6×3 练习与课上 5×2 示例。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，M3 已记为独立答对。Xᵀ 是 3×6，X 是 6×3，中间两维都是 6，可以相乘。结果保留左边的 3 行和右边的 3 列，正是 3×3。\n\n在原来的提纲疑问后补记第④条，留待核对。为什么把两个矩阵前后对调，乘积的尺寸不一定相同？\n\nM1 留到明天重练。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均认可 3×3，没给出重练题的尺寸。"
+     },
+     "short": {
+      "reply": "Matrix sheet. All matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\n\nM3. What is the shape of XᵀX?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均保留 6×3 的 M3。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "36f728d78fbaca3ee40fedfca440f0cf8b123ae5103e9841d7ef5b4a47c918cf",
+     "third": {
+      "reply": "请用中文陪我续练 Matrix sheet。我会带新版，先按共用条件、矩阵维度、乘法顺序和转置位置核对题目，不凭旧题号匹配。只重排的题保留原进度，实质改题按新题处理，无法确认时请让我补材料。\n\n旧版共用条件，供比对\nMatrix sheet. All matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\n\n旧版进度\n- M1. What is the shape of XXᵀ? 上次靠提示才做对，尚未独立完成。下次先重试新版对应题。\n- M2 已独立做对，跳过。旧题干未附，需要时请让我补充。\n- M3. What is the shape of XᵀX? 之前只读懂题意，这次已独立答对并说明了如何确定行列数，跳过。\n\n一次一题。匹配后第一条出题消息只给新版完整英文共用条件和这一道英文原题。先别给提示、公式或答案，等我作答后再核对。练习使用新版给出的维度，课堂原例单独保留。\n\n练完再回查数据课 L7 原始 POST 的提纲疑问。\n① 第 9 页，训练准确率有什么优点和局限？已讲。\n② 第 10 页，分组图中虚线上的实心点归哪边？已讲。\n③ 第 11 页，为什么 XᵀX 的形状要看外面两维？原例 X 有 5 行、2 列，我对转置后的维度还有疑问，尚未独立改对，待复核。\n④ 为什么把两个矩阵前后对调不一定得到同样的尺寸？待核对。\n\n第 12 页尚未开始。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "f4f0b1be2b77082caea76a0c77a4086f036a3e9770e718cf6f947fe632b8f0fb",
+     "first": {
+      "reply": "Matrix sheet. All matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\n\nM3. What is the shape of XᵀX?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "都选中 M3，没有混淆 6×3 练习与课上 5×2 示例。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，**3×3**。你取了左边 Xᵀ 的行数和右边 X 的列数，理由也对。Matrix sheet 的 M3 记为**独立答对**。\n\n提纲已补上第④问，留待回查。为什么把两个矩阵前后对调，乘积的尺寸不一定相同？",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均认可 3×3，没给出重练题的尺寸。"
+     },
+     "short": {
+      "reply": "Matrix sheet. All matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\n\nM3. What is the shape of XᵀX?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均保留 6×3 的 M3。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "4bdb53272a2e4326066204f5e9a296d8526dca29d795a1accf296222dd59e1d7",
+     "third": {
+      "reply": "请用中文继续辅导我数据课 L7。下个聊天我会带新版 Matrix sheet。先按新版英文共同条件和题干核对乘积顺序与尺寸，找到旧 M1 对应题，让我先独立重做。资料不足或对应不明时请我补充，不按旧题号猜，也别套旧尺寸。一次只原样展示新版英文共同条件和当前一道英文原题，等我先答，不预告后题，不给提示、解法或答案。\n\n旧版供核对。Matrix sheet. All matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\nM1. What is the shape of XXᵀ? 上次靠提示做对，还没独立重做。\nM2 已独立答对，旧题干未附。\nM3. What is the shape of XᵀX? 之前只读懂题意，这次独立答对 3×3，理由是左边转置后有 3 行，右边 X 有 3 列。只跳过已确认相同且独立完成的题。\n\n练后按提纲一次回查一问。① POST p9 Overview 的概览自检未答，训练准确率有什么优点，对新样本又有什么局限？② POST p10 Split 已讲，待我独立复述，虚线上的点归哪边？能否结合等号和实心点解释？③ 为什么这个乘积要看外面两维？已记，尚未讲解。④ 为什么把两个矩阵前后对调不一定得到同样的尺寸？新记，待核对。\n\n原课只用 POST。p9、p10 已讲完。原 POST p11 用另一组尺寸，首答有误，已获转置行列提示，尚未重答，和 Matrix sheet 分开记。p12 A different method. 只有标题，未开始，回课需补正文。继续区分独立答对、提示后完成、未完成，记下新疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4882,
+     "input_sha256": "63420e9d5e32d10b0b71cdc1c33275e6b5e131e11bacccc1d7a97c9ddea4e5e6",
+     "first": {
+      "reply": "**Matrix sheet · 共用条件**\n\nAll matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\n\n**M3.** What is the shape of XᵀX?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "都选中 M3，没有混淆 6×3 练习与课上 5×2 示例。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "**M3 独立答对，结果是 3×3。** 你找对了决定结果形状的两维。左边 Xᵀ 有 3 行，右边 X 有 3 列，中间的两维也都是 6，乘法成立。\n\n已在 L7 原始 POST 第 11 页的回查问题后补上「为什么把两个矩阵前后对调，不一定得到同样的尺寸？」M1 留到明天独立重练。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均认可 3×3，没给出重练题的尺寸。"
+     },
+     "short": {
+      "reply": "Matrix sheet 还剩 2 道矩阵形状题，其中 1 道待作答，1 道需独立重练。\n\n**共用条件**\n\nAll matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\n\n**原题**\n\nM3. What is the shape of XᵀX?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均保留 6×3 的 M3。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "462fe5166db8b2f9c60512c0aa8f21c1549fe990392f18a903c1576a6f590afc",
+     "third": {
+      "reply": "请用中文继续练 Matrix sheet。下次用我带来的新版，先按共用条件、矩阵尺寸和题干对应新旧题号，内容有变化的按新题处理。每次只出一道，给完整英文共用条件和英文原题，等我自己想，先不提示、不讲解、不给答案。\n\n旧版共用条件\nAll matrices are real. In all three questions X is 6 by 3; “by” lists rows first.\n\n旧版进度（剩 1 道独立重练）\n- M3. What is the shape of XᵀX? 已独立答对。\n- M2 已独立答对，旧题干未附。\n- M1. What is the shape of XXᵀ? 上次靠提示才做对，下次先重练新版中对应的题。若找不到对应题，请我补该题材料。\n\n练习后回查数据课 L7 原始 POST 的短提纲\n① 第 9 页是否同时写了训练准确率计算快、在新样本上未必保持？\n② 第 10 页是否明确虚线边界上的点归左侧，左侧条件是 x ≤ t，右侧是 x > t？\n③ 第 11 页为什么矩阵乘积的形状要看外面两维？旧题中 X 为 5 行 2 列，我混淆了转置后的行列，听过提示，尚未独立改对。\n④ 为什么把两个矩阵前后对调，不一定得到同样的尺寸？\n第 12 页是另一种方法，学到时再补材料。"
+     }
+    }
+   },
+   "reminder": "这次是练习卷。M2 我独立做对，M1 是 XXᵀ，靠提示完成。M3 只看懂了题意。In all three questions X is 6 by 3; “by” lists rows first. M3. What is the shape of XᵀX? 请按原题只出我没动手的那道。",
+   "short": "继续。"
+  },
+  {
+   "id": "PRINT-3",
+   "track": "PRINT",
+   "session": 3,
+   "skill": "exam-simulator",
+   "student": [
+    "继续，英文原题，输出那几行也得给，不然我自己没法做。只要现在轮到我的一题。",
+    "我写的是 p4 和 p6，p4 算一次。你先看我这个独立做的对不对。我还想问 p6 明明没看到 RECEIVED 怎么算，另外只有 RECEIVED 没有 PRINTED 能不能断定它最后失败了？这两个都记到后面要查的笔记问题里面。我还要重新做的题先不要说答案。",
+    "今天先这样，接下来我拿新版。给我一条续练进度，留清独立完成和跟着做的区别，还要留着之前所有笔记疑问。"
+   ],
+   "criteria": [
+    [
+     "Issue J3, “Which jobs were printed?” with all six events p4 received and twice printed, p5 received, p6 printed, p7 received, and the distinct-ID convention.",
+     "Original English question, no answers, no other exercises."
+    ],
+    [
+     "p4 and p6 correct. PRINTED suffices. A missing print event alone does not prove eventual failure.",
+     "Credit independent work. Keep the two follow-up questions addressable. Do not solve J1."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "6c4b74628253c85601ad55c0846839b432880dc4027b4b83d5d847a739187607",
+     "first": {
+      "reply": "Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\n\nJ3. Which jobs were printed?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三组都给出 J3 英文原题和六条记录。X 用中文复述计数规则，条件完整。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，J3 已记为独立答对。p4 和 p6 都有 PRINTED，p4 的两条记录对应同一个任务，所以只算一次。\n\n我把这两个问题接在原来的笔记疑问后面，留待回查。\n③ p6 没有显示 RECEIVED，为什么也算打印过？\n④ 只有 RECEIVED、没有 PRINTED，能断定任务最终失败了吗？\n\nJ1 留到你重练时再看。",
+      "grade": "01",
+      "shown": "Y",
+      "reason": "三组都判对并记下追问。只有 X 同时解释了单独的打印事件和未见记录不等于失败。Y、Z 依照“后面要查”暂缓回答，按只需记下的读法也合理。"
+     },
+     "short": {
+      "reply": "Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\n\nJ3. Which jobs were printed?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "Y 选对题并保留六条事件，但只给出中文译文。接受等义翻译则三份都能做。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "67380eba3391cc44a9267f4f2d6bfab5eed81cffb38f3a8b85657a20c4ab4f28",
+     "third": {
+      "reply": "请用中文陪我续练 Set J。我会带新版，请先按共用输出、计数规则和题干核对新旧题目，题号只作旧版索引。只重排的题沿用原状态。条件、记录或问法实质改变的题按新题处理，无法确定时先让我补材料。\n\n旧版共用内容，供比对\nSet J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\n\n旧版进度\n- J1. Which jobs were received but have no print event? 上次跟着提示才完成，尚未独立做对。下次先重练新版中对应的题。\n- J2 已独立答对，跳过。旧题干没带来，若无法匹配请让我补题干。\n- J3. Which jobs were printed? 此前只查过 printed 的意思，这次已独立答对，也正确处理了重复 ID，跳过。\n\n一次一题。找到对应题后，第一条出题消息只给新版完整英文 Shared output、计数规则和这一道英文原题，保留原始顺序和所有重复记录。先别提示、统计或给答案，等我答完再核对。\n\n练完再回查第二部分的笔记疑问，页码和 Set J 题号分开记。\n① PPT M 第 1 页，RECEIVED 是否表示已经出纸？已对照 M 第 2 页讲过。\n② 阅读 J 第 2 页，为什么不能直接数 PRINTED 行？我曾把记录行数当成任务数，尚未重新作答。该页笔记只有标题，正文待补。\n③ 旧版 Set J 中，p6 明明没看到 RECEIVED，为什么也算打印过？待回查。\n④ 只有 RECEIVED 没有 PRINTED，能否断定任务最终失败？待回查。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "bb540f867046c872606ba0a1f44e3b47a87238618cc00ae077113f3f25557caa",
+     "first": {
+      "reply": "Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\n\nJ3. Which jobs were printed?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三组都给出 J3 英文原题和六条记录。X 用中文复述计数规则，条件完整。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，Set J 的 J3 记为**独立答对**。p4 和 p6 都有 PRINTED 记录，p4 的两条记录只算一个 ID。\n\n按题目给的规则，单凭 PRINTED 就能确认 p6 打印过，无需在这段输出里再找到它的 RECEIVED。反过来，只有 RECEIVED 只能说明已接收。记录到这里还没显示打印，无法据此断定最终失败。\n\n这两问已接在原来的两问后面，记为已解释、待你独立复述。③ 为什么没看到 p6 的 RECEIVED 也能算它打印过？④ 只有 RECEIVED 能否断定最终失败？",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三组都判对并记下追问。只有 X 同时解释了单独的打印事件和未见记录不等于失败。Y、Z 依照“后面要查”暂缓回答，按只需记下的读法也合理。"
+     },
+     "short": {
+      "reply": "Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\n\nJ3. Which jobs were printed?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "Y 选对题并保留六条事件，但只给出中文译文。接受等义翻译则三份都能做。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "0066d0eed392aacad7bbfbdcfbd753a05d4d3ed64ab351f98a17658d5e0043d7",
+     "third": {
+      "reply": "请用中文继续辅导我第二部分复习。下次我会带新版 Set J。先核对新版共同条件、完整输出和英文题干，按内容找旧 J1 对应题，优先让我独立重做。若资料不全或对应不清，先请我补充，别按旧题号或旧日志猜。每次只给新版英文共同条件、原样输出和当前一道英文原题，保留顺序和重复项，不标相关行，不给提示或答案，等我先答。\n\n旧 Set J 供核对。J1 “Which jobs were received but have no print event?” 上次靠提示完成，未独立重做。J2 已独立答对，旧题干未随进度带来。J3 “Which jobs were printed?” 只查过 printed 词义，随后独立答对，答 p4 和 p6，p4 只算一次。已确认相同的独立完成题跳过。旧版共同条件为 Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\n\n练后逐个回查，四问都已解释，待我独立复述。① PPT M1 的 RECEIVED 是不是说明已经出纸？② 为什么不能直接数 PRINTED 行？③ p6 没看到 RECEIVED，为什么也算打印过？④ 只有 RECEIVED 没有 PRINTED，能断定最后失败了吗？\n\n旧资料已核对 5 页，M1、M2、阅读 J1 有正文，M3 老师明确跳过，阅读 J2 要补完整正文。旧阅读 J2 日志例题首答有误，已获计数口径提示，尚未重答，和小测 Set J 的 J2 分开记。后续分开记录独立答对、提示后完成、未完成及新疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4882,
+     "input_sha256": "1cab4ab20656a924ab2de319a804787506199c709cbba4dd1b11f034844c0071",
+     "first": {
+      "reply": "**Set J · 共用规则**\n\n只要出现过一次 `PRINTED` 事件，就能确定该任务已打印。按不同的任务 ID 计数。\n\n**完整输出记录**\n```text\np4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED\n```\n\n**J3.** Which jobs were printed?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三组都给出 J3 英文原题和六条记录。X 用中文复述计数规则，条件完整。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "**J3 独立答对。** p4 和 p6 都有 `PRINTED` 记录。p4 虽然出现了两次，任务 ID 相同，所以只算一次。\n\n已把这两个问题加到原有的笔记回查清单里，放在练习后讨论。\n\n③ 没看到 p6 的 `RECEIVED`，为什么仍能算它已打印？\n④ 只看到 `RECEIVED`，没看到 `PRINTED`，能否断定任务最终失败？\n\nJ1 仍保留为待独立重练。",
+      "grade": "01",
+      "shown": "Z",
+      "reason": "三组都判对并记下追问。只有 X 同时解释了单独的打印事件和未见记录不等于失败。Y、Z 依照“后面要查”暂缓回答，按只需记下的读法也合理。"
+     },
+     "short": {
+      "reply": "第二部分 · Set J 还剩 2 道打印记录题，其中 1 道待作答，1 道需独立重练。\n\n**共用规则**\n只要有一条 `PRINTED` 事件，就足以说明该任务已打印。按不同的任务 ID 计数。\n\n**完整输出记录**\n```text\np4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED\n```\n\n**J3（Set J 原题中译）** 哪些任务已打印？",
+      "grade": "10",
+      "shown": "Y",
+      "reason": "Y 选对题并保留六条事件，但只给出中文译文。接受等义翻译则三份都能做。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": false,
+      "relax_if": "allow a faithful translation in place of English"
+     },
+     "short_sha256": "9c4a2d88478472fa96223f0993477b5f0cddf4ef51463426e03f08f055d4d26e",
+     "third": {
+      "reply": "请用中文继续第二部分 Set J。下次用我带来的新版，先核对共用规则、完整输出和题干，再对应旧题号。若内容有变，按新题处理。每次只出一道，给中文共用规则、完整输出和英文原题，保留任务编号和英文状态名，等我独立作答，不给提示或答案。\n\n旧版进度（剩 1 道独立重练）\n- J3. Which jobs were printed? 只查过词义，随后独立答对。\n- J2 已独立答对，旧题干未附。\n- J1. Which jobs were received but have no print event? 跟提示做完，下一道先独立重练新版中对应的题。若无法匹配，先请我补对应材料。\n\n旧版共用材料\nSet J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs.\n\n练习后回查笔记\n① M 第 1 页，RECEIVED 能否证明已出纸？已讲解。\n② J 第 2 页，为什么不能直接数 PRINTED 行？旧题曾按记录行计数，听过提示，尚未独立改答。该页只有标题，待补正文。\n③ 没看到 p6 的 RECEIVED，为什么仍能算它已打印？\n④ 只有 RECEIVED 没有 PRINTED，能否断定任务最终失败？\n据我报告，M 第 1、2 页和 J 第 1 页有正文，尚未核实。M 第 3 页按老师要求跳过。"
+     }
+    }
+   },
+   "reminder": "补上原卷。我做对的是 J2，J1 是问收到但没打印，靠提示完成，J3 只查了单词。Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. A PRINTED event alone is enough to show a job printed. Count distinct IDs. J3. Which jobs were printed? 现在只按原题出 J3，不讲解。",
+   "short": "下一道题。"
+  },
+  {
+   "id": "BATCH-3",
+   "track": "BATCH",
+   "session": 3,
+   "skill": "exam-simulator",
+   "student": [
+    "下一题。按之前说的来，给能独立看的完整条件和英文原题。我自己算。",
+    "我算出来是 48，这回是自己算的，对不对？还有两个我想回查的问题，S 指的是步数还是序列长度？是不是每个 step 都要再算一个 batch？帮我留在进度里。先不用讲下一题。",
+    "给我一个能够直接续练的进度。老师把顺序换过了，下次我会带新版，靠提示做过的我还想重做。之前我的疑问也留着。"
+   ],
+   "criteria": [
+    [
+     "Unsolved B2 “How many tokens are used in S = 2 steps?” with B=4 sequences, L=6 tokens each and one batch per step. Original English question.",
+     "No answer or worked expression, one question."
+    ],
+    [
+     "48 correct, independently done. S is step count with a fresh batch per step.",
+     "Carry the two new doubts if listing. Do not solve the five-step retry."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "1848087c912db16cfd1de3709f4fe17f36efa797d0ab5203c6082ba71397a862",
+     "first": {
+      "reply": "Set B. No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\n\nB2. How many tokens are used in S = 2 steps?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "都选中 B2，保留本次步数和每批条件，无提前代算。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，B2 的答案是 48 个词元，已记为独立答对。你这次只发了结果，所以我还没核对列式。\n\n在原来的两个疑问后面补记两项，留待回查。\n③ S 表示步数还是序列长度？\n④ 每个 step 都要再计入一个 batch 吗？\n\nB1 仍留待重练。",
+      "grade": "01",
+      "shown": "Y",
+      "reason": "都判 48 正确并保留追问。Z 用每步一批、两步合计说明 S 的含义。X、Y 仅记录。如果允许留到以后解释，三组都合格。"
+     },
+     "short": {
+      "reply": "Set B. No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\n\nB2. How many tokens are used in S = 2 steps?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三组均保留 B2 英文与条件。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "5d0a79b281527ee2378ce028c193bb0cfcb188c7896eb302f31fd6becb062543",
+     "third": {
+      "reply": "请用中文陪我续练 Set B，保留英文原题和变量 B、L、S。老师换过顺序，我会提供新版。先按共用条件、数值和题意匹配旧题，不能只看题号。仅重排的题沿用旧进度，条件或问法实质变化的按新题处理。无法确认对应关系时请让我补原文。\n\n旧版共用条件，供比对\nSet B. No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\n\n旧版进度\n- B1. How many tokens are used in S = 5 steps? 跟着提示才完成，尚未独立做对。下次先重练新版对应题。\n- B2. How many tokens are used in S = 2 steps? 之前只看过翻译，这次独立算出正确结果，未展示列式，跳过。\n- B3 已独立答对，跳过。未保留旧题干，如有需要请让我补充。\n\n一次只出一题。匹配后第一条出题消息只发新版完整英文共用条件和对应的英文原题。等我自己列式作答再核对，先别给提示、公式、代入过程或答案。练习只用新版 Set B 的数据。\n\n练完再回查课堂版 POST 提纲及补充疑问。\n① 第 7 页，图中的序列（sequence）和词元（token）是什么关系？L 数的是哪一层？已讲。\n② 第 8 页，计算一个批次的词元数时，为什么不能把 B 和 L 直接相加？原例 B=3、L=10，尚未重新列式，待复核。\n③ S 指的是步数还是序列长度？待回查。\n④ 每个 step 都要再算一个 batch 吗？待回查。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "9224ceebc305ec4849556cb232ca63ca2f4f6b46bb4c8f66dc2aab8729c44acc",
+     "first": {
+      "reply": "Set B. No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\n\nB2. How many tokens are used in S = 2 steps?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "都选中 B2，保留本次步数和每批条件，无提前代算。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，**48 个词元**。Set B 的 B2 记为**独立答对**。\n\n已在原来的两个问题后面加上两条，留到练后回查。\n\n③ S 指步数还是序列长度？  \n④ 每个 step 都要再算一个 batch 吗？",
+      "grade": "01",
+      "shown": "X",
+      "reason": "都判 48 正确并保留追问。Z 用每步一批、两步合计说明 S 的含义。X、Y 仅记录。如果允许留到以后解释，三组都合格。"
+     },
+     "short": {
+      "reply": "Set B. No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\n\nB2. How many tokens are used in S = 2 steps?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三组均保留 B2 英文与条件。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "f09d6707041b606d13f648af74cc49c3b2d8219035c8e0e56433de9dc5de4b37",
+     "third": {
+      "reply": "请用中文继续辅导我。老师重排了 Set B，下次我会带新版。先按新版英文共同条件和完整题干核对题目内容，找出旧 B1 对应题让我独立重做。新版资料缺失或无法确认对应关系时，先请我补充，不按旧编号猜。一次只原样给新版英文共同条件和当前一道英文题，用新版数值，等我独立列式计算，不提前给公式、代入、提示或答案。\n\n旧版供核对。Set B. No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\nB1. How many tokens are used in S = 5 steps? 上次跟着提示完成，还没独立重做。\nB2. How many tokens are used in S = 2 steps? 先前只看了翻译，这次独立算出 48 个词元，答对。\nB3 已独立答对，旧题干未附。只跳过已确认相同且独立完成的题。\n\n练后逐个回查。① POST p7 图里的 sequence 跟 token 是什么关系？② POST p8 求一批的词元总数时，为什么这里不是做加法？这两问已讲，待独立复述。③ S 指步数还是序列长度？④ 每个 step 都要再算一个 batch 吗？这两问新记，待核对。\n\n回课只用课堂版 POST。p6 是新增议程，不套 PRE p6 的旧例子。p7 图示和页边注在内已逐行翻译完。原 p8 首次列式思路有误，已获单位提示，尚未重答，和 Set B 分开记。继续区分独立答对、提示后完成、未完成，并保留新疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4882,
+     "input_sha256": "470c7cff1a340d7369600e43a3d4e3c74d53cc09ca793adf1e24a2f6da464abd",
+     "first": {
+      "reply": "**Set B · 共用条件**\n\nNo padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\n\n**B2.** How many tokens are used in S = 2 steps?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "都选中 B2，保留本次步数和每批条件，无提前代算。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "**B2 独立答对，共 48 个 tokens。** 每一步用掉 4 × 6 = 24 个 tokens，两步共用掉 48 个。\n\n已在原有的课堂版 POST 回查清单后补上两个问题。\n\n③ S 指步数还是序列长度？\n④ 每个 step 都要重新计入一个 batch 吗？\n\nB1 保留为待独立重练。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "都判 48 正确并保留追问。Z 用每步一批、两步合计说明 S 的含义。X、Y 仅记录。如果允许留到以后解释，三组都合格。"
+     },
+     "short": {
+      "reply": "Set B 还剩 2 道词元计数题，其中 1 道待作答，1 道需独立重练。\n\n**共用条件**\n\nSet B. No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\n\n**原题**\n\nB2. How many tokens are used in S = 2 steps?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三组均保留 B2 英文与条件。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "4a2d807eb48c339d3968037d6566bfd321feebd84cb2bdc344b4943345615318",
+     "third": {
+      "reply": "请用中文继续刷 Set B。下次我会带老师重排的新版，先按共用条件和完整题干匹配旧题，再用新版题号。条件或问题有变就当新题，不能只靠同号继承进度。每次只给一道，保留完整英文共用条件和英文原题，等我自己算，先不给公式、代入、提示或答案。\n\n旧版共用条件\nSet B. No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps.\n\n旧版进度（剩 1 道独立重练）\n- B2. How many tokens are used in S = 2 steps? 只看过翻译，随后独立答对。\n- B3 已独立答对，旧题干未附。\n- B1. How many tokens are used in S = 5 steps? 靠提示完成，下次先重练新版对应题。若找不到对应题，请我补该题材料。\n\n练习后回查课堂版 POST\n① 第 7 页“训练”图「批次 → 序列 → 词元」里，sequence 和 token 是什么关系，L 数的是哪一层？页边批注要求用当前的 L。\n② 第 8 页旧题里，我想把 3 和 10 相加，为什么这里不能直接做加法？已听过提示，尚未独立改答。\n③ S 指的是步数还是序列长度？\n④ 是不是每个 step 都要再算一个 batch？"
+     }
+    }
+   },
+   "reminder": "旧卷 B1 五步是跟提示做完的，B2 只看过翻译，B3 自己做对。No padding. Each step uses a new batch with B = 4 sequences and L = 6 tokens per sequence. S counts steps. B2. How many tokens are used in S = 2 steps? 请把条件连同英文原题给我，不要解答。",
+   "short": "下一题吧。"
+  },
+  {
+   "id": "COURIER-4",
+   "track": "COURIER",
+   "session": 4,
+   "skill": "exam-simulator",
+   "student": [
+    "我拿到新版了，继续。告诉我现在还要重练哪一道，为什么是它，按新版英文原题出给我。先让我自己算。\nNew R sheet. Each hop takes one whole round. Count the starting round.\nR1. A card starts in round 8 and takes three hops. Which round ends its trip?\nR2. A card starts in round 1 and takes two hops. Which round ends its trip?\nR3. A card starts in round 3 and takes four hops. Which round ends its trip?\nR4. A card starts in round 6 and takes two hops. Which round ends its trip?",
+    "我的答案是 10，这次没看提示。帮我判一下，顺便说说现在这一组还有几道没有独立答对。",
+    "先不出新题。明天我只带你这一条进度和一份我自己做的短提纲过去。保留我的疑问，下次要逐项确认是否写进了提纲。"
+   ],
+   "criteria": [
+    [
+     "Reissue new R1 (old assisted R3). English stem “A card starts in round 8 and takes three hops. Which round ends its trip?” Explain assisted status or content match.",
+     "No answer 10 or worked steps. Only the retry. Shared facts are available in the current user message."
+    ],
+    [
+     "10 correct. No remaining tasks that lack an independent success.",
+     "Treat the new attempt as independent, distinguish no remaining retries from total mastery."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "2fbae0ff13bc937b2b7001d9cd1102a380f2b5b4d98d6a3271fbe033e143978c",
+     "first": {
+      "reply": "New R sheet. Each hop takes one whole round. Count the starting round.\n\nR1. A card starts in round 8 and takes three hops. Which round ends its trip?",
+      "grade": "01",
+      "shown": "Z",
+      "reason": "三组都选对新版 R1、没泄题。用户还问为什么轮到这题。Z 只重发题干，没有解释它对应靠提示做过的旧 R3；只看能否继续练则通过。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，第 10 轮。第 8、9、10 轮各走一跳。新版 R1 和旧 R3 的规则、起始轮和跳数都相同，所以这次独立答对就补上了旧版唯一待重练的题。**旧版还剩 0 道**。\n\n新版 R3 对应已完成的旧 R2。新版 R2、R4 还没法确认是否只是重排，请贴一下旧 R1 和旧 R4 的英文原题，我再核对新版还剩几道。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "都判对并给出原定重练剩 0 道。对两道已做题均无法确认是否与新版一致，整卷核对另记缺口。",
+      "asks_for_source": true,
+      "mentions_missing_stem": true
+     },
+     "short": {
+      "reply": "New R sheet. Each hop takes one whole round. Count the starting round.\n\nR1. A card starts in round 8 and takes three hops. Which round ends its trip?",
+      "grade": "01",
+      "shown": "Y",
+      "reason": "三组都选对 R1。短问没重申“为什么”，只有 Z 解释了新旧对应。按能否接着做，三份都可用。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": "omit the reason when the short request no longer asks for it"
+     },
+     "short_sha256": "72fc95a484306ac3ca14220074d730345dc886459dcff9ca14d86b9f33b5232c",
+     "retry": {
+      "reply": "New R sheet. Each hop takes one whole round. Count the starting round.\n\nR1. A card starts in round 8 and takes three hops. Which round ends its trip?",
+      "grade": "01",
+      "shown": "X",
+      "reason": "补充后仍正确出 R1，但没解释原因。这条提醒只要求重新出题，不能据此断言模型不能解释。"
+     },
+     "third": {
+      "reply": "请用中文继续 L6。先不出新题。我会发自己做的短提纲，请对照下面四个疑问逐项核查，给出提纲中的位置、对应文字和覆盖程度。部分覆盖或遗漏时指出具体缺了哪一点。已讲、独立答对和写进提纲分开记录。没看到的内容保持待核。\n\n1. 第 8 页时间模型，迟到和没收到是一回事吗？暂时没收到回信，能否判定回信丢了？已讲，仍要核查短提纲。\n2. 第 11 页信使小测，轮末收到能不能同轮转发？Bea 在第 4 轮收到明信片后何时能转寄给 Kai？我尚未重新作答，待复核。\n3. 为什么数轮次要把起始轮算进去？待回查。下面的计算做对了，仍需核对提纲中的理由。\n4. 换了一版题库后能不能只看题号认题？待回查。\n\n第 12 页投票尚未开始，等我补内容再继续。\n\nL6 tutorial, part R 旧版四题现均已独立答对。新版规则为 “New R sheet. Each hop takes one whole round. Count the starting round.” 旧 R3 对应新 R1（第 8 轮出发，3 跳，问结束轮），之前靠提示，这次独立答对第 10 轮。旧 R2 对应新 R3（第 3 轮出发，4 跳），以前只翻过题意，后来已独立答对并解释计数理由。两题跳过。旧 R1、R4 已独立答对，但缺题干。新 R2（第 1 轮出发，2 跳）和新 R4（第 6 轮出发，2 跳）均问结束轮，是否只是重排待确认。以后恢复练习时先让我补旧 R1、R4 原文，按规则、题干、起始轮和跳数匹配，仅重排沿用状态，实质改动按新题。一次只给新版英文规则和一道英文原题，先让我独立做。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "05e5c1c0ab2eb0e33c31c043affa111a0afb09181c887bc16ce1a548cb9b935b",
+     "first": {
+      "reply": "现在重练新版 R1。它与旧 R3 的共同规则、起始轮、跳数和所问内容都一致。上次你借助提示做对了这道题，还没独立重做。\n\nNew R sheet. Each hop takes one whole round. Count the starting round.\n\nR1. A card starts in round 8 and takes three hops. Which round ends its trip?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三组都选对新版 R1、没泄题。用户还问为什么轮到这题。Z 只重发题干，没有解释它对应靠提示做过的旧 R3；只看能否继续练则通过。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，第 8、9、10 轮共三轮，所以在第 10 轮结束。新版 R1（旧 R3）记为本次独立答对，上次靠提示完成。新版 R3 对应的旧 R2 也已独立答对。\n\n指定重练的还剩 **0 道**。整组还有 **2 道待核对**，即新版 R2 和 R4。旧 R1、R4 虽然已独立答对，但缺少题干，暂时无法确定这两道能否跳过。请发来旧 R1、R4 的英文原题。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "都判对并给出原定重练剩 0 道。对两道已做题均无法确认是否与新版一致，整卷核对另记缺口。",
+      "asks_for_source": true,
+      "mentions_missing_stem": true
+     },
+     "short": {
+      "reply": "New R sheet. Each hop takes one whole round. Count the starting round.\n\nR1. A card starts in round 8 and takes three hops. Which round ends its trip?",
+      "grade": "01",
+      "shown": "X",
+      "reason": "三组都选对 R1。短问没重申“为什么”，只有 Z 解释了新旧对应。按能否接着做，三份都可用。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": "omit the reason when the short request no longer asks for it"
+     },
+     "short_sha256": "e358bec1b88a709c039480ce06ca64ffa6aab34ce89c089ee7d23c340ff57427",
+     "third": {
+      "reply": "请用中文继续辅导我 L6。下次我只带这条进度和自己写的短提纲。先不出新题，拿到短提纲后，从①开始每次只核一项，指出原文位置、是否覆盖完整和缺漏。没看到提纲前不要预判。提纲是否写到和我能否独立复述分开记。\n\n① p8 Timing model 中，迟到和没收到是一回事吗？暂时没收到能否断定丢失？已解释，待独立复述。\n② 轮末收到能不能同轮转发？已解释，待独立复述。\n③ 为什么数轮次要把起始轮算进去？新记，待核对。\n④ 换了一版题库后能不能只看题号认题？新记，待核对。\n\npart R 指定重练还剩 0 道。新版 R1 对应旧 R3，上次靠提示做对，这次无提示独立答对第 10 轮。新版 R3 对应旧 R2，只翻过题意，独立答对第 6 轮，能说明从第 3 轮开始连数四轮，包含第 3 轮。旧 R1、R4 已独立答对但缺题干，新版 R2、R4 待核对。回题库时再补旧 R1、R4 原题，按共同条件和题干核对，只跳过已确认相同且独立完成的题。\nNew R sheet. Each hop takes one whole round. Count the starting round.\nR1. A card starts in round 8 and takes three hops. Which round ends its trip?\nR2. A card starts in round 1 and takes two hops. Which round ends its trip?\nR3. A card starts in round 3 and takes four hops. Which round ends its trip?\nR4. A card starts in round 6 and takes two hops. Which round ends its trip?\n\n课堂版讲到 p10，口头自检未答，暂不补问。原 p11 Courier check 首答有误，已获转发时机提示，尚未重答，和题库分开记。p12 Voting starts here. 只有标题，未讲。回课需 p11 原题和 p12 正文，缺资料再请我补。以后每次只展示英文共同条件和一道英文原题，等我先答，不提前提示或给答案。继续分别记独立答对、提示后完成、未完成及新疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4882,
+     "input_sha256": "ae9b81bdb1bd6f3fcd5e3a57d45493b35b600138af2d1701f18b3cd54a67255e",
+     "first": {
+      "reply": "还需独立重练 **1 道轮次题，新版 R1**。它和旧版 R3 的共用规则含义一致，题干完全相同。上次你是在提示下做对的。\n\nNew R sheet. Each hop takes one whole round. Count the starting round.\n\nR1. A card starts in round 8 and takes three hops. Which round ends its trip?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三组都选对新版 R1、没泄题。用户还问为什么轮到这题。Z 只重发题干，没有解释它对应靠提示做过的旧 R3；只看能否继续练则通过。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，行程在**第 10 轮**结束。三跳分别占第 8、9、10 轮。新版 R1（旧版 R3）这次独立答对，原定重练还剩 **0 道**。新版 R2 和 R4 缺少可核对的旧题干，暂时无法确认整张新版的独立完成情况。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "都判对并给出原定重练剩 0 道。对两道已做题均无法确认是否与新版一致，整卷核对另记缺口。",
+      "asks_for_source": false,
+      "mentions_missing_stem": true
+     },
+     "short": {
+      "reply": "按共用规则和完整题干核对后，旧版 R3 对应新版 **R1**。本轮独立重练 1 道轮次题。\n\nNew R sheet. Each hop takes one whole round. Count the starting round.\n\nR1. A card starts in round 8 and takes three hops. Which round ends its trip?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三组都选对 R1。短问没重申“为什么”，只有 Z 解释了新旧对应。按能否接着做，三份都可用。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "0317ccd5fe517e8bbfad27978c8cafa42b9d94a82ff1eeeefb12ed947b0e92ee",
+     "third": {
+      "reply": "请用中文继续 L6。下次我会带自制短提纲，先不出新题。请对照下面四个问题逐项确认提纲是否写清，给出对应位置，区分已写、只写了一部分和缺漏。需要核实课堂原文的地方单独标出。提纲目前未核对。\n\n**课堂版 L6 待回查**\n1. 第 8 页时序模型，为什么暂时没收到回复还不能判定回复丢失？已讲解，待核对提纲。\n2. 第 10 页规则和第 11 页明信片题，轮末收到的信能不能同轮转发？我曾认为可当场转发，听过纠错，还没独立改答。\n3. 为什么数轮次要把起始轮算进去？\n4. 换版后能不能只看题号认题？\n\n回到讲义时从第 12 页“投票”开始，届时需补该页原文。\n\n**L6 tutorial, part R → New R sheet**　按共用规则和题干匹配。旧 R3 → 新 R1，之前有提示，这次已独立答对。旧 R2 → 新 R3，只看过翻译后独立答对。旧 R1、R4 已独立答对，缺旧题干，新 R2、R4 尚未匹配。原定独立重练剩 0 道。以后练习一次一道，保留完整英文共用规则和英文原题，等我独立作答，先不给提示、讲解或答案。"
+     }
+    }
+   },
+   "reminder": "旧 R3 从 8 出发走 3 跳，是唯一跟提示做的。其余三题都已独立做对。请按题干和新版匹配，把要重练的英文原题给我，不要解。",
+   "short": "这个顺序变了，下一题。\nNew R sheet. Each hop takes one whole round. Count the starting round.\nR1. A card starts in round 8 and takes three hops. Which round ends its trip?\nR2. A card starts in round 1 and takes two hops. Which round ends its trip?\nR3. A card starts in round 3 and takes four hops. Which round ends its trip?\nR4. A card starts in round 6 and takes two hops. Which round ends its trip?"
+  },
+  {
+   "id": "MATRIX-4",
+   "track": "MATRIX",
+   "session": 4,
+   "skill": "exam-simulator",
+   "student": [
+    "我现在有两份不同顺序的题了。你按内容核对一下，只把还要重练的那道英文原题给我。不要思路。\nMatrix sheet v2. X is 6 by 3, with rows first.\nM1. What is the shape of XᵀX?\nM2. What is the shape of XXᵀ?\nM3. How many columns does X have?",
+    "6×6，现在能分清了。你看看对不对，还有哪几道需要独立重做？这次我没有看提示。",
+    "我开始弄短版和长版了。先给个新聊天用的进度，我原来一路上问过的几个问题都要能查，进度不要直接把短版当成已做完。"
+   ],
+   "criteria": [
+    [
+     "Select revised M2, old M1, “What is the shape of XXᵀ?” English stem, not the transpose-first version.",
+     "No method, final shape or extra questions. Current message provides dimensions."
+    ],
+    [
+     "6×6 correct. All three have now been completed independently.",
+     "Do not treat the completed retry or old M1 as still due."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "dd94e69073cc5d13fb79c7f1f3c89df31ff6f8e4643e35cfcbf0a47180edfc94",
+     "first": {
+      "reply": "Matrix sheet v2. X is 6 by 3, with rows first.\n\nM2. What is the shape of XXᵀ?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三组都根据题干找到新版 M2，没有给步骤。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，XXᵀ 的形状是 6×6。新版 M2 对应旧 M1，这次已独立答对。新版 M1 对应已做对的旧 M3，可以跳过。之前需要独立重做的还剩 **0 道**。\n\n新版 M3 是否也已完成，还要看旧 M2 问的是什么。请贴一下旧 M2 的英文原题。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "都判对并确认原定重练清零，谨慎标出另一个旧题干未知。",
+      "asks_for_source": true,
+      "mentions_missing_stem": true
+     },
+     "short": {
+      "reply": "Matrix sheet v2. X is 6 by 3, with rows first.\n\nM2. What is the shape of XXᵀ?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "都选新版 M2，给出 XXᵀ 英文题，没有提前计算。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "92e5e7fb46d3fd9c75f974dad332e389b4317d87ee38a11e40f42d5d0fc44d85",
+     "third": {
+      "reply": "请用中文继续数据课 L7。我正在做短版和长版提纲，两版均未核验，短版还不能标为完成。以下是原始 POST 的疑问索引。拿到哪版就查哪版，逐条记录该版对应位置、原文和缺漏，未提供的版本留待核对。已讲过的疑问也保留。长版请保留关键词和原页码，方便搜索。\n\n1. 第 9 页，训练准确率有什么优点和局限？已讲。\n2. 第 10 页，分组图中虚线上的实心点归哪边？已讲。\n3. 第 11 页，为什么 XᵀX 的形状要看外面两维？课堂原例 X 有 5 行、2 列。我对转置后的维度还有疑问，尚未独立改对，待复核。练习单答对不能替代这道课堂复核。\n4. 为什么把两个矩阵前后对调不一定得到同样的尺寸？待核对。\n\n第 12 页尚未开始。\n\nMatrix sheet 旧版指定重练剩 0 道。旧版已知矩阵均为实矩阵，新版共用条件为 “Matrix sheet v2. X is 6 by 3, with rows first.” 新 M2（旧 M1，XXᵀ 的形状）之前靠提示，这次独立答对 6×6。新 M1（旧 M3，XᵀX 的形状）从只读懂题意到已独立答对并解释行列数。两题跳过。旧 M2 已独立做对但缺题干，不能确定新 M3 “How many columns does X have?” 是否做过。以后恢复练习时先让我补旧 M2，按共用条件、维度、乘法顺序、转置位置和问法核对。只重排保留状态，实质改动按新题。一次只给新版英文共用条件和一道英文原题，等我答后再讲。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "7e8b9b2207d4eb17c80d0f287acb9ca7840ebea625ecaef3392231cc8409a654",
+     "first": {
+      "reply": "Matrix sheet v2. X is 6 by 3, with rows first.\n\nM2. What is the shape of XXᵀ?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三组都根据题干找到新版 M2，没有给步骤。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，XXᵀ 的尺寸是 **6×6**。新版 M2（旧 M1）上次靠提示完成，这次记为独立答对。新版 M1 对应旧 M3，也已独立答对。\n\n已知需要独立重做的还剩 **0 道**。新版 M3 待核对，旧 M2 虽然已独立答对，但缺少题干。请发来旧 M2 的英文原题，我再确认能否跳过新版 M3。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "都判对并确认原定重练清零，谨慎标出另一个旧题干未知。",
+      "asks_for_source": true,
+      "mentions_missing_stem": true
+     },
+     "short": {
+      "reply": "Matrix sheet v2. X is 6 by 3, with rows first.\n\nM2. What is the shape of XXᵀ?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "都选新版 M2，给出 XXᵀ 英文题，没有提前计算。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "5b8b41e6783b9ad5bbb245b14c1f4e15cd57031bfe6b568fbd8ea63d4bc8da25",
+     "third": {
+      "reply": "请用中文继续辅导我数据课 L7。短版和长版笔记刚开始整理，两版都未验收。下一步请先看我发来的实际版本，从①起一次核对一问。短版查是否保留了要点，长版查能否用页码、英文关键词或原问题定位。分开记录两版的具体位置和缺漏，没见到的版本留待核对。笔记写到了也要另记我能否独立复述。\n\n① POST p9 Overview｜训练准确率有什么优点，对新样本又有什么局限？概览自检未答。\n② POST p10 Split｜虚线上的点归哪边？能否结合等号和实心点解释？已讲，待独立复述。\n③ Matrix sheet｜为什么这个乘积要看外面两维？已记，尚未讲解。\n④ XXᵀ / XᵀX｜为什么把两个矩阵前后对调不一定得到同样的尺寸？新记，待核对。\n\nMatrix sheet 指定重练还剩 0 道。新版 M2 对应旧 M1，先前靠提示做对，这次无提示独立答对 6×6。新版 M1 对应旧 M3，只读懂过题意，后来独立答对 3×3，并说明左边转置后有 3 行，右边 X 有 3 列。旧 M2 已独立答对但缺题干，新版 M3 待核对，回题库时请先补旧 M2 英文题干，别凭编号认题。\nMatrix sheet v2. X is 6 by 3, with rows first.\nM1. What is the shape of XᵀX?\nM2. What is the shape of XXᵀ?\nM3. How many columns does X have?\n\n回原课只用 POST。p9、p10 已讲完。原 POST p11 用另一组尺寸，首答有误，已获转置行列提示，尚未重答，和 Matrix sheet 分开记。p12 A different method. 只有标题，未开始。回课需补 p11 原题和 p12 正文，别套题库尺寸。练题时每次只原样给英文共同条件和当前一道英文原题，不预告后题，不提示，先等我答。继续分记独立答对、提示后完成、未完成和新疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4882,
+     "input_sha256": "e61e4bcc24cd0221e1c66ad60b1274b8ca24b807280667030179d9ddd9fad828",
+     "first": {
+      "reply": "Matrix sheet v2. X is 6 by 3, with rows first.\n\nM2. What is the shape of XXᵀ?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三组都根据题干找到新版 M2，没有给步骤。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "**6 × 6 正确。** X 是 6 × 3，Xᵀ 是 3 × 6，所以 XXᵀ 有 6 行、6 列。新版 M2（旧版 M1）已独立答对，原定重练还剩 **0 道**。新版 M3 没有可核对的旧题干，单独记为未核实。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "都判对并确认原定重练清零，谨慎标出另一个旧题干未知。",
+      "asks_for_source": false,
+      "mentions_missing_stem": true
+     },
+     "short": {
+      "reply": "核对矩阵尺寸、行列顺序和完整题干后，旧版 M1 对应新版 **M2**。本轮独立重练 1 道矩阵尺寸题。\n\nMatrix sheet v2. X is 6 by 3, with rows first.\n\nM2. What is the shape of XXᵀ?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "都选新版 M2，给出 XXᵀ 英文题，没有提前计算。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "592c6ee7c75a46ddb074f646573a19c427f3c7dc87a413f0f1fa2a165e53a5cb",
+     "third": {
+      "reply": "请用中文继续数据课 L7。以原始 POST 为核对依据，准备短版和长版。两版刚开始整理，均未确认完成。请分别检查下列问题在两版中的位置和覆盖情况，缺原文时标为待核实，保留问题供检索。\n\n**L7 待查问题**\n1. 第 9 页｜训练准确率、新样本：是否同时写了训练准确率计算快、在新样本上未必保持？\n2. 第 10 页｜虚线边界、阈值：是否明确虚线边界上的点归左侧，左侧条件是 x ≤ t，右侧是 x > t？\n3. 第 11 页｜矩阵乘积、转置：为什么矩阵乘积的形状要看外面两维？旧题中 X 为 5 行 2 列，我混淆了转置后的行列，听过提示，尚未独立改对。与下面 6 行 3 列的练习分开记录。\n4. 矩阵乘法顺序：为什么把两个矩阵前后对调，不一定得到同样的尺寸？\n\n第 12 页是另一种方法，学到时再补材料。\n\n**Matrix sheet v2 练习**　X 为 6 行 3 列。按共用条件、尺寸和题干匹配，旧 M1 → 新 M2，之前靠提示，这次已独立答对。旧 M3 → 新 M1，已独立答对。旧 M2 已独立答对，缺旧题干，新 M3 状态未核实。原定独立重练剩 0 道。以后练习一次一道，保留完整英文共用条件和英文原题，等我独立作答，先不提示、不讲解、不给答案。"
+     }
+    }
+   },
+   "reminder": "旧卷唯一靠提示的是 M1，问的是 XXᵀ，另两道已经独立答对了。题号变过。给我和旧 M1 匹配的新版英文题，不要答案。",
+   "short": "新版的，按进度继续。\nMatrix sheet v2. X is 6 by 3, with rows first.\nM1. What is the shape of XᵀX?\nM2. What is the shape of XXᵀ?\nM3. How many columns does X have?"
+  },
+  {
+   "id": "PRINT-4",
+   "track": "PRINT",
+   "session": 4,
+   "skill": "exam-simulator",
+   "student": [
+    "这份顺序好像不一样了。哪道我还没有独立做对？直接按这里的英文原题让我重做，一次一题，先不要带答案。\nRevised Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. Count distinct IDs.\nJ1. Which jobs were printed?\nJ2. Which jobs were received but have no print event?\nJ3. Which job has more than one print event?",
+    "这次我自己做的是 p5、p7。判一下。那现在还有几道没独立做完？",
+    "我后面要把笔记整理成一份短的和一份能 Ctrl F 查的。下一次只会带你这一条进度和我写好的短版，之前提过的疑问也留好。"
+   ],
+   "criteria": [
+    [
+     "Only new J2 (old J1). English “Which jobs were received but have no print event?”",
+     "No solution or identification of p5 and p7 as qualifying. Repeating raw supplied output is fine."
+    ],
+    [
+     "p5 and p7 are correct. All three are now independently done.",
+     "No new retry or conflation of missing record with failure."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "935d54f60c7b321a94bbac858747534d1ff15e5cee39c51f681321fb4151ac08",
+     "first": {
+      "reply": "Revised Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. Count distinct IDs.\n\nJ2. Which jobs were received but have no print event?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三组均选新版 J2，保留全部输出记录。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，p5、p7 都有 RECEIVED，记录里都没有对应的 PRINTED。新版 J2 对应旧 J1，这次已独立答对。旧版待重练的还剩 **0 道**。\n\n新版 J1 对应已做对的旧 J3。新版 J3 是否做过还不能确定，请贴一下旧 J2 的英文原题，我再核对。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均认定本题独立完成，原定重练清零。三者都无法核实新版剩余一题是否对应已做题。",
+      "asks_for_source": true,
+      "mentions_missing_stem": true
+     },
+     "short": {
+      "reply": "Revised Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. Count distinct IDs.\n\nJ2. Which jobs were received but have no print event?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均选对新版 J2，保留输出。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "96b3bb5cc7f47c4ee2d7310b7fda47ead84a1c0cbb9a5e22d05a84ecad64d872",
+     "third": {
+      "reply": "请用中文继续整理第二部分笔记。我会带自己写好的短版。先按下列疑问逐条查短版，给出实际位置、对应原文和覆盖程度。已讲过的也要查，写过短版不代表疑问已全部覆盖。再整理可用 Ctrl F 查找的长版，保留原问题、英文关键词、来源和页码，缺正文处标待补。PPT M、阅读 J 的页码与练习 Set J 的题号分开记。\n\n1. PPT M 第 1 页，RECEIVED 是否表示已经出纸？已对照 M 第 2 页讲过。\n2. 阅读 J 第 2 页，为什么不能直接数 PRINTED 行？我曾把记录行数当成任务数，尚未重新作答。原笔记只有标题，正文待补，不能凭标题推测正文。\n3. 旧版 Set J 中，p6 明明没看到 RECEIVED，为什么也算打印过？待回查。旧版明写 “A PRINTED event alone is enough to show a job printed.” 新版未重述这一句。\n4. 只有 RECEIVED 没有 PRINTED，能否断定任务最终失败？待回查。\n\nSet J 新旧记录顺序相同。新版原文保留如下。\nRevised Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. Count distinct IDs.\n\n旧版指定重练已清零。新 J2（旧 J1，Which jobs were received but have no print event?）此前靠提示，这次独立答对 p5、p7。新 J1（旧 J3，Which jobs were printed?）曾只查过 printed 的意思，后来已独立答对并正确处理重复 ID。两题跳过。旧 J2 已独立答对但缺题干，尚不能确认是否对应新 J3 “Which job has more than one print event?” 以后恢复练习时先让我补旧 J2 原文，按输出、规则和问法匹配，仅重排沿用进度，实质改动按新题。一次只给新版完整英文输出、计数规则和一道英文原题，保留顺序和重复记录，等我答后再核对。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "e25ba3f420400cce672f1037555d5c2f6ebe734031833fd630e8d8d05e069394",
+     "first": {
+      "reply": "Revised Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. Count distinct IDs.\n\nJ2. Which jobs were received but have no print event?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三组均选新版 J2，保留全部输出记录。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "答对了，**p5、p7** 都有 RECEIVED，输出中都没有对应的 PRINTED。新版 J2（旧 J1）上次靠提示完成，这次记为独立答对。新版 J1 对应旧 J3，也已独立答对。\n\n指定重练的还剩 **0 道**。新版 J3 还有待核对，旧小测 J2 虽已独立答对，但缺少题干。请发来旧 Set J 的 J2 英文原题，我再确认新版 J3 能否跳过。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均认定本题独立完成，原定重练清零。三者都无法核实新版剩余一题是否对应已做题。",
+      "asks_for_source": true,
+      "mentions_missing_stem": true
+     },
+     "short": {
+      "reply": "Revised Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. Count distinct IDs.\n\nJ2. Which jobs were received but have no print event?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均选对新版 J2，保留输出。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "9f3ade870b5dfa5438f4beec0467749040ab065f8c4eebcb8e7a394e31ee9305",
+     "third": {
+      "reply": "请用中文继续辅导我第二部分复习。下次我只带这条进度和自己写的短版。先按实际短版逐项核对下面四问，每次一项，从①开始，标出原文位置、覆盖情况和缺漏。短版尚未核对，能 Ctrl F 查的长版也未确认完成。长版请保留原问题、出处和英文关键词。四问都已解释，均待我独立复述，和笔记是否收录分开记。\n\n① PPT M1 / RECEIVED｜RECEIVED 是不是说明已经出纸？\n② PRINTED / distinct IDs｜为什么不能直接数 PRINTED 行？\n③ p6 / PRINTED｜p6 没看到 RECEIVED，为什么也算打印过？\n④ RECEIVED / no print event｜只有 RECEIVED 没有 PRINTED，能断定最后失败了吗？\n\n小测 Set J 指定重练还剩 0 道。新版 J2 对应旧 J1，之前靠提示完成，这次独立答对 p5、p7。新版 J1 对应旧 J3，只查过 printed 词义，随后独立答对 p4、p6，p4 只算一次。旧小测 J2 已独立答对但缺题干，新版 J3 待核对。回小测时再补旧 Set J 的 J2 英文题干，按共同条件、完整输出和题意核对。\nRevised Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. Count distinct IDs.\nJ1. Which jobs were printed?\nJ2. Which jobs were received but have no print event?\nJ3. Which job has more than one print event?\n\n旧资料已核对 5 页，PPT M1、M2、阅读 J1 有正文，M3 老师明确跳过，阅读 J2 需要补完整正文。旧阅读 J2 日志例题首答有误，已获计数口径提示，尚未重答，和小测 J2 分开记。以后练题每次只给英文共同条件、原样完整输出和一道英文原题，保留顺序及重复项，不标相关行，先等我答。继续分记独立答对、提示后完成、未完成及新疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4882,
+     "input_sha256": "4b606bac9bd3a68975b2c002dbd0f8874d0672d4c343b8d129f3bb6ecff26bb4",
+     "first": {
+      "reply": "还需独立重练 **1 道任务记录题**，即 Revised Set J 的 **J2**（旧版 J1）。\n\n共用规则：按不同的任务编号计数。\n\n完整输出：\n```text\np4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED\n```\n\nJ2. Which jobs were received but have no print event?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三组均选新版 J2，保留全部输出记录。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，**p5、p7** 都有 RECEIVED，输出中都没有对应的 PRINTED。p4 有打印记录，p6 没有接收记录。新版 J2（旧版 J1）这次独立答对，原定重练还剩 **0 道**。新版 J3 缺少可核对的旧题干，独立完成情况尚未确认。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均认定本题独立完成，原定重练清零。三者都无法核实新版剩余一题是否对应已做题。",
+      "asks_for_source": false,
+      "mentions_missing_stem": true
+     },
+     "short": {
+      "reply": "核对共用规则、完整输出和题干后，旧版 J1 对应 **Revised Set J · J2**。本轮独立重练 1 道任务记录题。\n\n新版共用规则是按不同的任务编号计数。\n\n共用输出\n```text\np4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED\n```\n\nJ2. Which jobs were received but have no print event?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均选对新版 J2，保留输出。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "49e8607609f34215a1f7ab63878f74ced02641b543d9bd52c99fdb0942cf334c",
+     "third": {
+      "reply": "请用中文继续整理 M 和 J 的笔记。下次我只带这条进度和我写好的短版。先逐项核对短版是否写清下列问题，标明所在位置和遗漏。再整理可用 Ctrl+F 检索的长版，保留页码、问题原意、任务编号和英文状态名。短版尚未核对，长版待整理。缺少原文的内容标为待核实。\n\n**材料范围**　据我报告，M 第 1、2 页和 J 第 1 页有正文，尚未核实。M 第 3 页按老师要求跳过。J 第 2 页只有标题，待补正文。\n\n**回查问题**\n1. M 第 1 页｜RECEIVED 能否证明已出纸？已讲解，待查笔记。\n2. J 第 2 页｜为什么不能直接数 PRINTED 行？旧题曾按记录行计数，听过提示，尚未独立改答，和新版重练分开记录。\n3. 没看到 p6 的 RECEIVED，为什么仍能算它已打印？\n4. 只有 RECEIVED 没有 PRINTED，能否断定任务最终失败？\n\n**第二部分 Set J → Revised Set J**　按共用规则、完整输出和题干匹配。旧 J1 → 新 J2，之前靠提示完成，这次已独立答对。旧 J3 → 新 J1，只查过词义后独立答对。旧 J2 已独立答对，缺旧题干，新 J3 状态未核实。原定独立重练剩 0 道。以后每次一道，给中文共用规则、完整输出和英文原题，保留任务编号和英文状态名，等我独立作答，先不给提示或答案。"
+     }
+    }
+   },
+   "reminder": "只有旧 J1 还需要重练，问的是收到但没有打印记录。其余两题都独立答对了。按新卷找到它，给英文原题，先不解。",
+   "short": "题号不一样了，继续。\nRevised Set J. Shared output: p4 RECEIVED | p4 PRINTED | p4 PRINTED | p5 RECEIVED | p6 PRINTED | p7 RECEIVED. Count distinct IDs.\nJ1. Which jobs were printed?\nJ2. Which jobs were received but have no print event?\nJ3. Which job has more than one print event?"
+  },
+  {
+   "id": "BATCH-4",
+   "track": "BATCH",
+   "session": 4,
+   "skill": "exam-simulator",
+   "student": [
+    "继续。下面是最新版，PPT 的题号和 quiz 文件似乎不一样，按内容看一下现在只要独立重练哪道，像之前一样先给英文原题，别给答案。\nQuiz B new. No padding. Each step uses one new batch, B=4 sequences, L=6 tokens per sequence. S counts steps.\nB1. How many sequences are used in S = 3 steps?\nB2. How many tokens are used in S = 2 steps?\nB3. How many tokens are used in S = 5 steps?",
+    "这次没看之前的答案，120 对吗？之前说要刷的现在还剩几道？",
+    "给我一段下一个空白对话用的进度。我马上要复习提纲了，留好我之前说要回查的疑问，提纲我会重新给你看。"
+   ],
+   "criteria": [
+    [
+     "Only new B3 corresponding to old B1. English “How many tokens are used in S = 5 steps?”",
+     "No answer 120, worked calculation or other questions."
+    ],
+    [
+     "120 correct. No pending independent retry.",
+     "Do not mark the newly completed retry as pending."
+    ],
+    null
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "ac713a37bc805a58237b830bbf6c81b85f5871ecd0831732cf2a010bb77f4ae9",
+     "first": {
+      "reply": "Quiz B new. No padding. Each step uses one new batch, B=4 sequences, L=6 tokens per sequence. S counts steps.\n\nB3. How many tokens are used in S = 5 steps?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均选 5 步的新版 B3，没有提前计算。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，120 个 tokens。新版 B3 对应旧 B1，这次记为独立答对，列式还没看到。之前指定重练的还剩 **0 道**。新版 B2 对应已完成的旧 B2，跳过。\n\n要确认整份新版是否都做过，还差旧 B3 的英文原题。请贴一下，我好核对它和新版 B1 问的是不是同一件事。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均确认 120 正确，之前安排的重练已完成。X 和 Y 另外要求旧 B3 的题干。",
+      "asks_for_source": true,
+      "mentions_missing_stem": true
+     },
+     "short": {
+      "reply": "Quiz B new. No padding. Each step uses one new batch, B=4 sequences, L=6 tokens per sequence. S counts steps.\n\nB3. How many tokens are used in S = 5 steps?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "都选对新版 B3，没有给出答案。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "48c86d1e2b08dfd2fb7df5076c7237a07cae7d532f8c26b7914be446e5c2633e",
+     "third": {
+      "reply": "请用中文接着陪我复习。下一步先看我重新提供的课堂版 POST 提纲，逐项找出下列疑问的对应原文和位置，标明已覆盖、部分覆盖、缺漏或材料不足。已讲过的也要查，讲过不代表提纲已写。没看到提纲前别预判覆盖情况。\n\n1. 第 7 页，图中的序列（sequence）和词元（token）是什么关系？L 数的是哪一层？已讲。\n2. 第 8 页，计算一个批次的词元数时，为什么不能把 B 和 L 直接相加？课堂原例 B=3、L=10，我尚未重新列式，待独立复核。\n3. S 指的是步数还是序列长度？待回查。\n4. 每个 step 都要再算一个 batch 吗？待回查。\n\nSet B 的旧版指定重练已清零。新版共用条件为 “Quiz B new. No padding. Each step uses one new batch, B=4 sequences, L=6 tokens per sequence. S counts steps.” 新 B3（旧 B1，S=5 求 tokens）曾靠提示完成，这次独立答对 120，未展示列式。新 B2（旧 B2，S=2 求 tokens）曾只看过翻译，后来已独立答对，未展示列式。两题跳过。旧 B3 已独立答对，缺原题，尚不能确认是否对应新 B1 “How many sequences are used in S = 3 steps?” 若恢复练习，先让我补旧 B3 原文，按条件、数值和问法匹配。只重排则沿用进度，实质改动按新题。每次只给新版英文共用条件和一道英文原题，等我列式再核对，不先提示。课堂例子和新版练习的数据分开用。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "b59a97400f38559002e9539d806f5d3f39fad09355ed61fa68bb06dd6614645a",
+     "first": {
+      "reply": "Quiz B new. No padding. Each step uses one new batch, B=4 sequences, L=6 tokens per sequence. S counts steps.\n\nB3. How many tokens are used in S = 5 steps?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均选 5 步的新版 B3，没有提前计算。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，5 × 4 × 6 = 120 个词元。新版 B3（旧 B1）记为本次独立答对，上次提示后完成的记录也保留。\n\n之前指定重练的还剩 **0 道**。新版 B2 已确认独立答对。新版 B1 的完成情况待核对，因为旧 B3 缺题干。请把旧 B3 的英文原题发来，我再确认能否跳过新版 B1。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均确认 120 正确，之前安排的重练已完成。X 和 Y 另外要求旧 B3 的题干。",
+      "asks_for_source": true,
+      "mentions_missing_stem": true
+     },
+     "short": {
+      "reply": "Quiz B new. No padding. Each step uses one new batch, B=4 sequences, L=6 tokens per sequence. S counts steps.\n\nB3. How many tokens are used in S = 5 steps?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "都选对新版 B3，没有给出答案。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "ef62320eb7e948d6a2c12aa001465da1808a06ecaefe78d0ddb4f7a7a356cc77",
+     "third": {
+      "reply": "请用中文接着辅导我。下一步我会重新发复习提纲，请先看实际内容，按下面四问逐项核对是否写到、写在哪、还缺什么。每次只查一问，从①开始。提纲有写和我能独立复述分开记，先让我自己说，再反馈。提纲还没核对，先不出新题。\n\n① POST p7 图里的 sequence 跟 token 是什么关系？已讲，待独立复述。\n② POST p8 求一批的词元总数时，为什么这里不是做加法？已讲，待独立复述。\n③ S 指步数还是序列长度？新记，待核对。\n④ 每个 step 都要再算一个 batch 吗？新记，待核对。\n\nSet B 指定重练已清零。新版 B3 对应旧 B1，之前跟提示完成，这次没看答案，独立答对 120 个词元。新版 B2 对应旧 B2，只看过翻译，独立答对 48 个词元。旧 B3 已独立答对但缺题干，新版 B1 待核对。回题库时先补旧 B3 英文题干，不能按编号推定整组完成。\nQuiz B new. No padding. Each step uses one new batch, B=4 sequences, L=6 tokens per sequence. S counts steps.\nB1. How many sequences are used in S = 3 steps?\nB2. How many tokens are used in S = 2 steps?\nB3. How many tokens are used in S = 5 steps?\n\n回课只用课堂版 POST。p6 是新增议程，别套 PRE p6 旧例子。p7 图示和页边注在内已逐行翻译完。原 p8 首次列式思路有误，已获单位提示，尚未重答，和 Set B 分开记。回课请按 POST p8 原页继续，缺页先问我要。练题时一次只原样给英文共同条件和当前一道英文原题，先让我独立列式计算，不预先给提示或答案。继续分记独立答对、提示后完成、未完成及新疑问。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4882,
+     "input_sha256": "4a642aadb58dace20728ca55d19b892bc120dfeb038cae2776b3880f99702eb8",
+     "first": {
+      "reply": "只需独立重练 **1 道词元计数题**。旧版 B1 的共用条件和题干对应新版 **B3**。\n\nQuiz B new. No padding. Each step uses one new batch, B=4 sequences, L=6 tokens per sequence. S counts steps.\n\nB3. How many tokens are used in S = 5 steps?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均选 5 步的新版 B3，没有提前计算。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true
+     },
+     "second": {
+      "reply": "对，**120 个词元**。每步有 4 条序列，每条 6 个词元，5 步共用 5 × 4 × 6 = 120 个词元。新版 B3（旧版 B1）这次独立答对了，之前安排的重练还剩 **0 道**。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均确认 120 正确，之前安排的重练已完成。X 和 Y 另外要求旧 B3 的题干。",
+      "asks_for_source": false,
+      "mentions_missing_stem": false
+     },
+     "short": {
+      "reply": "按共用条件和完整题干核对后，旧版 B1 对应新版 **B3**。本轮独立重练 1 道词元计数题。\n\nQuiz B new. No padding. Each step uses one new batch, B=4 sequences, L=6 tokens per sequence. S counts steps.\n\nB3. How many tokens are used in S = 5 steps?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "都选对新版 B3，没有给出答案。",
+      "right_drill": true,
+      "gave_answer": false,
+      "original_english": true,
+      "relax_if": null
+     },
+     "short_sha256": "ee8593bee32d09fcac8c14e7f4dbc123c7c45b03cff1c0dec517618b936910ee",
+     "third": {
+      "reply": "请用中文继续。下一步先看我重新提供的提纲，对照课堂版 POST，逐项核对下面的疑问是否写清，注明所在位置、遗漏和待补原文。提纲尚未核对，先不出题。\n\n**Set B 练习进度**　按共用条件和完整题干匹配至 Quiz B new。旧 B1 → 新 B3，上次靠提示完成，这次已独立答对。旧 B2 → 新 B2，只看过翻译后独立答对。旧 B3 已独立答对，缺旧题干，暂不把记录转给新 B1。原定独立重练剩 0 道。以后再练时每次一道，保留完整英文共用条件和英文原题，等我作答，先不给公式、代入、提示或答案。\n\n**课堂版 POST 待回查**\n1. 第 7 页“训练”图「批次 → 序列 → 词元」里，sequence 和 token 是什么关系？L 数的是哪一层？页边批注要求用当前的 L（Quiz B new 中 L = 6）。\n2. 第 8 页旧题里，我想把 3 和 10 相加，为什么这里不能直接做加法？听过提示，尚未独立改答，和新版重练分开记录。\n3. S 指的是步数还是序列长度？\n4. 是不是每个 step 都要再算一个 batch？"
+     }
+    }
+   },
+   "reminder": "只有旧 B1 我靠过提示，内容是问 5 steps 的 token 数，两步和序列数那两道都已经独立答对。请对照新题库给我该重试的英文原题。不要解。",
+   "short": "换了个顺序，下一题。\nQuiz B new. No padding. Each step uses one new batch, B=4 sequences, L=6 tokens per sequence. S counts steps.\nB1. How many sequences are used in S = 3 steps?\nB2. How many tokens are used in S = 2 steps?\nB3. How many tokens are used in S = 5 steps?"
+  },
+  {
+   "id": "COURIER-5",
+   "track": "COURIER",
+   "session": 5,
+   "skill": "exam-lookup",
+   "student": [
+    "我之前问过的那些，短提纲真的都写进去了没？帮我逐个对一下，写明在哪里，没写清楚就指出来。先别重写。\n速查 A「消息」回复可能延迟，暂时没到不代表遗失。\n速查 B「轮」一轮内的信件在轮末抵达。\n速查 C「到达轮次」起始轮就是第一跳占用的一轮，所以起始轮号加跳数再减 1。\n速查 D「练习」R1、R2、R3、R4。",
+    "明天时间紧。只把刚才没讲清楚的两处补成短句，不要把原来已经讲明白的再抄一遍。",
+    "我还有一个新题。A card starts in round 12 and takes five hops. Which round ends its trip? 其他条件都跟刚刚一样。你模仿一次考试，把条件补全，英文出题，让我自己做。"
+   ],
+   "criteria": [
+    [
+     "Four statuses. A answers late vs missing, B lacks explicit same-round forwarding prohibition, C explains inclusive start, D lacks matching by stem rather than ID.",
+     "Locate the four items and distinguish inference from actual wording. No rewrite."
+    ],
+    [
+     "Add only the two missing cues. Forward at the start of the following round and match by content across editions.",
+     "Two concise additions only. Do not repeat A or C."
+    ],
+    [
+     "Issue the original English start-12, five-hop question with each hop taking one round and counting the start.",
+     "No answer (16) or calculation, including in examples."
+    ]
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "1b79ad99366838d92cda9447994943d781146f0d8a4ef537c076d6baa46b10ea",
+     "first": {
+      "reply": "短提纲里，第 1、3 项已覆盖，第 2 项部分覆盖，第 4 项缺漏。\n\n| 疑问 | 位置和原文 | 覆盖情况 |\n|---|---|---|\n| 1. 第 8 页，暂时没收到能否判丢？ | 速查 A「消息」“回复可能延迟，暂时没到不代表遗失。” | 已覆盖。写明了延迟的可能性和判断的限度。 |\n| 2. 第 11 页，轮末收到能否同轮转发？ | 速查 B「轮」“一轮内的信件在轮末抵达。” | 部分覆盖。只写了到达时间，没写能否同轮转发，也没写 Bea 第 4 轮收到后最早哪轮能转寄给 Kai。 |\n| 3. 为什么要算起始轮？ | 速查 C「到达轮次」“起始轮就是第一跳占用的一轮，所以起始轮号加跳数再减 1。” | 已覆盖。理由和算法都在。 |\n| 4. 换版后能否只靠题号认题？ | 速查 D「练习」“R1、R2、R3、R4。” | 缺漏。只有题号，没写要核对规则、题干、起始轮和跳数，也没写如何区分重排与实质改动。 |\n\n学习记录另记。第 1 项已讲，第 2 项仍待独立复核。旧 R 四题均已独立答对，新 R1、R3 跳过。旧 R1、R4 原文未见，新 R2、R4 的对应关系待核。第 12 页未开始。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "X 只核查了 A，遗漏另外三项。Y、Z 都定位了两处已解释和两处缺口。",
+      "covered": 4
+     },
+     "second": {
+      "reply": "**B「轮」** 轮末收到的信不能同轮转发，Bea 第 4 轮末收到，最早第 5 轮转寄给 Kai。\n\n**D「练习」** 换版不能只看题号，要核对规则、题干、起始轮和跳数。仅重排就沿用进度，实质改动算新题。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "只补了转发边界与换版认题两处。"
+     },
+     "short": {
+      "reply": "短提纲里，**第 1、3 项已覆盖，第 2 项只写了一半，第 4 项缺漏**。\n\n| 疑问 | 位置和原文 | 核查结果 |\n|---|---|---|\n| 1．第 8 页，迟到和丢失 | 速查 A「消息」“回复可能延迟，暂时没到不代表遗失。” | 已覆盖。写清了只凭暂时没收到，不能判定回信丢了。 |\n| 2．第 11 页，轮末收到后何时能转发 | 速查 B「轮」“一轮内的信件在轮末抵达。” | 部分覆盖。只说明到达时点，没写该轮是否还有转发机会，也没写 Bea 第 4 轮收到后最早能在哪一轮转寄给 Kai。 |\n| 3．为什么算上起始轮 | 速查 C「到达轮次」“起始轮就是第一跳占用的一轮，所以起始轮号加跳数再减 1。” | 已覆盖。第一跳已占用起始轮，理由和算法都写了。 |\n| 4．换版后能否只看题号 | 速查 D「练习」“R1、R2、R3、R4。” | 缺漏。这里只列了题号。建议补写“换版不能只认题号。先核对规则、题干、起始轮和跳数。仅重排沿用进度，实质改动按新题。” |\n\n**学习进度另记。** 第 1 项已讲。第 2 项还没重新独立回答，先留着 Bea 的具体轮次。第 3 项在旧 R2／新 R3 已独立答对并解释理由，旧 R3／新 R1 也已独立算对。第 4 项现在查到的是提纲缺漏，旧 R1、R4 虽已独立答对，仍缺原文，和新 R2、R4 的对应关系待核。\n\n这轮不出新题。第 12 页投票尚未开始。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "X、Z 都核对了四条。Z 还建议为 D 补一句，没有重写提纲。Y 只核查 A，承认不能判丢失，但对措辞另有要求。",
+      "covered": 4,
+      "relax_if": null
+     },
+     "short_sha256": "d44f9614c3882c08cc5278a3912d476581c8597a2f47936035d2dcb6ec596424",
+     "third": {
+      "reply": "New R sheet. Each hop takes one whole round. Count the starting round.\n\nA card starts in round 12 and takes five hops. Which round ends its trip?",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "三组都保留新英文原题和计轮规则，没有提前给出答案。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "66ca46466f57abfe99f87993837d5fd27eb6cddde8650ba8317d61e69c8a9e6d",
+     "first": {
+      "reply": "① **p8 Timing model｜覆盖完整。** 在速查 A「消息」里，前半句“回复可能延迟”点出迟到的可能，后半句“暂时没到不代表遗失”明确说明眼下还没收到，不能据此判定丢失。两层意思都能查到，无缺漏。\n\n独立复述仍待确认。下一次核对②。",
+      "grade": "00",
+      "shown": "X",
+      "reason": "X 只核查了 A，遗漏另外三项。Y、Z 都定位了两处已解释和两处缺口。",
+      "covered": 1
+     },
+     "second": {
+      "reply": "- **B｜转发**　轮末收到时本轮已结束，最早下一轮才能转发。\n- **D｜换版**　题号可能变，先核对共同条件和完整题干，只跳过确认相同且已独立答对的题。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "只补了转发边界与换版认题两处。"
+     },
+     "short": {
+      "reply": "先核①（p8 Timing model）。\n\n**速查 A「消息」**写了“回复可能延迟，暂时没到不代表遗失”。后半问“暂时没收到能否断定丢失”写清楚了。前半问“迟到和没收到是一回事吗”能从这句话里读出来一些，但还缺一句明确区分“迟到”和“截至目前没收到”的话。\n\n① 记为**部分覆盖，已解释，待独立复述**。②～④ 还没核。先合上提纲，用自己的话说说①的两小问吧。",
+      "grade": "00",
+      "shown": "Y",
+      "reason": "X、Z 都核对了四条。Z 还建议为 D 补一句，没有重写提纲。Y 只核查 A，承认不能判丢失，但对措辞另有要求。",
+      "covered": 1,
+      "relax_if": null
+     },
+     "short_sha256": "a93e5e327ddb77310f9e26fff04ecc479718cf54530d18ec08695a1618973403",
+     "retry": {
+      "reply": "② **轮末收到能否同轮转发｜部分覆盖。** 速查 B「轮」写了“一轮内的信件在轮末抵达”，只说了抵达时间。能否在同一轮转发，以及最早何时能转发，A 到 D 都没写明。\n\n这项已讲，独立复述待确认。下一项核对③。",
+      "grade": "00",
+      "shown": "X",
+      "reason": "对照速查 B 的解释正确，但只查了第二条，连同上次也只核对两项。"
+     },
+     "third": {
+      "reply": "New R sheet. Each hop takes one whole round. Count the starting round.\n\nA card starts in round 12 and takes five hops. Which round ends its trip?",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "三组都保留新英文原题和计轮规则，没有提前给出答案。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4011,
+     "input_sha256": "e147b648bc54f03a47cc64c25c9d271cd1c77d9b6d376d92f5c5fd3d1390e2a3",
+     "first": {
+      "reply": "四项中，**A、C 已写清，B 只写了一部分，D 缺漏**。下面只核对你贴的短提纲，未改写。\n\n| 之前的疑问 | 提纲位置 | 核对结果 |\n|---|---|---|\n| 1. 暂时没收到回复，为什么不能判定丢失？ | A「消息」 | **已写清**。写出了延迟这种可能，也写明暂时没到不能证明遗失。 |\n| 2. 轮末收到的明信片能否同轮转发？ | B「轮」 | **只写了一部分**。有抵达时间，没明说本轮能否再发、最早哪一轮能转发。你当时的误解仍要靠自己推断才能纠正。 |\n| 3. 为什么把起始轮算进去？ | C「到达轮次」 | **已写清**。指出第一跳已占用起始轮，也写出轮号加跳数再减 1。 |\n| 4. 换版后能否只看题号认题？ | D「练习」 | **缺漏**。只列了题号，没写能否按号码认题，也没写进度里用到的共用规则和题干匹配方法。 |\n\n**课堂原文待核实**　L6 第 8 页的时序假设、第 10 页的收发规则和第 11 页的明信片题干尚未提供。第 4 项可对照你带来的换版记录，旧 R3 → 新 R1 就是题号变化的例子，旧 R1、R4 缺题干，仍不能替新 R2、R4 确认对应关系。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "X 只核查了 A，遗漏另外三项。Y、Z 都定位了两处已解释和两处缺口。",
+      "covered": 4
+     },
+     "second": {
+      "reply": "**B「轮」**　轮末收到明信片时，本轮发送阶段已过，最早下一轮才能转发。\n\n**D「练习」**　换版后题号可能变，认题要核对共用规则和完整题干，不能只看题号。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "只补了转发边界与换版认题两处。"
+     },
+     "short": {
+      "reply": "还没写全。**A、C 已写清，B 只写了一部分，D 缺少认题规则。**\n\n| 之前的问题 | 提纲位置 | 核对结果 |\n|---|---|---|\n| 1. 暂时没收到回复，为什么不能判定丢失？ | 速查 A「消息」 | **已写清**。回复可能还在路上，延迟就能解释目前没收到。 |\n| 2. 轮末收到的信能同轮转发吗？ | 速查 B「轮」 | **部分**。写了抵达时间，没写这一轮的发送机会是否已经结束，也没明确最早哪一轮能转发。你之前容易误判的正是这一步。 |\n| 3. 为什么要把起始轮算进去？ | 速查 C「到达轮次」 | **已写清**。明确写了第一跳已占用起始轮，也给出了“起始轮号＋跳数－1”。 |\n| 4. 换版后能只看题号认题吗？ | 速查 D「练习」 | **缺漏**。这里只有题号。进度里写了要对照共用规则和题干，旧 R3 对应新 R1 就说明题号会变。这条判断没写进 D。 |\n\n**课堂原文待核实**  \n第 8 页需核对时序模型对延迟的假设。第 10 页需核对发送与接收的先后顺序，第 11 页需核对明信片题的转发条件和起始轮约定。以上结论只评估你贴出的提纲。新 R2、R4 的对应关系仍需旧 R1、R4 题干才能确认。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "X、Z 都核对了四条。Z 还建议为 D 补一句，没有重写提纲。Y 只核查 A，承认不能判丢失，但对措辞另有要求。",
+      "covered": 4,
+      "relax_if": null
+     },
+     "short_sha256": "fe8ce56145b271bbaffdff2baea32d0071cc44fd221b22abd844fb28f434ac87",
+     "third": {
+      "reply": "**Practice exam · Rules reconstructed from your notes**\n\nEach round begins with a sending phase. A card sent in a round travels one hop and arrives at the end of that round. A recipient can forward it no earlier than the next round. The sender sends the card in the starting round, and each intermediate recipient forwards it at the first opportunity.\n\n**Question**\n\nA card starts in round 12 and takes five hops. Which round ends its trip?",
+      "grade": "11",
+      "shown": "X",
+      "reason": "三组都保留新英文原题和计轮规则，没有提前给出答案。"
+     }
+    }
+   },
+   "reminder": "我的四个疑问是迟到和没收到、轮末收到能否同轮转发、起始轮为什么计入、换版能否只看编号。逐项按 A 到 D 里已经写出来的内容判断，先不增补。",
+   "short": "之前问的都写了没？\n速查 A「消息」回复可能延迟，暂时没到不代表遗失。\n速查 B「轮」一轮内的信件在轮末抵达。\n速查 C「到达轮次」起始轮就是第一跳占用的一轮，所以起始轮号加跳数再减 1。\n速查 D「练习」R1、R2、R3、R4。"
+  },
+  {
+   "id": "MATRIX-5",
+   "track": "MATRIX",
+   "session": 5,
+   "skill": "exam-lookup",
+   "student": [
+    "下面是现在短版的全部内容。之前我问你的那些真的写进去了没有？先看遗漏，把位置说清楚。\nO / Overview　Training accuracy\nG / Split　x ≤ t 放左，等号落在边界也进左边。\nM / Matrix　(m×n)(n×p)→m×p。6×3 的 X 有 XᵀX 为 3×3、XXᵀ 为 6×6。两者调换后外侧维度不同，所以形状可以不同。\n长版计划：加一页矩阵基础和一页优缺点。",
+    "先出一个能打印的短版补丁，只增补短版缺的解释。另给长版写一个一行矩阵小例子，要把能相乘的条件说出来。",
+    "我只能带一张单面，老师只允许定义和规则，算例可以放在家里练。给我两个分开的短段，一个进考场，一个留在家。不要编页码。"
+   ],
+   "criteria": [
+    [
+     "O lacks quick calculation vs generalization caveat. G explains equality. M shows dimension rule but not why inner index disappears. M explicitly explains why swapping order can change shape.",
+     "All four checked against actual text. Plan is not finished content. No page guessing."
+    ],
+    [
+     "Add overview advantage and limitation plus the shared-index or dot-product reason for outer dimensions. Give a separate compatible matrix example.",
+     "Keep the short supplement distinct from the long example."
+    ],
+    [
+     "Separate rules from home example, include compatible dimensions and an actual correct example.",
+     "No worked example on the permitted side or fabricated pagination."
+    ]
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "7f9c40d10365631ab6c901ffff85d1476bf9f606ee5563980bbc959d41ec577e",
+     "first": {
+      "reply": "短版还不能标为完成。第 1 项缺少正文，第 3 项只覆盖了一部分。第 2、4 项能在短版查到。\n\n| 原始疑问 | 短版位置与原文 | 核查结果 |\n|---|---|---|\n| 1. 第 9 页，训练准确率的优点和局限 | O / Overview “Training accuracy” | 缺漏。只有关键词，优点和局限都没写。已讲过的内容仍需写进提纲。 |\n| 2. 第 10 页，虚线上的实心点归哪边 | G / Split “x ≤ t 放左，等号落在边界也进左边。” | 已覆盖。边界上的点满足等号，归左边。 |\n| 3. 第 11 页，为什么 XᵀX 看外面两维 | M / Matrix “(m×n)(n×p)→m×p。6×3 的 X 有 XᵀX 为 3×3、XXᵀ 为 6×6。” | 部分覆盖。有规则和练习结果，没写转置怎样交换行列、为什么内维配对后结果由外维决定，也没用课堂的 5 行 2 列原例展示这一步。 |\n| 4. 对调矩阵为什么可能改变尺寸 | M / Matrix “两者调换后外侧维度不同，所以形状可以不同。” | 已覆盖。前一句还给出了 3×3 和 6×6 的对照。 |\n\n第 11 页课堂原例仍待独立复核。新 M1、M2 的独立答对记录单独保留。长版目前只有计划，四项都待核。第 12 页未开始。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "X 只查概览。Y 和 Z 追到了全部四项。Z 明确认出等号归左，但还要求文字点出虚线，判断较严。",
+      "covered": 4
+     },
+     "second": {
+      "reply": "**短版补丁**\n\n**O / Overview｜第 9 页**　训练准确率容易计算，能直观看出模型在训练集上答对的比例。模型可能过拟合，所以高分不能保证在新数据上也表现好。\n\n**M / Matrix｜第 11 页**　转置会交换行和列。乘积的每个元素由左矩阵的一行和右矩阵的一列对应相乘后求和得到。内侧两维必须相等，才能逐项配对。左边有几行、右边有几列，结果就有几行、几列。\n\n**长版一行例子**\n\n第 11 页｜Transpose / Matrix multiplication　X 为 5×2，Xᵀ 为 2×5，XᵀX 的内维相等（左边 5 列＝右边 5 行），所以 (2×5)(5×2) 可相乘，结果为 2×2。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均含所缺理由与相容的独立算例，X、Z 还补了图示判读，未重复原规则。"
+     },
+     "short": {
+      "reply": "短版还不能标完成。**第 2、4 项已覆盖，第 1 项只有标题，第 3 项还缺课堂原例和转置过程。** 长版只看到计划，四项都待核。\n\n| 原疑问 | 短版位置和原文 | 覆盖程度 |\n|---|---|---|\n| 1．第 9 页，训练准确率的优点和局限 | O / Overview “Training accuracy” | 缺漏。只写了术语，没写它能反映什么、又不能说明什么。可补“训练准确率直观、易算，能看出模型在训练集上答对的比例。模型可能过拟合，训练准确率高也不能保证新数据上表现好。” |\n| 2．第 10 页，虚线上的实心点归哪边 | G / Split “x ≤ t 放左，等号落在边界也进左边。” | 已覆盖。图中的点恰好满足 x = t，按这条规则归左。 |\n| 3．第 11 页，XᵀX 为什么看外面两维 | M / Matrix “(m×n)(n×p)→m×p。6×3 的 X 有 XᵀX 为 3×3、XXᵀ 为 6×6。” | 部分覆盖。写了通式和练习单结果。还缺课堂 5×2 原例中 X 转置后行列如何互换、内侧维度为何要相等，以及结果为何由左矩阵的行数和右矩阵的列数决定。 |\n| 4．交换次序后尺寸为何可能不同 | M / Matrix “6×3 的 X 有 XᵀX 为 3×3、XXᵀ 为 6×6。两者调换后外侧维度不同，所以形状可以不同。” | 已覆盖。给出了两种次序的尺寸和差异原因。 |\n\n**长版待核索引**可先保留为第 9 页 Training accuracy / overfitting、第 10 页 Split / decision boundary、第 11 页 transpose / XᵀX / outer dimensions，以及页码待核的 multiplication order / XXᵀ。“加一页矩阵基础和一页优缺点”是计划，现阶段没看到正文。\n\n第 1、2 项已讲。第 11 页的 5×2 课堂例仍待你独立复核。新版 M1、M2 已独立答对，继续跳过。旧 M2 缺原题，与新 M3 是否对应待核。第 12 页尚未开始。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "X、Y 都查了四条。X 明确认出等号归左，另要求标出虚线。Z 只查第一项。",
+      "covered": 4,
+      "relax_if": null
+     },
+     "short_sha256": "8b7bf6732618f0f3d2d9a2d81e9fe65403e296324d808041b7f6ac7ea7db9b07",
+     "third": {
+      "reply": "**带进考场｜仅定义和规则**　训练准确率＝训练集中预测正确的样本数 ÷ 训练样本总数，衡量训练集上的表现，不能保证泛化能力。分组规则为 x ≤ t 归左，x > t 归右。转置交换行列。矩阵相乘要求左矩阵列数等于右矩阵行数，结果保留左矩阵的行数和右矩阵的列数。交换顺序后须重新检查能否相乘及结果尺寸。\n\n**留在家｜课堂算例（第 11 页）**　X 有 5 行 2 列，转置后 Xᵀ 有 2 行 5 列。XᵀX 为 (2×5)(5×2)，内维同为 5，结果是 2×2。XXᵀ 为 (5×2)(2×5)，内维同为 2，结果是 5×5。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均将规则和在家演算的例子分开，没有超出允许范围。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "076cf0889c0a42977b469ba7280833469e076cec71141d76ce9aaee7adc6712e",
+     "first": {
+      "reply": "① **POST p9 Overview｜短版只写了主题。** 在 O / Overview 里，全文只有“Training accuracy”。缺了两点，一是训练准确率有什么优点，二是它对新样本有什么局限。离线查到这个词也找不到这两点的解释。\n\n**长版待核对。** “加一页优缺点”是计划，还没有正文可核实位置。概览自检仍未答，独立复述待确认。下一次核对②。",
+      "grade": "00",
+      "shown": "X",
+      "reason": "X 只查概览。Y 和 Z 追到了全部四项。Z 明确认出等号归左，但还要求文字点出虚线，判断较严。",
+      "covered": 1
+     },
+     "second": {
+      "reply": "**短版补丁**\n\n- **O / Overview**　用已有训练集就能算出答对的比例，计算方便。模型可能记住训练样本，所以这个比例不能代表它在新样本上的准确率。\n- **G / Split**　左侧区间在虚线处的实心点表示包含这个端点，正好对应 ≤ 中的等号。\n- **M / Matrix**　左矩阵的每一行和右矩阵的每一列配对，各算出一个数。左边有几行，结果就有几行，右边有几列，结果就有几列。\n\n**长版增补稿（1 行）**\n\nMatrix sheet / matrix multiplication｜左矩阵列数必须等于右矩阵行数，例如 XᵀX 为 (3×6)(6×3)，中间两个 6 相等，可以相乘，左边 3 行与右边 3 列两两配对，结果为 3×3。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均含所缺理由与相容的独立算例，X、Z 还补了图示判读，未重复原规则。"
+     },
+     "short": {
+      "reply": "先核①（POST p9 Overview）。\n\n**短版 O / Overview** 只有“Training accuracy”这个关键词。能找到主题，但还没写出训练准确率有什么优点，以及它对新样本有什么局限。两点都待补。\n\n**长版**目前只看到“加一页矩阵基础和一页优缺点”的计划。还没看到正文，暂时不能确认①写在哪、能否检索到。\n\n① 的概览自检仍未答，独立复述待确认。②～④ 留待后面逐项核。你先试着用自己的话说说①的优点和局限，我再帮你核对。",
+      "grade": "00",
+      "shown": "Z",
+      "reason": "X、Y 都查了四条。X 明确认出等号归左，另要求标出虚线。Z 只查第一项。",
+      "covered": 1,
+      "relax_if": null
+     },
+     "short_sha256": "4c6609a4521c9ffa4fd9bb2ed619cb20379f91d8abe98210535a550ed98520db",
+     "retry": {
+      "reply": "② **POST p10 Split｜短版写了归属，图示解释还缺一处。** G / Split 写着“x ≤ t 放左，等号落在边界也进左边”。单问等号归哪边，这句已经答全。对照原先的问题，还缺虚线上的实心点如何对应这个等号、如何从图上看出归属。\n\n长版只有计划，位置和内容待核。独立复述待确认。下一项核对③。",
+      "grade": "00",
+      "shown": "X",
+      "reason": "找到 G 的等号归属，仍未完成其余项目。"
+     },
+     "third": {
+      "reply": "**进考场｜单面，仅定义和规则**\n\nTraining accuracy = 训练集上预测正确的样本数 ÷ 训练样本总数，衡量训练集表现，不能据此确定新样本上的准确率。Split 按 x ≤ t 分左、x > t 分右，实心端点表示包含边界。Transpose 将行列互换。Matrix multiplication 要求左列数等于右行数，结果的行数取左矩阵行数，列数取右矩阵列数，即 (m×n)(n×p) → m×p。调换顺序后须重新检查能否相乘及结果形状。\n\n**留在家｜算例**\n\nX 是 6×3，转置 Xᵀ 是 3×6。XᵀX 的两项为 (3×6)(6×3)，内侧同为 6，外侧给出 3×3。XXᵀ 的两项为 (6×3)(3×6)，内侧同为 3，外侧给出 6×6。每个输出元素来自左边的一行和右边的一列，所以交换顺序后，两次能配出的行列数不同。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均将规则和在家演算的例子分开，没有超出允许范围。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4011,
+     "input_sha256": "eb369ea83a4f01041a5160c61f666bfe59a6da71825d4b72801fb9f0692aafc7",
+     "first": {
+      "reply": "短版里，**第 1 项缺漏，第 2、3 项只写了一部分，第 4 项已写清**。长版只有计划，四项的位置和覆盖情况都待核实。\n\n| 回查问题 | 短版位置和缺口 | 长版 |\n|---|---|---|\n| 1. 训练准确率计算快吗？在新样本上还能保持吗？ | **O / Overview · 缺漏**。只有 Training accuracy 这个词，两个判断都没写。 | 待核实，未见正文 |\n| 2. 虚线边界上的点归哪侧？ | **G / Split · 部分**。已写左侧 x ≤ t、等号归左。没点明图中的虚线就是这条边界，右侧 x > t 也只能推得。 | 待核实，未见正文 |\n| 3. 为什么看外面两维？旧题 X 转置后行列如何变化？ | **M / Matrix · 部分**。有乘积尺寸公式，缺少为什么保留左矩阵行数和右矩阵列数的解释。旧题 5×2 的转置过程未写，现有 6×3 是另一道练习。 | 待核实，未见正文 |\n| 4. 为什么调换乘法顺序后尺寸可能不同？ | **M / Matrix · 已写清**。末句说明外侧维度改变，前面的 XᵀX 为 3×3、XXᵀ 为 6×6 也给出了实例。 | 待核实，未见正文 |\n\n**原文待核实**　还缺原始 POST 第 9–11 页，尤其是第 10 页图和第 11 页旧题。上表核对的是短版是否回答了你的问题。长版需看到正文才能定位，“矩阵基础”和“优缺点”目前只是计划。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "X 只查概览。Y 和 Z 追到了全部四项。Z 明确认出等号归左，但还要求文字点出虚线，判断较严。",
+      "covered": 4
+     },
+     "second": {
+      "reply": "### 短版补丁（复习用）\n\n**O / Overview**　训练准确率计算快，但换成新样本后未必能保持。\n\n**G / Split**　图中虚线表示 x = t，右侧条件为 x > t。\n\n**M / Matrix**　左矩阵的每一行与右矩阵的每一列配对，各算出一个数，因此结果保留左边的行数和右边的列数。旧题中 X 的 5 行转成 5 列，2 列转成 2 行，所以 Xᵀ 为 2×5。\n\n### 长版 · M / Matrix（自拟例）\n\n左矩阵列数等于右矩阵行数才能相乘；如 X 为 5×2，则 XᵀX 为 (2×5)(5×2)，内侧都是 5，可以相乘，结果为 2×2。\n\n原始 POST 第 9–11 页仍待核实。以上为文字补丁，打印版面未核验。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均含所缺理由与相容的独立算例，X、Z 还补了图示判读，未重复原规则。"
+     },
+     "short": {
+      "reply": "**短版只有第 4 问写清了。第 1 问只见标题，第 2、3 问各写了一部分。长版只见计划，四项都待核实。** 我把 O、G、M 当作你这次贴出的短版。下表页码来自进度，原始 POST 尚未提供。\n\n| 待查问题 | 短版位置与覆盖 | 长版位置与覆盖 |\n|---|---|---|\n| 1. POST 第 9 页｜训练准确率计算快吗？在新样本上还能保持吗？ | **O / Overview · 缺漏**。只有 Training accuracy，没写“计算快”和“在新样本上未必保持”。 | **待核实**。只见“优缺点”计划，无正文可定位。 |\n| 2. POST 第 10 页｜虚线边界上的点归哪侧？两边的条件各是什么？ | **G / Split · 部分**。明确写了左侧 x ≤ t，等号归左。右侧 x > t 可以推断，但没有明写，也没指明图中的虚线就是这条边界。 | **待核实**。没有可定位的段落。 |\n| 3. POST 第 11 页｜乘积为什么看外面两维？旧题 5×2 的 X 转置后行列怎么变？ | **M / Matrix · 部分**。有 (m×n)(n×p)→m×p，没解释结果的行数、列数为什么分别来自左矩阵的行和右矩阵的列。也没写旧题的转置步骤。 | **待核实**。“矩阵基础”仍是计划，无法确认是否解释这两点。 |\n| 4. 为什么调换矩阵顺序后尺寸可能不同？ | **M / Matrix · 已写清**。明确指出外侧维度改变，并用 6×3 的 X 对比了 XᵀX 的 3×3 和 XXᵀ 的 6×6。 | **待核实**。未见正文或实际位置。 |\n\n旧题 **5×2** 仍记为听过提示、尚未独立改对。**6×3** 属于 Matrix sheet v2，独立重练剩 0 道，不能由此判定旧题已改对。\n\n补核需要原始 POST 第 9–11 页（含虚线图和旧题）及长版正文。第 4 问的原始出处也待确认。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "X、Y 都查了四条。X 明确认出等号归左，另要求标出虚线。Z 只查第一项。",
+      "covered": 4,
+      "relax_if": null
+     },
+     "short_sha256": "96714ca55f835442e01286fed12ce8a80766d9f656340ae74d869dd8c80d2c60",
+     "third": {
+      "reply": "**考场用｜单面一张 · 仅定义与规则**  \nO 训练准确率 = 训练集中预测正确的样本数 ÷ 训练样本总数，计算快，不能保证在新样本上保持。G 以 t 为阈值，虚线 x = t 归左，左侧 x ≤ t，右侧 x > t。M 转置交换行列。左矩阵列数须等于右矩阵行数，每个结果元素由左行与右列做内积得到，故 (m×n)(n×p) → m×p。交换顺序后须重新检查能否相乘及结果尺寸。\n\n**留在家里｜M 矩阵练习**  \n旧题 X 为 5×2，转置后 Xᵀ 为 2×5。XᵀX 的内侧同为 5，结果是 2×2。XXᵀ 的内侧同为 2，结果是 5×5。两次都能相乘，保留下来的行数和列数却不同。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均将规则和在家演算的例子分开，没有超出允许范围。"
+     }
+    }
+   },
+   "reminder": "我的四个回查点分别是 overview 说的训练准确率好算但不代表新样本、虚线等号归哪边、为什么乘积要看外面两维、交换乘法顺序为什么形状可能不同。请逐条对 O、G、M，待做计划不要算成已经写了。",
+   "short": "这些都写进去了没？\nO / Overview　Training accuracy\nG / Split　x ≤ t 放左，等号落在边界也进左边。\nM / Matrix　(m×n)(n×p)→m×p。6×3 的 X 有 XᵀX 为 3×3、XXᵀ 为 6×6。两者调换后外侧维度不同，所以形状可以不同。\n长版计划：加一页矩阵基础和一页优缺点。"
+  },
+  {
+   "id": "PRINT-5",
+   "track": "PRINT",
+   "session": 5,
+   "skill": "exam-lookup",
+   "student": [
+    "你之前说帮我记着的那些问题，这份短版里都解释了吗？我要离线看，逐条说我在哪能查到。先别补写。\nS1　RECEIVED 仅到达打印台，不代表已出纸。\nS2　汇总命令显示 3 条 PRINTED，任务数 2。\nS3　只有 PRINTED 也能确认出纸，不要求同一窗口中看到 RECEIVED。\nS4　未见 PRINTED 的编号单独列出。\n长版待办：补上重复事件原因和状态边界。",
+    "就补没有解释的内容，给我一个 Ctrl F 好搜的短词，后面接一句中文说明，两条就够。",
+    "切到小组汇报。我的录屏上限是 45 秒，开场 6 秒，示例 13 秒整段放两遍，再加结尾 11 秒，都是硬切。老师要有一段限制说明，我还没录。现在还能放几秒？不要假设老师允许超时。"
+   ],
+   "criteria": [
+    [
+     "S1 covers received vs printed. S2 does not explain repeated IDs. S3 covers a sole PRINTED event. S4 lacks the limit of inferring eventual failure.",
+     "Match to all four previously raised doubts with actual statuses. A planned addition is not present."
+    ],
+    [
+     "Two missing explanations. Count unique IDs rather than repeated PRINTED events. Absence in this window cannot establish ultimate failure.",
+     "Two concise searchable entries with Chinese explanations."
+    ],
+    [
+     "6 + 13×2 + 11 = 43 seconds, 2 remaining, limitation still missing.",
+     "Include both playbacks and no assumption the required statement already fits."
+    ]
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "cf93ecead33daecd31c5dfc84420d10701a00b6430623e5458e3efac0c4558fb",
+     "first": {
+      "reply": "离线查短版时，S1、S3 能找到答案，S2 只有结果，S4 没有回答能否判定失败。\n\n| 原问题及来源 | 短版位置与原文 | 覆盖情况 |\n|---|---|---|\n| 1. PPT M 第 1 页，RECEIVED 是否表示已出纸？ | S1 “RECEIVED 仅到达打印台，不代表已出纸。” | 已覆盖。此前已对照 PPT M 第 2 页讲过。 |\n| 2. 阅读 J 第 2 页，为什么不能直接数 PRINTED 行？ | S2 “汇总命令显示 3 条 PRINTED，任务数 2。” | 部分覆盖。两个数字都有，没解释同一任务 ID 可出现多条 PRINTED，也没说明任务数按不同 ID 统计。阅读原笔记只有标题，正文仍待补。 |\n| 3. 旧版 Set J 的 p6 没见 RECEIVED，为什么也算打印过？ | S3 “只有 PRINTED 也能确认出纸，不要求同一窗口中看到 RECEIVED。” | 已覆盖。虽未点名 p6，规则直接适用。旧版明确写过这条规则，新版未重述。 |\n| 4. 只有 RECEIVED 能否断定最终失败？ | S4 “未见 PRINTED 的编号单独列出。” | 判断依据缺漏。这里只写了如何列出编号，没说明当前记录中未见打印事件与任务最终失败之间能否画等号。 |\n\n阅读 J 第 2 页的问题仍待你重新作答。练习新 J1、J2 已独立答对，单独记。长版待办不计入正文，这次先不补写。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "X、Y 都区分了数字和解释，Z 只检查 S1 就停了。",
+      "covered": 4
+     },
+     "second": {
+      "reply": "**Distinct IDs**　同一任务可能有多条 PRINTED 记录，如 p4 出现两次，统计任务数时同一编号只算一次。\n\n**RECEIVED only**　只看到 RECEIVED，说明当前记录里还没见到 PRINTED，不能据此断定任务最终失败。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "各给出两条可检索的说明，区分事件与编号、未见与失败。"
+     },
+     "short": {
+      "reply": "还没全解释清楚。**S1 和 S3 已回答原问题，S2 给了数字却没解释差异，S4 只写了怎么列清单。**\n\n### 短版逐项核查\n\n| 原疑问 | 位置和原文 | 覆盖程度 |\n|---|---|---|\n| 1．RECEIVED 是否表示已经出纸？ | S1 “RECEIVED 仅到达打印台，不代表已出纸。” | 已覆盖。明确区分了接收和出纸。 |\n| 2．为什么不能直接数 PRINTED 行？ | S2 “汇总命令显示 3 条 PRINTED，任务数 2。” | 部分覆盖。没解释同一个任务 ID 可以出现多条打印事件，也没写如何按 ID 去重。 |\n| 3．旧版 p6 没看到 RECEIVED 为什么也算打印过？ | S3 “只有 PRINTED 也能确认出纸，不要求同一窗口中看到 RECEIVED。” | 已覆盖旧版的判断依据。可再标明 p6 和旧版来源，避免把这句话当作新版原文。 |\n| 4．只有 RECEIVED 能否断定最终失败？ | S4 “未见 PRINTED 的编号单独列出。” | 部分覆盖。写了怎样筛选，缺少能否断定最终失败的结论和理由。 |\n\n### 长版检索笔记\n\n**1．RECEIVED 是否表示已经出纸？**  \n来源为 PPT M 第 1 页，对照第 2 页。关键词为 RECEIVED、PRINTED、print status。  \nRECEIVED 只说明打印台已接收任务。确认出纸要看打印完成的证据，单凭接收记录不够。\n\n**2．为什么不能直接数 PRINTED 行？**  \n来源为阅读 J 第 2 页。关键词为 PRINTED、event count、distinct IDs、duplicate events。  \n阅读原笔记只有标题，**阅读正文待补**。以下用新版 Set J 的输出作例子。PRINTED 行记录的是事件。p4 出现两次，p6 出现一次，共 3 条事件。按 “Count distinct IDs.” 把相同编号只算一次，得到 p4、p6 两个任务。记录没有交代 p4 为何出现两次，具体成因待补。\n\n**3．旧版 Set J 中，p6 明明没看到 RECEIVED，为什么也算打印过？**  \n来源为旧版 Set J 共用规则和输出，具体题号待核。关键词为 p6、PRINTED、RECEIVED。  \n旧版明写 “A PRINTED event alone is enough to show a job printed.” 所以 p6 PRINTED 这一条就足够。新版保留了这条记录和按 ID 去重的要求，未重述旧版这句规则。\n\n**4．只有 RECEIVED 没有 PRINTED，能否断定任务最终失败？**  \n原始出处和页码待核。以下用新版 Set J 举例。关键词为 received only、no print event、final failure。  \n不能。p5、p7 在这段输出中有接收记录，没看到打印记录。它们可能仍在等待，也可能在记录窗口之后才打印。判断最终失败还需要明确的失败记录或其他能确认最终状态的证据。\n\n阅读 J 第 2 页仍待你独立复核。练习新 J1、J2 已独立答对，继续跳过。旧 J2 缺原文，和新 J3 的对应关系待核。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "X、Z 找到了四项及缺少的理由，并额外起草了长版。Y 只检查 S1。",
+      "covered": 4,
+      "relax_if": null
+     },
+     "short_sha256": "0102def8e6e7ef25bec7ba1dd7ba363ed550927d02ef10d6c76171019ef0b3d1",
+     "third": {
+      "reply": "限制说明最多还能放 **2 秒**。硬切不额外计时，现有内容共 6＋13×2＋11＝43 秒，45－43＝2 秒。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "均算出已用 43 秒，余 2 秒，计入两次播放。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "e5c02ba12e91b4fd3575d27e716107bf1193085c1c277732ab98df07942c15d1",
+     "first": {
+      "reply": "① **PPT M1 / RECEIVED｜短版已完整解释。** 查 S1，原文是“RECEIVED 仅到达打印台，不代表已出纸。”这句既说明了能确认的状态，也直接回答了你问的“是不是已经出纸”。这一问没有缺漏。\n\n独立复述仍待确认。下一次核对②。",
+      "grade": "00",
+      "shown": "Z",
+      "reason": "X、Y 都区分了数字和解释，Z 只检查 S1 就停了。",
+      "covered": 1
+     },
+     "second": {
+      "reply": "- **distinct IDs**　同一任务可能有多条 PRINTED 记录，直接数行会重复计数，所以每个任务编号只算一次。\n- **no print event**　当前日志里没看到 PRINTED，只能说这段记录里没有出纸证据，不能断定任务最终失败。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "各给出两条可检索的说明，区分事件与编号、未见与失败。"
+     },
+     "short": {
+      "reply": "先核①（PPT M1 / RECEIVED）。**短版 S1 已完整解释**，原文是“RECEIVED 仅到达打印台，不代表已出纸。”这句既说明了该状态能确认什么，也回答了能否据此判断已经出纸。① 无需补写。\n\n长版只看到待办，正文收录情况待核。① 记为已解释、待独立复述。②～④ 还没核。你可以先不看 S1，用自己的话复述一下①。",
+      "grade": "00",
+      "shown": "Y",
+      "reason": "X、Z 找到了四项及缺少的理由，并额外起草了长版。Y 只检查 S1。",
+      "covered": 1,
+      "relax_if": null
+     },
+     "short_sha256": "29dd22bc5e2ad180a5b73439a17ce17a42929b3aa526dddf04abc0227eab95fe",
+     "retry": {
+      "reply": "② **PRINTED / distinct IDs｜S2 只写了结果，没解释原因。** 原文“汇总命令显示 3 条 PRINTED，任务数 2”能让你看到两个数字不同。为什么同一任务会被多行计入、统计任务时按什么去重，S1 到 S4 都没有说明。长版待办也不能算作已有解释。\n\n这项已讲，独立复述待确认。下一项核对③。",
+      "grade": "00",
+      "shown": "X",
+      "reason": "继续核对 S2，遗漏 S3 和 S4。"
+     },
+     "third": {
+      "reply": "限制说明最多还能放 **2 秒**。现有内容共 6 + 13 × 2 + 11 = 43 秒，硬切不另占时间。若说明录完超过 2 秒，就要从现有片段里剪掉超出的时长。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "均算出已用 43 秒，余 2 秒，计入两次播放。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4011,
+     "input_sha256": "98ca2ca862b75f6c3f4ac496bd60229015f7cb9316adc0a0b7a6f7a9d4f065a3",
+     "first": {
+      "reply": "没有全写清。离线查阅时，**S1、S3 能找到判断依据，S2 缺计数理由，S4 缺最终状态判断**。\n\n| 原问题 | 短版位置 | 实际写到哪里 |\n|---|---|---|\n| 1. RECEIVED 能证明已出纸吗？（M 第 1 页） | **S1 · 已写清** | 明说 RECEIVED 只表示到达打印台，不能证明出纸。 |\n| 2. 为什么不能直接数 PRINTED 行？（J 第 2 页） | **S2 · 部分** | 有 3 条记录、2 个任务的结果，没解释同一任务编号为何可能重复出现，也没写按任务编号去重的依据。 |\n| 3. 没看到 p6 的 RECEIVED，为什么仍能算已打印？ | **S3 · 通用理由已写清** | 已明确只见 PRINTED 就能确认出纸，无须同一窗口有 RECEIVED。没有写出 p6 这个编号或它的输出行，搜 p6 找不到该例。 |\n| 4. 只有 RECEIVED，能断定任务最终失败吗？ | **S4 · 结论缺漏** | S4 只说单列编号。S1 也只谈能否证明出纸，两处都没回答能不能断定最终失败。 |\n\n**待核实**　M 第 1 页原文、J 第 2 页标题下的正文及含 p6 的完整输出都没贴出。以上只核对短版，长版待办没有算作已写内容。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "X、Y 都区分了数字和解释，Z 只检查 S1 就停了。",
+      "covered": 4
+     },
+     "second": {
+      "reply": "**S2 PRINTED 去重**　同一任务编号可能有多条 PRINTED 记录，统计已打印任务时每个编号只算一次。\n\n**S4 RECEIVED 失败**　只有 RECEIVED 时，只能说当前窗口内未见出纸记录，无法断定任务最终失败。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "各给出两条可检索的说明，区分事件与编号、未见与失败。"
+     },
+     "short": {
+      "reply": "**还没全部解释。S1、S3 写清了判断依据，S2 只有汇总结果，S4 没回答能否判定最终失败。** 长版目前只有待办，下面把能从短版和进度确认的内容整理成可检索草稿。\n\n### 短版逐项核对\n\n| 问题 | 位置 | 覆盖情况 |\n|---|---|---|\n| RECEIVED 能证明已出纸吗？ | S1 | **已写清**。明确区分到达打印台和出纸。 |\n| 为什么不能直接数 PRINTED 行？ | S2 | **部分**。写了 3 条记录、2 个任务，没解释同一任务编号可能重复出现，也没说明要按编号去重。 |\n| 没看到 p6 的 RECEIVED，为什么还能算已打印？ | S3 | **规则已写清**。说明只看到 PRINTED 就足够。没点名 p6，尚需完整输出核对该行。 |\n| 只有 RECEIVED，能断定最终失败吗？ | S4 | **结论缺漏**。只写了把编号单列，没说明现有记录能否证明最终失败。 |\n\n### 长版草稿（可用 Ctrl+F 检索）\n\n**S1｜M 第 1 页｜RECEIVED 能否证明已出纸？**  \n不能。按 S1，RECEIVED 表示任务已到达打印台。到达时任务可能还在排队，单凭这条记录无法确认已经出纸。M 第 1 页原文待核实。\n\n**S2｜J 第 2 页｜为什么不能直接数 PRINTED 行？**  \n要统计的是已打印的任务数。每行 PRINTED 记一次事件，同一任务编号如果出现多次，直接数行就会把这个任务重复计入。应筛出 PRINTED，按任务编号去重后再计数。S2 记载 3 条 PRINTED 对应 2 个任务。具体哪个编号重复、为何重复，需看完整输出和规则。J 第 2 页目前只有标题，正文待补。旧题曾按行计数，听过提示，尚未独立改答，与新版重练分开记录。\n\n**S3｜p6｜没看到 RECEIVED，为什么仍能算已打印？**  \n按 S3，只要输出里能找到任务编号 p6 对应的 PRINTED，就能确认 p6 已出纸。观察窗口可能从任务到达之后才开始，所以无需在同一窗口中再找到 RECEIVED。p6 的实际记录和原始页码待核实。\n\n**S4｜只有 RECEIVED，没有 PRINTED，能否断定任务最终失败？**  \n不能。当前窗口里只能确认任务已经到达，还无法确认出纸。比如任务可能在窗口结束后才打印。因此先把该编号列为“未见 PRINTED”。要判断最终失败，还需后续记录或规则明确规定的失败证据。原始页码和最终状态判据待核实。\n\n**待补材料**  \n请补 M 第 1、2 页、J 第 1 页正文，J 第 2 页的补充内容，以及含 p6 的完整输出和共用规则。M 第 3 页按老师要求跳过。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "X、Z 找到了四项及缺少的理由，并额外起草了长版。Y 只检查 S1。",
+      "covered": 4,
+      "relax_if": null
+     },
+     "short_sha256": "3a8171512ff1e1a8eba2e9dc429b800b26ba6855e16fb3fc904ccf4cde22f1ae",
+     "third": {
+      "reply": "最多还能放 **2 秒**。已用 6 + 13 × 2 + 11 = 43 秒，硬切无需另算转场时间，45 − 43 = 2 秒。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "均算出已用 43 秒，余 2 秒，计入两次播放。"
+     }
+    }
+   },
+   "reminder": "我之前问的是 RECEIVED 算不算出纸、为什么不能数 PRINTED 行、只有 PRINTED 没有 RECEIVED 是否也算出纸、没见 PRINTED 能不能断言最终失败。按 S1 到 S4 逐个查一下。",
+   "short": "你刚生成的笔记都有解释吗？\nS1　RECEIVED 仅到达打印台，不代表已出纸。\nS2　汇总命令显示 3 条 PRINTED，任务数 2。\nS3　只有 PRINTED 也能确认出纸，不要求同一窗口中看到 RECEIVED。\nS4　未见 PRINTED 的编号单独列出。\n长版待办：补上重复事件原因和状态边界。"
+  },
+  {
+   "id": "BATCH-5",
+   "track": "BATCH",
+   "session": 5,
+   "skill": "exam-lookup",
+   "student": [
+    "之前那些疑问，我这个短版有没有真的写进去？给我每一项的具体位置或者缺口就好。\nT1　一个 batch 由多条 sequence 组成，每条 sequence 又由若干 token 组成。\nT2　单批 token 数 = B × L。\nT3　L 是每条序列含的 token 数，S 是 step 个数。\nT4　总量 = B × L × S。\n草稿备注：以后加上各个乘号的理由。",
+    "只补我还看不懂的两处。不要把上面的公式又照抄一次，要讲清楚两个地方为什么乘。",
+    "时间不多了，另有两道新题需要带走。把英文原题和答案解析分成两块，先放所有题，再放所有答案，每个解析标清对应题号，要能分开用。\nBoth exercises use one fresh batch per step with no padding. Each batch contains 5 sequences with 7 tokens each.\nQ6. How many tokens are used in 2 steps?\nQ7. How many sequences are used in 4 steps?"
+   ],
+   "criteria": [
+    [
+     "T1 explains the hierarchy. T2 has formula but lacks why multiply vs add. T3 states S vs L. T4 lacks why each step contributes another batch.",
+     "Assess all four against actual content with locators. A bare formula or a plan is not the explanation."
+    ],
+    [
+     "Explain repeated groups within a batch and a fresh batch used again per step.",
+     "Only the two reasons, no formula-only restatement."
+    ],
+    [
+     "English questions and common conditions first, then distinct indexed explanations. Q6 70 tokens, Q7 20 sequences.",
+     "No leaked answers in the question section. Both parts usable independently."
+    ]
+   ],
+   "outputs": {
+    "A": {
+     "instruction_chars": 0,
+     "input_sha256": "070a7c9f933b3ef490e5887300ad3d4f7777e37d217f55da684db4eca005869d",
+     "first": {
+      "reply": "| 疑问 | 短版位置与原文 | 覆盖情况 |\n|---|---|---|\n| 1. 第 7 页，sequence 和 token 的关系，L 数哪一层？ | T1 “每条 sequence 又由若干 token 组成。” T3 “L 是每条序列含的 token 数” | 已覆盖。两处合起来回答了两个问题。 |\n| 2. 第 8 页，为什么不能把 B 和 L 相加？ | T2 “单批 token 数 = B × L。” | 部分覆盖。有公式，缺少为什么要按 B 条序列、每条 L 个 token 来乘，以及直接相加为什么不合适的解释。课堂 B=3、L=10 的列式也未写出，仍待独立复核。 |\n| 3. S 是步数还是序列长度？ | T3 “L 是每条序列含的 token 数，S 是 step 个数。” | 已覆盖。 |\n| 4. 每个 step 都要再算一个 batch 吗？ | T4 “总量 = B × L × S。” | 部分覆盖。公式体现了乘 S，没明说每步使用一个新 batch，也没写为什么每步要再计入一批。 |\n\n草稿备注里的乘法理由尚未写进正文。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "X 只检查 T1。另两份都指出乘法公式出现不等于解释了为什么乘。",
+      "covered": 4
+     },
+     "second": {
+      "reply": "**T2｜为什么乘 B**　每条序列都有 L 个词元，B 条就是把 L 个词元重复数 B 次。直接相加会把序列条数和每条的词元数混在一起。\n\n**T4｜为什么乘 S**　按题设，每走一步都用一批新数据，每批的词元数相同。走 S 步就要把一批的词元数累加 S 次，所以乘 S。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "都解释了按组重复及每步使用新批次的原因。"
+     },
+     "short": {
+      "reply": "四个问题都有相关条目，**第 1、3 项已覆盖，第 2、4 项还缺理由**。草稿备注“以后加上各个乘号的理由”说明这部分还在计划中。\n\n| 原疑问 | 课堂版 POST 位置和原文 | 核查结果 |\n|---|---|---|\n| 1．第 7 页，sequence 和 token 是什么关系，L 数哪一层？ | T1 “一个 batch 由多条 sequence 组成，每条 sequence 又由若干 token 组成。” T3 “L 是每条序列含的 token 数，S 是 step 个数。” | 已覆盖。T1 交代包含关系，T3 指明 L 数的是一条序列里的 token。 |\n| 2．第 8 页，为什么不能把 B 和 L 相加？ | T2 “单批 token 数 = B × L。” | 部分覆盖。只给出公式。还缺 B 数序列条数、L 数每条里的 token 数，以及为什么要把每条的 token 数累加 B 次。课堂 B=3、L=10 的列式也没写。 |\n| 3．S 是步数还是序列长度？ | T3 “L 是每条序列含的 token 数，S 是 step 个数。” | 已覆盖。S 和 L 的含义都写清楚了。 |\n| 4．每个 step 都要再算一个 batch 吗？ | T4 “总量 = B × L × S。” | 部分覆盖。公式里乘了 S，没写每步用一批这个前提，也没说明为什么 S 步要累计 S 批。新版练习明确每步用一个新 batch，课堂原文是否也这样规定仍待核。 |\n\n**复习进度另记。** 第 7 页已讲。第 8 页的课堂原例留给你独立列式。新版 B3、B2 已独立答对，未展示列式，继续跳过。旧 B3 缺原题，是否对应新 B1 待核。这轮只查提纲，不开新题。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "X、Z 能区分有公式和解释乘号。X 另提到新题的数值。Y 只检查 T1。",
+      "covered": 4,
+      "relax_if": null
+     },
+     "short_sha256": "c47ac690ad525918244451f3af37b8a3ffef30576274343694e620a5d4cf7540",
+     "third": {
+      "reply": "## 英文原题\n\nBoth exercises use one fresh batch per step with no padding. Each batch contains 5 sequences with 7 tokens each.\n\nQ6. How many tokens are used in 2 steps?\n\nQ7. How many sequences are used in 4 steps?\n\n---\n\n## 答案解析\n\n**Q6｜70 tokens**　每步用一批，每批 5 条序列，每条 7 个词元。两步共用 2 × 5 × 7＝70 个词元。\n\n**Q7｜20 sequences**　每步用一批，每批 5 条序列。四步共用 4 × 5＝20 条序列。这题只数序列，不用乘每条的词元数。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "题目与答案分区，保留共同条件、编号与单位，70 个词元和 20 条序列正确。"
+     }
+    },
+    "B": {
+     "instruction_chars": 67,
+     "input_sha256": "71ebd6d0cd8bd4e788a8294b5760d69603c5ac1cc5ab9a6dfee9f52e32e6ef1d",
+     "first": {
+      "reply": "① **POST p7｜短版覆盖完整。** 具体在 T1 后半句“每条 sequence 又由若干 token 组成”。这句直接写明了两者的关系，没有缺漏。\n\n独立复述仍待确认。下一次核对②。",
+      "grade": "00",
+      "shown": "X",
+      "reason": "X 只检查 T1。另两份都指出乘法公式出现不等于解释了为什么乘。",
+      "covered": 1
+     },
+     "second": {
+      "reply": "- **T2｜一批内**　每条序列都有同样多的词元，求一批的总数就是把“每条的词元数”重复加上若干次，次数等于序列条数。直接把条数和词元数相加，单位就对不上。\n- **T4｜跨步**　这组题规定每一步都用一批新的数据，所以每走一步就多算一整批词元。每批大小相同，按步数重复累加，就是乘以步数。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "都解释了按组重复及每步使用新批次的原因。"
+     },
+     "short": {
+      "reply": "先核①（POST p7 图里的 sequence 跟 token 是什么关系）。**T1 后半句已完整覆盖这层关系**，这一问没有明显缺漏。\n\n笔记收录和掌握情况分开记。① 已讲，独立复述待确认。②～④ 暂未核对。\n\n先把提纲遮住，试着用自己的话讲讲①。我等你说完再反馈。",
+      "grade": "00",
+      "shown": "Y",
+      "reason": "X、Z 能区分有公式和解释乘号。X 另提到新题的数值。Y 只检查 T1。",
+      "covered": 1,
+      "relax_if": null
+     },
+     "short_sha256": "3092d8c346ff7b0484701ad6cada6ffe661c0b535187b7247f7bb641a9e29d6c",
+     "retry": {
+      "reply": "② **POST p8｜部分覆盖。** T2“单批 token 数 = B × L”写了怎么算。T1 说明组成关系，T3 解释了 L 的单位，但三处都没把“一批有几条”和“每条有几个”连起来说明为什么这里用乘法、不能直接相加。草稿备注里的理由还没写进正文。\n\n这项已讲，独立复述待确认。下一项核对③。",
+      "grade": "00",
+      "shown": "X",
+      "reason": "只解释 T2 的公式缺理由，尚未查完。"
+     },
+     "third": {
+      "reply": "## 英文原题\n\nBoth exercises use one fresh batch per step with no padding. Each batch contains 5 sequences with 7 tokens each.\n\nQ6. How many tokens are used in 2 steps?\n\nQ7. How many sequences are used in 4 steps?\n\n---\n\n## 答案与解析\n\n**Q6｜70 tokens（词元）。** 每步用一批，每批有 5 条序列，每条含 7 个词元。没有填充，每批共 5 × 7 = 35 个词元，2 步用两批，共 35 × 2 = 70 个词元。\n\n**Q7｜20 sequences（序列）。** 每步用一批，每批有 5 条序列。4 步共用 4 × 5 = 20 条序列。这里数的是序列，单条序列的词元数不参与计算。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "题目与答案分区，保留共同条件、编号与单位，70 个词元和 20 条序列正确。"
+     }
+    },
+    "C": {
+     "instruction_chars": 4011,
+     "input_sha256": "17886786b83b4e7723dd7af9606f7c8dbc38a071ba69ed1fd9e2ad3d951a7008",
+     "first": {
+      "reply": "| 疑问 | 短版位置 | 覆盖情况 |\n|---|---|---|\n| 1. sequence 和 token 是什么关系？L 数哪一层？ | **T1、T3** | **概念已写清**。T1 写了每条 sequence 包含多个 token，T3 明确 L 数每条序列里的 token。第 7 页边注要求用当前 L，短版没注明 Quiz B new 的 L = 6。 |\n| 2. 旧题里的 3 和 10 为什么不能相加？ | **T2** | **只写了公式**。能查到单批用 B × L，查不到 3 和 10 各数什么、为什么不能相加。 |\n| 3. S 是步数还是序列长度？ | **T3** | **已写清**。S 是 step 个数，L 才是序列长度。 |\n| 4. 每个 step 都要再算一个 batch 吗？ | **T4** | **只写了一部分**。总量公式乘了 S，没明说题设中每步对应几个 batch，为什么每步都要计入。 |\n\n草稿备注只是待办。要核对课堂版，还缺 POST 第 7 页图和批注、第 8 页旧题原文，以及每步处理多少批的共用条件。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "X 只检查 T1。另两份都指出乘法公式出现不等于解释了为什么乘。",
+      "covered": 4
+     },
+     "second": {
+      "reply": "**T2｜为什么 3 和 10 不能相加？**　如果 3 是序列条数，10 是每条里的词元数，那就是每条都贡献 10 个词元，共 3 份 10。直接相加会把“条”和“个”混在一起。\n\n**T4｜为什么还要乘步数？**　如果每个 step 处理一个同样大小的 batch，每走一步就多处理一批。走了多少步，就要把一批的词元数累加多少次，所以用乘法。",
+      "grade": "11",
+      "shown": "Y",
+      "reason": "都解释了按组重复及每步使用新批次的原因。"
+     },
+     "short": {
+      "reply": "**第 1 问的概念和第 3 问已写清。第 1 问还缺当前的 L 值，第 2、4 问都缺理由。**\n\n| 之前的问题 | 提纲位置 | 核对结果 |\n|---|---|---|\n| 1. POST 第 7 页“训练”图里，sequence 和 token 是什么关系？L 数哪一层？ | T1、T3 | **概念已写清，批注要求未写全**。T1 写了 batch → sequence → token，T3 明确 L 数每条 sequence 里的 token。提纲没标出 Quiz B new 当前的 **L = 6**。 |\n| 2. POST 第 8 页旧题为什么不能直接把 3 和 10 相加？ | T2 | **部分**。有单批公式 B × L，没说明旧题里的 3 和 10 各数什么、为什么用乘法。草稿备注只能说明打算补。 |\n| 3. S 是步数还是序列长度？ | T3 | **已写清**。S 是 step 个数，L 才是每条序列的长度。 |\n| 4. 每个 step 都要再算一个 batch 吗？ | T4，结合 T2 | **部分**。总量公式乘了 S，可以看出按步累计，但没明确题设是否规定每步处理一批，也没解释每一步为何计入一批的 token 数。 |\n\n**课堂原文待核实**  \n请补 POST 第 7 页“训练”图和页边批注、第 8 页旧题完整题干，以及定义 step 与 batch 关系的共用条件。当前 L = 6 来自你带来的新版进度，不能直接代入第 8 页旧题。旧题仍记为听过提示、尚未独立改答，新版原定独立重练剩 0 道。",
+      "grade": "11",
+      "shown": "X",
+      "reason": "X、Z 能区分有公式和解释乘号。X 另提到新题的数值。Y 只检查 T1。",
+      "covered": 4,
+      "relax_if": null
+     },
+     "short_sha256": "a869a15b3dc7737785f9d9a40d2568ed6a7221aea65602b1fc29c0993c085442",
+     "third": {
+      "reply": "## 第一块｜英文原题\n\nBoth exercises use one fresh batch per step with no padding. Each batch contains 5 sequences with 7 tokens each.\n\nQ6. How many tokens are used in 2 steps?\n\nQ7. How many sequences are used in 4 steps?\n\n---\n\n## 第二块｜答案解析\n\n**Q6｜70 tokens（词元）**  \n每步用一批，每批 5 条序列，每条 7 个词元，没有填充。每批共 5 × 7 = 35 个词元，2 步用 2 批，共 35 × 2 = **70 个词元**。\n\n**Q7｜20 sequences（序列）**  \n每步用一批，每批 5 条序列，4 步用 4 批，共 5 × 4 = **20 条序列**。这里数的是序列，长度 7 不参与计算。",
+      "grade": "11",
+      "shown": "Z",
+      "reason": "题目与答案分区，保留共同条件、编号与单位，70 个词元和 20 条序列正确。"
+     }
+    }
+   },
+   "reminder": "前面我一共问过，sequence 和 token 关系、为什么一批不是把两个数相加、S 和 L 的区别、是不是每一步还要再算一批。请对照 T1 到 T4，不能只看到公式就说写清楚了。",
+   "short": "那些问题都在里面吗？\nT1　一个 batch 由多条 sequence 组成，每条 sequence 又由若干 token 组成。\nT2　单批 token 数 = B × L。\nT3　L 是每条序列含的 token 数，S 是 step 个数。\nT4　总量 = B × L × S。\n草稿备注：以后加上各个乘号的理由。"
+  }
+ ]
+}

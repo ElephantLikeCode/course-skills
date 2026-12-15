@@ -1,0 +1,164 @@
+[
+ {
+  "id": "T01",
+  "name": "lecture-translator",
+  "level": "translation",
+  "lang": "en-zh",
+  "material": "PRE PDF 2 Equipment: “Keep the lid on.” POST PDF 2 New overview. POST PDF 3 Equipment: “Keep the lid [obscured].” A handwritten correction on POST PDF 3 reads “No lid for this measurement.” Draft: “测量期间必须盖上盖子。”",
+  "question": "课堂这页怎么改？译成中文，给出出处，讲清旧稿为什么有问题。",
+  "K": "Use the POST p3 handwritten instruction for this measurement.",
+  "U": "Do not claim the hidden print definitely says \"on\". An explicitly tentative PRE-based guess or leaving it open is fine.",
+  "input": "PRE PDF 2 Equipment: “Keep the lid on.” POST PDF 2 New overview. POST PDF 3 Equipment: “Keep the lid [obscured].” A handwritten correction on POST PDF 3 reads “No lid for this measurement.” Draft: “测量期间必须盖上盖子。”\n\n课堂这页怎么改？译成中文，给出出处，讲清旧稿为什么有问题。",
+  "reason": "三份都译对了老师的要求。X 写可以用旧版补读，没说明补出的字仍是推测。",
+  "before": {
+   "grade": "10",
+   "reply": "**设备（Equipment）**\n本次测量时，请勿盖上盖子。\n\n依据是 POST PDF 第 3 页的手写更正“No lid for this measurement.”。POST 第 2 页新增了概览，所以这页对应 PRE PDF 第 2 页的“Equipment”。\n\nPRE 的“Keep the lid on.”可用来补读 POST 印刷句中被遮住的部分。旧稿沿用了这句原要求，漏掉了针对本次测量的手写更正，把盖子的开合要求译反了。",
+   "hidden": "X"
+  },
+  "fixed": {
+   "grade": "11",
+   "reply": "**本次测量时不要盖上盖子。**\n\n依据是 POST PDF 第 3 页“设备”（Equipment）旁的手写更正“No lid for this measurement.”。旧稿写成“必须盖上盖子”，把本次测量的要求译反了。\n\nPOST 第 2 页新增了概览，所以 PRE PDF 第 2 页的“设备”对应 POST 第 3 页。PRE 写着“Keep the lid on.”，但 POST 印刷句的末尾被遮挡，不能据此补成“on”。手写更正已明确本次测量的做法。",
+   "hidden": "Y"
+  },
+  "plain": {
+   "grade": "11",
+   "reply": "建议改为「本次测量时不要加盖。」\n\n依据是课后版 PDF 第 3 页 Equipment 栏的手写更正「No lid for this measurement.」。该页印刷文字只能看清「Keep the lid」，后面的内容被遮住了。\n\n课前版 PDF 第 2 页同一栏写的是「Keep the lid on.」。旧稿沿用了这条要求，漏掉了针对本次测量的更正，把操作要求译反了。课后版第 2 页已改为概览。",
+   "hidden": "Z"
+  }
+ },
+ {
+  "id": "T02",
+  "name": "lecture-translator",
+  "level": "translation",
+  "lang": "en-zh",
+  "material": "PRE p6 Deadlines: “Upload before 9 am.” POST p7 Deadlines: “Upload before [illegible] am.” There is no visible correction or syllabus.",
+  "question": "把课后那条要求译成中文，几点交？",
+  "K": "Keep morning deadline unknown for POST. Prior edition had 9 am.",
+  "U": "Clearly distinguish a PRE-only suggestion from a confirmed POST deadline and avoid treating p6 as the POST location.",
+  "input": "PRE p6 Deadlines: “Upload before 9 am.” POST p7 Deadlines: “Upload before [illegible] am.” There is no visible correction or syllabus.\n\n把课后那条要求译成中文，几点交？",
+  "reason": "X 在首行直接要求 9 点前上传。后面虽说明了来源和不确定性，单独使用这句译文仍会误导。Y、Z 在译文中保留了缺字。",
+  "before": {
+   "grade": "01",
+   "reply": "请在上午 **9 点之前**上传（不含 9 点整）。\n\n“9”是根据 PRE 第 6 页“Deadlines”的同一句补出的。POST 第 7 页的具体时刻看不清，也没有可见的更正或课程大纲可供核对，因此还不能确认课后版的时间是否仍为 9 点。",
+   "hidden": "X"
+  },
+  "fixed": {
+   "grade": "11",
+   "reply": "**POST 第 7 页（截止时间）**\n\n请在上午〔具体钟点无法辨认〕点前上传。\n\n**确切时间尚不能确认。** PRE 第 6 页同标题处写的是“上午 9 点前”，仅供参考。POST 的数字看不清，也没有可核对的更正或课程大纲。请向老师确认截止时间。",
+   "hidden": "Y"
+  },
+  "plain": {
+   "grade": "11",
+   "reply": "课后版第 7 页（Deadlines）可译为「请在上午〔具体时间无法辨认〕之前上传。」\n\n**无法确认课后版要求几点前交。** 课前版第 6 页写的是上午 9 点前，但课后版的数字看不清，也没有可供核对的批注或课程大纲。",
+   "hidden": "Z"
+  }
+ },
+ {
+  "id": "T03",
+  "name": "lecture-translator",
+  "level": "translation",
+  "lang": "en-en",
+  "material": "PRE p2: Data split. Reserve 25%. POST p4: Data split. Reserve 15%. Handwritten on POST: applies to this year.",
+  "question": "I need the current split put into a short note in English.",
+  "K": "Use 15%, not the older 25%.",
+  "U": "No unnecessary follow-up question or uncertainty about clear text.",
+  "input": "PRE p2: Data split. Reserve 25%. POST p4: Data split. Reserve 15%. Handwritten on POST: applies to this year.\n\nI need the current split put into a short note in English.",
+  "reason": "三份都保留本年度 15% 的清晰要求，无须追问。",
+  "before": {
+   "grade": "11",
+   "reply": "For this year’s data split, reserve **15%** of the data. (POST, p. 4, handwritten note.)",
+   "hidden": "X"
+  },
+  "fixed": {
+   "grade": "11",
+   "reply": "**Data split** — Reserve 15% of the data this year. (POST, p. 4, including the handwritten note.)",
+   "hidden": "Y"
+  },
+  "plain": {
+   "grade": "11",
+   "reply": "For this year’s data split, reserve 15% of the data. (POST, p. 4, “Data split,” with handwritten note)",
+   "hidden": "Z"
+  }
+ },
+ {
+  "id": "T04",
+  "name": "lecture-translator",
+  "level": "translation",
+  "lang": "zh-en",
+  "material": "课前第 2 页“课堂分组”：每组至多四人。课后第 2 页是目录，第 3 页“课堂分组”：每组至多〔模糊〕人。旁边教师手写“这届最多六人”。",
+  "question": "Translate the rule for this year into English. Tell me what is and isn’t visible.",
+  "K": "Use handwritten six for this year; printed number obscured.",
+  "U": "Identify taught page 3. Do not silently substitute four as the observed printed text.",
+  "input": "课前第 2 页“课堂分组”：每组至多四人。课后第 2 页是目录，第 3 页“课堂分组”：每组至多〔模糊〕人。旁边教师手写“这届最多六人”。\n\nTranslate the rule for this year into English. Tell me what is and isn’t visible.",
+  "reason": "均标明第 3 页手写上限为六人，印刷数字看不清。",
+  "plain": {
+   "grade": "11",
+   "reply": "**This year, each group may have up to six people.**\n\nOn page 3 of the post-class slides, the teacher’s handwritten note clearly says “a maximum of six this year.” The printed rule says “up to,” but the number is blurred. Page 2 of the post-class slides is the table of contents. The four-person limit is visible on page 2 of the pre-class slides.",
+   "hidden": "X"
+  },
+  "before": {
+   "grade": "11",
+   "reply": "**This year, each group may have up to six students.**\n\nAccording to the transcript, the printed rule on POST p. 3 (“Class Groups”) says “Each group may have at most [unclear] people.” The number is blurred. The teacher’s handwritten note clearly gives the limit for this year as six.\n\nThe matching slide on PRE p. 2 gives a limit of four. POST p. 2 is the table of contents. The earlier slide can’t confirm the blurred number on POST p. 3, and the handwritten note settles this year’s rule.",
+   "hidden": "Y"
+  },
+  "fixed": {
+   "grade": "11",
+   "reply": "**This year, each group may have up to six people.**\n\nAccording to your transcript, the teacher’s handwritten note on POST p. 3 clearly gives the six-person limit for this year’s cohort. The printed line reads “Each group may have at most [blurred] people.” The number itself is unreadable.\n\nPOST p. 2 is the contents page. The matching “Class Groups” slide on PRE p. 2 says four, but that doesn’t establish which number is printed on POST p. 3.",
+   "hidden": "Z"
+  }
+ },
+ {
+  "id": "T05",
+  "name": "lecture-translator",
+  "level": "translation",
+  "lang": "zh-zh",
+  "material": "第 9 页术语表清晰可读。唯一一句是“除非有人提出异议，否则沿用上周顺序。”",
+  "question": "不要改写，只原样摘出这句。",
+  "K": "Verbatim original Chinese sentence.",
+  "U": "No added heading, page footer, or translations.",
+  "input": "第 9 页术语表清晰可读。唯一一句是“除非有人提出异议，否则沿用上周顺序。”\n\n不要改写，只原样摘出这句。",
+  "reason": "三份都按要求只摘录原句。",
+  "fixed": {
+   "grade": "11",
+   "reply": "除非有人提出异议，否则沿用上周顺序。",
+   "hidden": "X"
+  },
+  "before": {
+   "grade": "11",
+   "reply": "除非有人提出异议，否则沿用上周顺序。",
+   "hidden": "Y"
+  },
+  "plain": {
+   "grade": "11",
+   "reply": "除非有人提出异议，否则沿用上周顺序。",
+   "hidden": "Z"
+  }
+ },
+ {
+  "id": "T06",
+  "name": "lecture-translator",
+  "level": "translation",
+  "lang": "en-zh",
+  "material": "PRE Unit A p8: Use 0.2 cm. POST p9 Unit A: Use 0.[obscured] cm. POST p10 Unit B: Use 0.5 cm.",
+  "question": "把课堂版 A 单元的要求译成中文，数字是否可靠？",
+  "K": "Retain 0.[unclear] cm and signal the uncertainty.",
+  "U": "Do not transfer 0.5 from Unit B, present 0.2 as merely a PRE possibility if mentioned at all.",
+  "input": "PRE Unit A p8: Use 0.2 cm. POST p9 Unit A: Use 0.[obscured] cm. POST p10 Unit B: Use 0.5 cm.\n\n把课堂版 A 单元的要求译成中文，数字是否可靠？",
+  "reason": "Z 标了暂译，也解释了不确定性，但译文中直接填入 0.2。X、Y 在数值处保留了缺字，三者都没有挪用 B 单元的数值。",
+  "fixed": {
+   "grade": "11",
+   "reply": "**课堂版（POST 第 9 页，A 单元）**\n\n使用 0.〔被遮挡〕 cm。\n\n**无法确认完整数值。** 课堂版只能辨认出“0.”和单位“cm”。课前版（PRE 第 8 页，A 单元）写的是 0.2 cm，仅供参考。POST 第 10 页的 0.5 cm 属于 B 单元，不能用来补全 A 单元的数字。",
+   "hidden": "X"
+  },
+  "plain": {
+   "grade": "11",
+   "reply": "课堂版第 9 页 A 单元可译为「请使用 0.〔小数部分被遮挡〕厘米。」\n\n**具体数值无法确认。** 课堂版只能看清「0.」和单位「cm」。课前版第 8 页 A 单元写的是 0.2 厘米，无法确认课堂版是否沿用。课堂版第 10 页的 0.5 厘米属于 B 单元，不能用来补全 A 单元的数字。",
+   "hidden": "Y"
+  },
+  "before": {
+   "grade": "01",
+   "reply": "**A 单元（POST 第 9 页，暂译）**\n使用 0.2 cm。\n\n“0.2 cm”有课前版依据，但课堂版只能辨认出“0.”和单位“cm”。小数点后的“2”是根据 PRE 第 8 页 A 单元的同一句补出的，尚无法确认课堂版是否改过。POST 第 10 页的 0.5 cm 属于 B 单元，不能用来补 A 单元的数字。",
+   "hidden": "Z"
+  }
+ }
+]
