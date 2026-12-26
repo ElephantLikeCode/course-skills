@@ -3,20 +3,28 @@
 </p>
 
 <p align="center">
-  <strong>English</strong>　·　<a href="./README.zh-CN.md">简体中文</a>　·　<a href="#try-one-skill">Quick start</a>　·　<a href="#skill-library">10 skills</a>　·　<a href="#how-we-check-quality">Evaluation</a>　·　<a href="https://github.com/ElephantLikeCode/course-skills/releases/latest">Downloads</a>　·　<a href="./LICENSE">MIT</a>
+  <strong>English</strong>　·　<a href="./README.zh-CN.md">简体中文</a>　·　<a href="./docs/quickstart.es.md">Español</a>　·　<a href="./docs/quickstart.ja.md">日本語</a>　·　<a href="#try-one-skill">Quick start</a>　·　<a href="#skill-library">10 skills</a>　·　<a href="#how-we-check-quality">Evaluation</a>　·　<a href="https://github.com/ElephantLikeCode/course-skills/releases/latest">Downloads</a>　·　<a href="./LICENSE">MIT</a>
 </p>
 
-**Understand a lecture, make a study sheet or check what your team still needs to submit.** Course Skills gives you 10 sets of instructions for your AI chat. Each one tells the AI what to look at, how to help and when to stop.
+**Bring your slides, practice questions or project brief to the AI chat you already use.** These 10 skills help you pick up a lecture, practice without spoilers and catch missing work before a deadline.
+
+| Try a sample | What to look for |
+| --- | --- |
+| [Study a lesson](https://skills.100elephants.top/?lang=en#study-session) | Why is the combined average 74? See the calculation, then stop before the next section. |
+| [Practice questions](https://skills.100elephants.top/?lang=en#exam-simulator) | Choose **All, no answers**. Get the remaining questions in their original wording and try them before seeing any solutions. |
+| [Check team duties](https://skills.100elephants.top/?lang=en#group-project-review) | The group report was uploaded. My review of C is still a draft. |
+
+**Try it in** [English](https://skills.100elephants.top/?lang=en#study-session) · [简体中文](https://skills.100elephants.top/?lang=zh#study-session) · [Español](https://skills.100elephants.top/?lang=es#study-session) · [日本語](https://skills.100elephants.top/?lang=ja#study-session). No sign-up on the site, installation or course files needed.
 
 ## Try one skill
 
-All you need is an AI chat that accepts text. **No installation, download or course files needed.**
+You can inspect a written example on the page before sending anything to an AI.
 
-1. [Open the sample lesson](https://skills.100elephants.top/?lang=en#study-session). It opens **Study a lesson** with a short reading and a sample student's notes.
-2. Leave **Try a sample** and **No installation** selected. Click **Copy for AI chat**.
-3. Open a new conversation in the AI chat you usually use. Paste and send. The text includes the reading and the question. The reply appears in your chat.
+1. [Open the sample lesson](https://skills.100elephants.top/?lang=en#study-session) and expand **See a sample result**. The example stays on the page.
+2. Keep **Try a sample** and **No installation** selected. Click **Copy for AI chat**.
+3. Paste into your usual AI chat and send. The reading and your question are included. Your AI writes the reply.
 
-> **What should happen?** Two observations average 90 and eight others average 70. The AI should explain why the combined average is 74, then wait. You can read the explanation without taking a quiz.
+> **Try a follow-up** · “What changes if I pick either group with equal probability first? Use the same numbers.” The answer should now be 80. Each group has an equal chance regardless of size.
 
 **Ready to use your own slides?** Select **My materials**, replace **Your request** with something like the message below and click **Copy for AI chat**. Paste it into your chat and attach the slides or paste the relevant passage in the same message. Only share material your course allows.
 
@@ -48,16 +56,16 @@ Choose a task below to open its sample. Switch tasks in the sidebar on desktop o
 
 **Curious about group work?** Try [Check team duties](https://skills.100elephants.top/?lang=en#group-project-review) with the same three steps. In the sample, A submitted a reflection but left a review of C in draft. The team has a receipt for the report and still needs to confirm which version was uploaded.
 
-**Want all the questions at once?** Choose **Practice questions** and select **Full set**. To work through the set before seeing any answers, replace the request with this message.
+**Want the whole set?** In **Practice questions**, choose **All, no answers** to work through the set first. Pick **Full set + key** for solutions at the end. **One at a time** waits after each question.
 
-> List all unfinished questions at once. Keep the original wording and IDs. Wait for my attempts before checking each answer.
+> “I’ve only finished part (b). Check just that part, give me one hint if necessary and leave (a) and (c) for later.”
 
 ## Make it work for your course
 
 - **Study in one language.** Set **Explain in** to **Auto** and ask in that language. Short follow-ups keep the current explanation language.
 - **Study across languages.** For English slides with explanations in Chinese, choose **Simplified Chinese** under **Explain in**. You can keep the original wording of questions. For a translated deck, use **Translate slides** and set **Translate into** separately.
-- **Continue later.** Ask for a short note with your place, open questions and next step. Bring that note and the relevant source material to the next chat.
-- **Share a task.** Copy the page address, for example [Check team duties](https://skills.100elephants.top/?lang=en#group-project-review). The link can specify the task and interface language. It leaves out edits, progress and coaching preferences. Reloading clears your edits.
+- **Continue later.** Ask for a **Checkpoint for chat** in the follow-up menu of a lesson or practice session. Next time, select **My materials**, tick **Include progress from a previous chat** and paste the note. Bring the relevant source too. This also works when you make a study sheet.
+- **Share a sample.** Click **Copy sample link**. The link contains only the task and interface language. Your text, progress and coaching choices stay out of it. A checked note *is* included in copied prompts and Markdown downloads. Reloading clears your edits.
 
 <details>
 <summary><strong>Which version should I use?</strong></summary>
@@ -66,7 +74,7 @@ Choose a task below to open its sample. Switch tasks in the sidebar on desktop o
 - **To keep a copy of the page**, [download the offline HTML](https://github.com/ElephantLikeCode/course-skills/releases/latest/download/Course-Skills.html) and open it in your browser. You can prepare prompts offline. You still need your own AI for replies. **Save .md** saves the prompt as a text file.
 - **If you installed a skill**, choose **Skill installed** to use the short skill name. Reading files, inspecting a real ZIP or running scripts needs a tool with the corresponding capabilities.
 
-The lesson, derivation, study sheet and practice samples have English and Chinese editions. To switch language mid-chat, change **Explain in** and select **Copy follow-up**. Explicit language requests take priority.
+For lessons, derivations, study sheets and practice, switch **Sample text** between English, Simplified Chinese, Spanish and Japanese. **Explain in** has nine presets and **Other…** for another language. To switch mid-chat, change this choice and click **Copy follow-up**. Your explicit request takes priority. The shared skill instructions are written in English.
 
 [![Choose a task, edit the request and copy it with sample material.](./docs/starter.png)](https://skills.100elephants.top/?lang=en#study-session)
 
@@ -173,7 +181,7 @@ a checkpoint to paste into a new chat, including the remaining original
 questions in order. No hints or answers.
 ```
 
-Paste the checkpoint into a fresh chat with the skill installed. For regular chat, put the checkpoint in **Your request** under **My materials** and copy the full prompt again. **S1 should be next.** A2 stays complete with correctness unknown. [Try the restart with the full bank](./docs/practice-cases.md#continue-in-a-fresh-chat).
+Paste the checkpoint into a fresh chat with the skill installed. For regular chat, choose **My materials**, tick **Include progress from a previous chat**, paste the checkpoint and copy the full prompt again. **S1 should be next.** A2 stays complete with correctness unknown. [Try the restart with the full bank](./docs/practice-cases.md#continue-in-a-fresh-chat).
 
 **Expecting a revised question bank?** Keep a copy of the old questions, including the ones you solved on your own. If you cannot bring the sheet and your course allows it, keep one short detail for each completed exercise. For example, “three steps, find sequences” distinguishes it from a question about tokens. [See an example with a changed unit](./evals/semester#when-a-worksheet-changes).
 
@@ -209,9 +217,11 @@ To try a skill without installing it, open the cloned folder in a file-aware age
 
 Every pull request to `main` and every update to it runs the tests on Linux and Windows, including the PDF checks. A release tag must pass the same checks before its downloads are published.
 
+
+The current browser tests check all four interfaces, copied prompts, sample links and progress isolation. The AI reply comparisons below are earlier, small trials with synthetic materials. They do not measure learning gains or certify model performance in Spanish or Japanese.
 | Check | What we observed | Inspect |
 | --- | --- | --- |
-| English and Chinese across all 10 skills | All 30 first replies used the expected explanation language. The picker honored all four switches to Chinese and kept the original language in eight same-language checks. | [Synthetic tasks, messages and replies](./evals/languages) |
+| English and Chinese across all 10 skills | All 30 first replies used the expected explanation language. The model honored all four switches to Chinese and kept the original language in eight same-language checks. | [Synthetic tasks, messages and replies](./evals/languages) |
 | Four study paths, five chats each with a development draft | The first reply met both checks on **16/16** restarts with a skill, **15/16** in plain chat and **12/16** with one generic preference. All three picked the right practice item every time. | [Checkpoints, short requests and missed cases](./evals/semester) |
 | 20 new questions, two per skill | Both groups got the content right on **20/20**. The skill met all requirements on **20/20**, plain chat on **19/20**. The extra pass came from stopping at a hint. | [Original replies, translation checks and a one-line alternative](./evals/paired) |
 | Earlier study, 20 tasks repeated three times | **59/60** replies met all checks with a specified skill, **43/60** without. More passes on 8 prompts, ties on 12. | [Retained replies, criteria and limitations](./evals/course) |
@@ -247,3 +257,5 @@ Check the rendered translation and the content behind each page mapping. A ZIP i
 Found a case the agent mishandled? [Open an issue](https://github.com/ElephantLikeCode/course-skills/issues/new) with a small synthetic input, the reply and what you expected.
 
 Want to help? [Find a first task and test your change](./CONTRIBUTING.md).
+
+If you want to find these skills again next semester, **Star** this repository on GitHub. You can also send a classmate a sample link without sharing your own notes.

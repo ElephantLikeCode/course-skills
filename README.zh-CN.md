@@ -3,20 +3,28 @@
 </p>
 
 <p align="center">
-  <a href="./README.md">English</a>　·　<strong>简体中文</strong>　·　<a href="#先试一个技能">免安装试用</a>　·　<a href="#技能清单">10 个技能</a>　·　<a href="#怎么判断技能好不好用">效果评测</a>　·　<a href="https://github.com/ElephantLikeCode/course-skills/releases/latest">下载</a>　·　<a href="./LICENSE">MIT</a>
+  <a href="./README.md">English</a>　·　<strong>简体中文</strong>　·　<a href="./docs/quickstart.es.md">Español</a>　·　<a href="./docs/quickstart.ja.md">日本語</a>　·　<a href="#先试一个技能">免安装试用</a>　·　<a href="#技能清单">10 个技能</a>　·　<a href="#怎么判断技能好不好用">效果评测</a>　·　<a href="https://github.com/ElephantLikeCode/course-skills/releases/latest">下载</a>　·　<a href="./LICENSE">MIT</a>
 </p>
 
-**用 AI 读懂课件、整理复习资料，或核对小组作业还缺什么。** Course Skills 提供 10 个学习技能。每个技能都是一份可以直接发给 AI 的说明，告诉它该看什么资料、怎样帮你。
+**把课件、题库或作业要求交给你平时用的 AI。** 这 10 个技能可以接着上次的进度讲课、陪你自测，也能在交作业前帮你查漏。
+
+| 点开试试 | 你会看到什么 |
+| --- | --- |
+| [学习课件与续学](https://skills.100elephants.top/?lang=zh#study-session) | 为什么两组的总平均数是 74？讲清这一处，先不往下讲。 |
+| [刷题与续练](https://skills.100elephants.top/?lang=zh#exam-simulator) | 点「整套自测」，一次拿到剩下的英文原题，自己做完再对答案。 |
+| [小组分工与互评](https://skills.100elephants.top/?lang=zh#group-project-review) | 组员交了报告，我对 C 的互评却还停留在草稿。 |
+
+**直接试用**　[简体中文](https://skills.100elephants.top/?lang=zh#study-session) · [English](https://skills.100elephants.top/?lang=en#study-session) · [Español](https://skills.100elephants.top/?lang=es#study-session) · [日本語](https://skills.100elephants.top/?lang=ja#study-session)。无需在这里注册、安装或准备课件。
 
 ## 先试一个技能
 
-用你平时聊天的 AI 就行。**不用安装，不用下载，也不用准备课件。**
+想先看看它能做什么，可以直接展开写好的参考示例。
 
-1. [打开课件示例](https://skills.100elephants.top/?lang=zh#study-session)。页面会选中「学习课件与续学」。即使是第一次用，也有示例讲义和进度可用。
+1. [打开课件示例](https://skills.100elephants.top/?lang=zh#study-session)，点「看看示例效果」。参考答案只在页面上显示。
 2. 保留「试用示例」和「直接使用（免安装）」，点 **「复制到 AI 对话」**。
-3. 打开你平时用的 AI，新建对话，粘贴并发送。复制的文字里已经有讲义和问题，AI 会在对话里回答。
+3. 打开你平时用的 AI，粘贴并发送。复制的内容已经带上了讲义和问题，AI 会在对话里回答。
 
-> **怎么知道用对了？** 一组有 2 个数，平均值是 90，另一组有 8 个数，平均值是 70。AI 应该解释为什么合起来的平均值是 74，然后等你继续。你可以只听讲，不做题。
+> **接着试一句**　“如果先等概率选一组，再选组内的一个数，结果会怎样？沿用刚才的例子。” 这次两组被选中的概率相同，结果应为 80。
 
 **想用自己的课件？** 选「我的资料」，把「你的问题」改成下面这样，再点「复制到 AI 对话」。在同一条 AI 消息里粘贴提示，附上课件或贴出相关段落。请只分享课程允许使用的材料。
 
@@ -48,16 +56,16 @@
 
 **想看小组任务的例子？** 打开[小组分工与互评](https://skills.100elephants.top/?lang=zh#group-project-review)，用同样的三步试一次。示例里，A 已交了个人反思，对 C 的互评却还在草稿里。小组报告有上传回执，仍要核实交的是哪一版。
 
-**想一次拿到整套题？** 在「刷题与续练」里选「整套出题」，再复制提示。想自己做完再对答案，可以把问题换成这句。
+**想一次拿到整套题？** 选「整套自测」先拿题目，做完再对答案。想同时拿到分开的题目和解析，选「整套含详解」。需要做一道再看下一道，选「逐题练习」。
 
-> 一次列出范围内所有没做完的题，保留原题和编号。先别给答案，等我发来自己的做法再逐题核对。
+> 我只做完了第 (b) 问。先批改这一问，错了就给一个提示。(a) 和 (c) 留给我自己做。
 
 ## 换成自己的学习方式
 
 - **材料和讲解用同一种语言**　「讲解语言」选「自动」，用你想听的语言提问。简短追问会沿用当前的讲解语言。
 - **英文课件，中文学习**　「讲解语言」选「简体中文」。需要保留英文原题时可以直接写明。要翻译整页，选「课件翻译」，再单独选「译为」。
-- **下次接着学**　让 AI 写一份进度，记下学到哪、哪里还没懂和下一步。换对话时，把进度和所需原文一起带过去。
-- **分享给同学**　复制在线页网址，例如[小组分工与互评](https://skills.100elephants.top/?lang=zh#group-project-review)。链接可以指定任务和界面语言，不含草稿、学习进度或讲解偏好。刷新网页会清空修改。
+- **下次接着学**　讲课或刷题时，在追问菜单选「留一份可粘贴的进度」，把追问发给 AI。下次选「我的资料」，勾选「带上次对话的学习进度」，贴进度，再附上相应的课件或原题。做速查表也可以带进度。
+- **分享给同学**　点「复制示例链接」，只分享任务和界面语言，不含自己的问题、进度和讲解偏好。勾选进度时，复制给 AI 的提示和保存的 Markdown 文件会带上进度。刷新网页会清空修改。
 
 <details>
 <summary><strong>试用页、离线版和安装包怎么选？</strong></summary>
@@ -66,7 +74,7 @@
 - **想把网页留在电脑上**　[下载离线版 HTML](https://github.com/ElephantLikeCode/course-skills/releases/latest/download/Course-Skills.html)，用浏览器打开。断网时也能整理提示，回答仍由你选择的 AI 提供。「保存为 .md」会保存提示文本。
 - **已经安装了技能**　选「已安装技能」，复制的内容会用简短的技能名调用。要读取文件、检查真实的 ZIP 或运行脚本，所用工具需要具备相应能力。
 
-听课、推导、速查表和刷题的示例原文可切换中英文。切换讲解语言后，点「复制追问」可把新要求发到原对话。你写明的语言要求优先。
+听课、推导、速查表和刷题提供英文、简体中文、西班牙语、日语四种示例原文。「讲解语言」有九种预设，还可以选「其他语言…」自行填写。中途换语言，点「复制追问」发送到原对话。你在问题里写明的要求优先。通用技能说明使用英文。
 
 [![试用页中可以选择任务、编辑问题和复制提示。](./docs/starter-zh.png)](https://skills.100elephants.top/?lang=zh#study-session)
 
@@ -172,7 +180,7 @@ A2 我已经在纸上做完了，先不对答案。今天就停在这里。
 不要附提示或答案。下次还是中文辅导，一次一道。
 ```
 
-把进度粘贴到已安装技能的新对话里。免安装时，选「我的资料」，把进度填入「你的问题」，再复制到新对话里发送。**应该只剩 S1**。A2 记为已完成，正确性未知。[用完整题库试一次续练](./docs/practice-cases.md#continue-in-a-fresh-chat)。
+把进度粘贴到已安装技能的新对话里。免安装时，选「我的资料」，勾选「带上次对话的学习进度」并粘贴进度，再复制到新对话里发送。**应该只剩 S1**。A2 记为已完成，正确性未知。[用完整题库试一次续练](./docs/practice-cases.md#continue-in-a-fresh-chat)。
 
 **老师可能换题库？** 留一份旧题，包括已经独立做对的题。带不走原卷时，如果课程允许，给已做对的题也记一句条件和所求。例如“三步，求序列数”，就能和改问词元数的新题区分开。[看一道只改了单位的题](./evals/semester/README.md#中文说明)。
 
@@ -207,6 +215,8 @@ npx skills add ElephantLikeCode/course-skills --skill '*' -a codex
 [![自动测试](https://github.com/ElephantLikeCode/course-skills/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ElephantLikeCode/course-skills/actions/workflows/ci.yml)
 
 每次向 `main` 提交合并请求或更新主分支，GitHub 都会在 Linux 和 Windows 上运行测试，包括 PDF 检查。发布新版本前，版本标签对应的代码也要通过相同的测试。
+
+新版浏览器测试检查四种界面、复制内容、示例链接和进度隔离。下表的 AI 回答对照来自早期的小规模模拟试用，不能据此推断学习成绩，也未系统评测日语和西语模型表现。
 
 | 检查内容 | 本次观察 | 自己核对 |
 | --- | --- | --- |
@@ -244,3 +254,5 @@ python -m unittest discover -s tests
 遇到技能处理不好的情况，欢迎用一份合成小样例[提交反馈](https://github.com/ElephantLikeCode/course-skills/issues/new)，附上实际回复和你的预期。
 
 想一起改进这个项目？[从一个小任务开始，了解如何修改和测试](./CONTRIBUTING.zh-CN.md)。
+
+下学期还想用的话，可以点仓库右上角的 **Star** 收藏。给同学分享示例链接时，不需要发送自己的笔记。

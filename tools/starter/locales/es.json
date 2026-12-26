@@ -1,0 +1,228 @@
+{
+  "ui": {
+    "interface": "Idioma de la interfaz",
+    "tag": "Elige una tarea, copia el mensaje y envíalo en tu chat de IA.",
+    "choose": "Elige una tarea",
+    "study": "Estudio y exámenes",
+    "projects": "Proyectos y entregas",
+    "source": "Material",
+    "mode": "Modo de uso",
+    "sample": "Probar un ejemplo",
+    "own": "Mi material",
+    "chat": "Sin instalar",
+    "installed": "Skill instalada",
+    "format": "Formato de práctica",
+    "drill": "Una por una",
+    "paper": "Todas sin respuestas",
+    "packet": "Todas con soluciones",
+    "useTool": "Usa un chat que tenga esta skill instalada.",
+    "attach": "Adjunta el archivo o pega el fragmento en el mismo mensaje de tu chat.",
+    "included": "Incluye material de ejemplo. No hace falta subir archivos.",
+    "sampleText": "Material",
+    "coach": "Explicar en",
+    "auto": "Según mi pregunta",
+    "target": "Traducir al",
+    "custom": "Por ejemplo, italiano",
+    "customCoach": "Otro idioma para la explicación",
+    "customTarget": "Otro idioma de traducción",
+    "customMissing": "Indica un idioma para la explicación o elige «Según mi pregunta».",
+    "nameTarget": "Indica el idioma aquí o en tu petición.",
+    "explicitTarget": "Prevalece el idioma que pidas en el mensaje.",
+    "request": "Tu petición",
+    "reset": "Restablecer",
+    "copy": "Copiar para el chat",
+    "save": "Guardar .md",
+    "how": "Pega el texto y envíalo en tu chat de IA para recibir la respuesta.",
+    "next": "Seguir en el mismo chat",
+    "again": "Copiar seguimiento",
+    "privacy": "Al recargar se borran los cambios. Comparte solo material que tengas permiso para usar.",
+    "preview": "Ver lo que se copiará",
+    "guide": "instrucciones en inglés",
+    "sampleFiles": "archivos de ejemplo: {n}",
+    "empty": "Primero escribe tu pregunta.",
+    "copiedOwn": "Copiado. Pégalo en tu chat y añade el material.",
+    "copiedSample": "Copiado. Pégalo y envíalo en tu chat.",
+    "copiedNext": "Seguimiento copiado.",
+    "manual": "Texto seleccionado. Usa la opción Copiar del dispositivo.",
+    "result": "Ver ejemplo de respuesta",
+    "resultHint": "Ejemplo para la petición original, en el idioma de la interfaz. No se incluye en el texto copiado.",
+    "resume": "Añadir el progreso de otro chat",
+    "progress": "Progreso anterior",
+    "pasteNote": "Pega tu nota con la asignatura, la edición y el último paso que intentaste.",
+    "privateNote": "Con la casilla marcada, la nota se copia y se guarda en el .md. Desmárcala para excluirla o recarga para borrarla.",
+    "noNote": "Pega tu progreso o desmarca la casilla.",
+    "bookmark": "Guardar en GitHub",
+    "share": "Copiar enlace",
+    "shared": "Enlace copiado. Solo incluye la tarea y el idioma de la interfaz.",
+    "use": "Usa ${id}",
+    "intro": "Usa el material y la guía que siguen. Responde solo a mi petición. Los scripts locales son opcionales. Señala qué comprobaciones necesarias no puedes realizar.",
+    "autoRule": "Explica en el idioma de mi pregunta en «Mi petición». En caso de duda, usa el español.",
+    "chosen": "Explica en {language}.",
+    "continueRule": "Si solo pido continuar, conserva el idioma de explicación acordado para este curso.",
+    "priority": "Tienen prioridad los idiomas que pida expresamente.",
+    "quote": "Conserva las citas textuales y respeta el idioma que exija cada entrega. Solo añade una traducción paralela si la pido.",
+    "translation": "Por defecto, traduce al {language}.",
+    "askTarget": "Si mi petición no aclara a qué idioma traducir, pregúntamelo.",
+    "preserve": "Conserva el texto que ya esté en el idioma de destino salvo que pida modificarlo.",
+    "keep": "Sigue explicando en el idioma que estamos usando.",
+    "keepTarget": "Mantén el idioma de destino actual.",
+    "overrideTarget": "Si indico otro idioma de destino, dale prioridad.",
+    "materials": "Material ficticio del ejercicio",
+    "myRequest": "Mi petición",
+    "packetRequest": "Presenta de una vez todos los ejercicios pendientes y los que debo repetir dentro del temario. Conserva enunciados, datos comunes e identificadores. Al final, separa las soluciones razonadas en el mismo orden.",
+    "paperRequest": "Dame de una vez todos los ejercicios pendientes o por repetir del temario. Conserva los enunciados, los datos comunes y los identificadores. Sin respuestas, soluciones ni pistas. Espera mis intentos y revisa solo los apartados que entregue.",
+    "packetRule": "Usa el modo Packet salvo que pida otra cosa. El ejemplo de progreso de la guía solo ilustra el formato. Usa mi progreso real y mis preferencias.",
+    "paperRule": "Usa el modo de solo preguntas salvo que pida cambiarlo. No incluyas las soluciones, ni siquiera al final.",
+    "progressRule": "Usa esta nota solo como contexto de la misma asignatura. Contrástala con el material actual. Mi petición y mis ajustes explícitos de hoy tienen prioridad. Si falta algo, pide solo lo necesario para continuar.",
+    "resumeAuto": "Conserva el idioma de explicación acordado en la nota para esta asignatura. Si no figura, usa el de mi petición.",
+    "practiceStart": "Quedan dos ejercicios. Empieza con A2 y espera mi respuesta.",
+    "practicePaper": "Dos ejercicios. Al terminar S1, espera sin dar pistas ni soluciones.",
+    "practiceKey": "Soluciones aparte",
+    "answer": "A2 · (3 × 10 + 7 × 20) ÷ 10 = 17.\nS1 · No. Cada canica del primer frasco tiene probabilidad ½ × ½ = ¼ y cada una del segundo, ½ × ⅛ = 1/16."
+  },
+  "languages": {
+    "en": "inglés",
+    "zh": "chino simplificado",
+    "es": "español",
+    "ja": "japonés",
+    "fr": "francés",
+    "de": "alemán",
+    "ko": "coreano",
+    "pt": "portugués",
+    "zh-Hant": "chino tradicional",
+    "other": "Otro idioma…"
+  },
+  "tasks": {
+    "study-session": {
+      "label": "Estudiar una lección",
+      "help": "Aprende un concepto con tus apuntes o retoma una duda pendiente.",
+      "ask": "Usa la sección 2 para explicarme por qué en este caso no basta con promediar las dos medias. Conserva los términos originales. No me hagas preguntas de prueba y deja una nota breve para la próxima sesión.",
+      "own": "Empieza por el primer concepto del material. Si adjunto una nota de progreso, retoma el punto en que me quedé. Usa un ejemplo y cita la sección. Espera antes de continuar. Hazme preguntas de práctica solo si te lo pido.",
+      "follow": "Prepara una nota para otro chat con mi posición, lo que hice sin ayuda, las dudas pendientes y el próximo paso. Anota por separado el idioma de explicación. Conserva los enunciados pendientes en su idioma original salvo que pida traducirlos.",
+      "outcome": "§2 · Cada observación pesa lo mismo. El grupo A suma 2 × 90 = 180 y B suma 8 × 70 = 560. La media conjunta es 740 ÷ 10 = 74. Promediar las dos medias daría al grupo pequeño el mismo peso que al grande.\nPróxima sesión: empezar en §3, sin preguntas de prueba.",
+      "actions": {
+        "continue": {
+          "label": "Retomar la lección",
+          "text": "Vuelve al punto donde paramos antes de mi duda. Usa la misma edición, explica el siguiente concepto completo y espera."
+        },
+        "later": {
+          "label": "Dejarlo para después",
+          "text": "Anota mi última duda para el final del capítulo. Indica la fuente y qué falta por comprobar. No cambies mi ficha todavía."
+        },
+        "checkpoint": {
+          "label": "Preparar una nota para otro chat"
+        },
+        "save": {
+          "label": "Guardar el progreso en la carpeta",
+          "text": "Guarda mi posición en la carpeta de esta asignatura. Actualiza la nota de progreso que ya existe o usa study-progress.md. Anota la próxima sección, el trabajo independiente, las dudas aplazadas y mi idioma habitual de explicación. Conserva la práctica. Si no puedes guardar archivos, dame una nota que pueda copiar."
+        }
+      }
+    },
+    "lecture-translator": {
+      "label": "Traducir diapositivas",
+      "help": "Conserva las correcciones de clase, los diagramas y la terminología.",
+      "ask": "Traduce las diapositivas en el orden en que se explicaron y corrige el borrador inicial. Alinea las páginas por su contenido, conserva los rótulos de las figuras y señala las anotaciones ilegibles.",
+      "own": "Traduce las páginas que adjunto. Conserva las referencias a diapositivas, los términos, las fórmulas, los rótulos y las correcciones manuscritas. Identifica las partes ilegibles.",
+      "follow": "Vuelve a comprobar los títulos, las negaciones, las correcciones y los rótulos de las figuras con el original.",
+      "outcome": "POST, pág. 2 · «Grado de un vértice». Conserva «grado 0» y marca la palabra tapada para verificarla con la diapositiva de clase.\nPOST, pág. 3 · No se debe omitir el término constante. La anotación dice x_i^2 + 3."
+    },
+    "math-walkthrough": {
+      "label": "Revisar una derivación",
+      "help": "Identifica el primer paso incorrecto usando tu propia notación.",
+      "ask": "Encuentra el primer paso incorrecto de mi borrador. Compara mi método con el de mi compañera usando los mismos números y comprueba una componente a mano.",
+      "own": "Localiza el primer paso dudoso de mi razonamiento. Dame una sola pista concreta con mi notación. Déjame intentarlo antes de mostrar la solución.",
+      "follow": "Comprueba mi corrección con los supuestos originales. Explica solo el primer problema que quede.",
+      "outcome": "§2 · En wᵀX no coinciden las dimensiones internas, 3 y 2. Xw da una columna y wᵀXᵀ los mismos valores en una fila. La primera coordenada es (2 + 2 + 6) ÷ 3 = 10/3. Conserva el origen fijo."
+    },
+    "lecture-coverage": {
+      "label": "Detectar lagunas",
+      "help": "Compara tus notas con las diapositivas y separa lo que falta de lo que aún no entiendes.",
+      "ask": "Comprueba los totales de páginas del registro. Distingue las páginas sin registro, las pendientes de verificar, las omitidas a propósito y las dudas del estudiante.",
+      "own": "Compara mis materiales de repaso en conjunto con las diapositivas originales. Separa las páginas que faltan de mis dudas pendientes.",
+      "follow": "Indica qué debo comprobar primero y el lugar exacto de la fuente que debo consultar.",
+      "outcome": "11 páginas · 8 registradas, 1 omitida a propósito, 1 sin registro y 1 por verificar.\nFalta la pág. 5 de A. Revisa el subíndice en la 8. La duda sobre los pesos de la pág. 3 sigue abierta aunque sí figure en los apuntes."
+    },
+    "exam-lookup": {
+      "label": "Crear una ficha de repaso",
+      "help": "Conecta cada regla de tus apuntes con un ejemplo y una entrada del índice.",
+      "ask": "Convierte mi duda en una regla, un ejemplo resuelto y una entrada del índice para estudiar en casa. Usa el mismo identificador en los tres.",
+      "own": "Organiza mis apuntes en una ficha de consulta con ejemplos resueltos. Vincula cada regla con su ejemplo y su entrada de índice usando el mismo identificador.",
+      "follow": "Comprueba que cada entrada del índice lleva a la regla y al ejemplo correspondientes. No inventes números de página.",
+      "outcome": "M1 · Regla: si cada observación es equiprobable, pondera las medias por el tamaño del grupo.\nM1 · Ejemplo: (2 × 90 + 8 × 70) ÷ 10 = 74.\nM1 · Índice: grupos de distinto tamaño, §2.",
+      "actions": {
+        "locate": {
+          "label": "Localizar mis dudas",
+          "text": "Revisa si la ficha responde a mis preguntas anteriores. Señala la ubicación de cada respuesta y distingue una fórmula de la explicación que pedí. Solo revisa, sin editar."
+        },
+        "gaps": {
+          "label": "Repasar solo las lagunas",
+          "text": "Me queda poco tiempo. Compara el material original con mi ficha. Explica solo lo que marqué como confuso o lo que no puedo encontrar. Conserva los términos originales."
+        },
+        "index": {
+          "label": "Revisar el índice"
+        }
+      }
+    },
+    "exam-simulator": {
+      "label": "Practicar preguntas",
+      "help": "Resuelve preguntas una a una o practica con el conjunto completo, con o sin soluciones.",
+      "ask": "Cuenta los ejercicios pendientes y los que debo repetir dentro del temario. Conserva el enunciado original. Hazme solo la primera pregunta y espera mi respuesta.",
+      "own": "Usa mi banco de preguntas y mi progreso más reciente. Cuenta los ejercicios pendientes y los que debo repetir. Conserva el texto original y espera mi respuesta después de cada pregunta.",
+      "follow": "Para aquí. Prepara una nota para un chat nuevo con los enunciados pendientes, los datos comunes, el orden y el idioma de explicación. Distingue entre intentos sin corregir, con ayuda e independientes. Si no voy a tener la versión anterior, incluye detalles para reconocer los ejercicios completados. No des respuestas.",
+      "outcome": "Quedan dos ejercicios del temario",
+      "actions": {
+        "clarify": {
+          "label": "Aclarar el enunciado",
+          "text": "No entiendo qué se pide en este apartado. Explica los términos clave, los datos y lo que debo hallar. No des un método ni la respuesta."
+        },
+        "step": {
+          "label": "Comprobar solo este paso",
+          "text": "Comprueba únicamente el paso que acabo de escribir. Si está mal, dame una pista. Deja que haga el resto."
+        },
+        "answers": {
+          "label": "Separar las soluciones",
+          "text": "Dame solo los apartados pendientes y los que debo repetir, con su enunciado y datos comunes originales. Separa las soluciones razonadas y conserva los identificadores."
+        },
+        "checkpoint": {
+          "label": "Preparar una nota para otro chat"
+        },
+        "save": {
+          "label": "Guardar el progreso en la carpeta",
+          "text": "Pausa y guarda el progreso en la carpeta de esta asignatura. Usa la nota existente o study-progress.md. Anota el último apartado revisado, el siguiente identificador original, los reintentos y mi idioma habitual de explicación. Conserva la posición en la lección y los puntos para la ficha. Si no puedes guardar el archivo, dame una nota para copiar."
+        }
+      }
+    },
+    "group-project-review": {
+      "label": "Revisar tareas del equipo",
+      "help": "Averigua qué debe entregar o confirmar cada integrante.",
+      "ask": "Soy A. ¿Qué me falta por hacer? Distingue las entregas confirmadas, las versiones por verificar y los cambios opcionales.",
+      "own": "Compara mis responsabilidades con las instrucciones del equipo y los recibos. ¿Qué me queda por entregar o verificar personalmente?",
+      "follow": "Prepara una lista breve y privada con una persona responsable por acción. Omite los comentarios de la evaluación entre compañeros.",
+      "outcome": "A · Envía la evaluación de C. Los dos recibos de B corresponden a la misma persona. Tu reflexión ya figura como entregada.\nEquipo · G8 confirma una entrega. Compara el informe enviado con el borrador del martes para identificar la versión."
+    },
+    "presentation-coach": {
+      "label": "Ensayar una presentación",
+      "help": "Ajusta la duración de tu parte sin perder el resultado principal.",
+      "ask": "¿Caben los fragmentos elegidos en el tiempo disponible? Mantén la introducción y el relevo. ¿Cuánto tiempo queda para las demás partes obligatorias?",
+      "own": "Revisa mi intervención con el límite de tiempo. Propón el recorte mínimo que conserve el resultado principal, la limitación y el paso de la palabra.",
+      "follow": "¿Qué debo cronometrar o escuchar en la grabación antes de decidir dónde cortar?",
+      "outcome": "10 + 30 + 7,5 = 47,5 segundos. Ya sobran 2,5 y falta la limitación. Si conservas la apertura y el relevo, quedan 27,5 segundos para el resultado y la limitación juntos."
+    },
+    "audit-submission": {
+      "label": "Revisar el ZIP final",
+      "help": "Comprueba los archivos y lo que afirma el informe con los requisitos de entrega.",
+      "ask": "Revisa el contenido del ZIP con las instrucciones. ¿Qué rutas y afirmaciones del informe debo corregir? Cita las pruebas.",
+      "own": "Compara mi ZIP final con las instrucciones más recientes. Empieza por lo que impediría entregar la tarea y cita las rutas. No modifiques los originales.",
+      "follow": "Haz una lista de comprobaciones para el ZIP nuevo. Separa los errores confirmados de las afirmaciones que faltan por verificar.",
+      "outcome": "Mueve docs/README.md a la raíz del ZIP. El plan de rehearsal.json suma 47,5 segundos y omite 5.limit. Corrige las dos afirmaciones de report.md."
+    },
+    "paper-reproduce": {
+      "label": "Verificar un resultado",
+      "help": "Contrasta el informe con el código y los resultados guardados antes de repetir el experimento.",
+      "ask": "Compara la tabla 1 con el resultado guardado y el código. Sigue el ejemplo a mano. No ejecutes el código. ¿Qué demuestran las pruebas?",
+      "own": "Compara el resultado publicado y la implementación. Explica qué puedo verificar sin una ejecución y qué necesito para reproducirlo desde cero. No ejecutes código todavía.",
+      "follow": "¿Qué versión, partición de datos y métrica conviene registrar para que la nueva comparación sea válida?",
+      "outcome": "saved.json corresponde a V1. Para V2 el umbral es 1. El valor 2 se clasifica mal, de modo que el cálculo manual da 4/5 = 80%. La tabla 1 indica 100%. No se ejecutó el código."
+    }
+  }
+}

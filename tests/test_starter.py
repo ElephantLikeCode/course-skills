@@ -39,7 +39,8 @@ class StarterTests(unittest.TestCase):
     def test_docs_link_to_the_current_picker(self):
         rows = read_catalog()
         self.assertEqual(rows[0]["id"], "study-session")
-        release = (ROOT / "docs/releases/1.0.0.md").read_text(encoding="utf-8")
+        version = re.search(r'· (\d+\.\d+\.\d+)</a>', (ROOT / "Course-Skills.html").read_text(encoding="utf-8"))[1]
+        release = (ROOT / f"docs/releases/{version}.md").read_text(encoding="utf-8")
         for index, filename, lang, copy, mode in [
             (0, "README.md", "en", "Copy for AI chat", "No installation"),
             (1, "README.zh-CN.md", "zh", "复制到 AI 对话", "直接使用（免安装）"),
@@ -52,6 +53,15 @@ class StarterTests(unittest.TestCase):
             for fragment in (base + "study-session", base + "group-project-review", copy, mode):
                 self.assertIn(fragment, doc)
                 self.assertIn(fragment, release)
+
+    def test_localized_quickstarts_open_matching_tasks(self):
+        rows = read_catalog()
+        for index, code in enumerate(("es", "ja"), start=2):
+            guide = (ROOT / f"docs/quickstart.{code}.md").read_text(encoding="utf-8")
+            for row in rows:
+                link = "https://skills.100elephants.top/?lang=" + code + "#" + row["id"]
+                self.assertIn(f"[{row['label'][index]}]({link})", guide)
+            self.assertIn("https://skills.100elephants.top/install?lang=" + code, guide)
 
     def test_download_matches_sources(self):
         subprocess.run([sys.executable, str(ROOT / "tools/starter/build.py"), "--check"],
@@ -75,20 +85,23 @@ class StarterTests(unittest.TestCase):
                 self.assertEqual(len(prompts), 1)
                 self.assertEqual(re.findall(r"\$([\w-]+)", prompts[0]), [name])
 
-    def test_each_skill_has_a_usable_bilingual_case(self):
+    def test_each_skill_has_a_case_in_every_language(self):
         rows = read_catalog()
         skills = {file.parent.name: file for file in (ROOT / "skills").glob("*/SKILL.md")}
         self.assertCountEqual([item["id"] for item in rows], list(skills))
         for item in rows:
             with self.subTest(skill=item["id"]):
-                for key in ("label", "own", "ask", "follow"):
-                    en, zh = item[key]
-                    self.assertTrue(en.strip() and zh.strip() and en != zh)
+                for key in ("label", "own", "ask", "follow", "help", "outcome"):
+                    self.assertEqual(len(item[key]), 4)
+                    self.assertTrue(all(text.strip() for text in item[key]))
+                    self.assertEqual(len(set(item[key])), 4)
                 if item["options"]:
                     self.assertIn(item["follow"], [o["text"] for o in item["options"] if not o.get("local")])
                     for option in item["options"]:
-                        for en, zh in (option["label"], option["text"]):
-                            self.assertTrue(en.strip() and zh.strip() and en != zh)
+                        for texts in (option["label"], option["text"]):
+                            self.assertEqual(len(texts), 4)
+                            self.assertTrue(all(s.strip() for s in texts))
+                            self.assertEqual(len(set(texts)), 4)
                 guide = skills[item["id"]].read_text(encoding="utf-8").split("\n---\n", 1)[1]
                 self.assertEqual(item["guide"], guide.strip())
                 self.assertTrue(item["materials"])
@@ -101,21 +114,23 @@ class StarterTests(unittest.TestCase):
 
     def test_parallel_sources_are_complete_and_match_their_files(self):
         rows = read_catalog()
-        self.assertCountEqual([row["id"] for row in rows if row["zhMaterials"]],
-                              ["exam-simulator", "study-session", "math-walkthrough", "exam-lookup"])
-        for row in rows:
-            if not row["zhMaterials"]:
-                continue
-            with self.subTest(skill=row["id"]):
-                self.assertEqual(list(row["materials"]), list(row["zhMaterials"]))
-                for name, source in row["zhMaterials"].items():
-                    expected = (ROOT / "examples" / "zh" / name).read_text(encoding="utf-8").strip()
-                    self.assertEqual(source, expected)
-                    self.assertNotEqual(source, row["materials"][name])
-                    # Compare numeric tokens and IDs. Wording still needs a human review.
-                    for pattern in (r"[0-9]+", r"[ASD][0-9]+"):
-                        self.assertCountEqual(re.findall(pattern, source),
-                                              re.findall(pattern, row["materials"][name]))
+        for code in ("zh", "es", "ja"):
+            key = code + "Materials"
+            self.assertCountEqual([row["id"] for row in rows if row[key]],
+                                  ["exam-simulator", "study-session", "math-walkthrough", "exam-lookup"])
+            for row in rows:
+                if not row[key]:
+                    continue
+                with self.subTest(skill=row["id"], language=code):
+                    self.assertEqual(list(row["materials"]), list(row[key]))
+                    for name, source in row[key].items():
+                        expected = (ROOT / "examples" / code / name).read_text(encoding="utf-8").strip()
+                        self.assertEqual(source, expected)
+                        self.assertNotEqual(source, row["materials"][name])
+                        # Numbers, references and exercise IDs are shared across editions.
+                        for pattern in (r"[0-9]+", r"[ASD][0-9]+"):
+                            self.assertCountEqual(re.findall(pattern, source),
+                                                  re.findall(pattern, row["materials"][name]))
 
     def test_english_examples_do_not_mix_in_chinese_instructions(self):
         # The regular-chat preview combines the guide, request and sample files.
@@ -147,9 +162,12 @@ class StarterTests(unittest.TestCase):
             root = Path(d)
             inputs = {"LICENSE", "docs/course-skills.svg", "tools/starter/build.py",
                       "tools/starter/template.html"}
+            for code in ("en", "zh", "es", "ja"):
+                inputs.add(f"tools/starter/locales/{code}.json")
             for item in read_catalog():
                 inputs.update("examples/" + name.split(" / ")[0] for name in item["materials"])
-                inputs.update("examples/zh/" + name for name in item["zhMaterials"])
+                for code in ("zh", "es", "ja"):
+                    inputs.update(f"examples/{code}/" + name for name in item[code + "Materials"])
             for name in inputs:
                 (root / name).parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(ROOT / name, root / name)

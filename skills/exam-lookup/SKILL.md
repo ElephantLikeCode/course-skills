@@ -11,6 +11,8 @@ Design for a learner who remembers a question or a symbol but has forgotten the 
 
 When asked “Did you include the questions I asked earlier?”, start with the learner's list, a supplied checkpoint or the designated course note (by default `study-progress.md` in the selected course folder). Use only matching course records. For a lookup, check the current handout and report the location or gap first. A note to add something later does not prove it was added.
 
+A checkpoint can mix lecture questions, practice attempts and reminders. For a review of what is missing, map each requested doubt to the relevant sheet entry and what that entry actually explains. Leave the practice queue and lecture position alone. If the learner is still testing themselves, keep solutions to pending questions out of the index and examples unless explicitly requested.
+
 Check each point against the exact doubt. A formula may be present while the reason it works is missing. Distinguish an explicit explanation from something the learner could infer. Cite the actual sheet ID, heading or verified page. If the handout is unavailable, leave coverage unverified. A lookup alone makes no edits. When asked to fill gaps, keep the short cue in the quick sheet and put long reasoning in the worked examples. Recheck changed locations before marking anything complete.
 
 ## Set the constraints

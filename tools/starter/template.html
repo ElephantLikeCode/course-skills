@@ -16,7 +16,11 @@ header>div{display:flex;align-items:center;min-height:150px;position:relative;ga
 #art{width:150px;height:122px;flex:none}header p{margin:6px 0 0;color:#c2d6ef;font-size:16px}
 h1{font-size:clamp(29px,4vw,44px);line-height:1.1;letter-spacing:-1.5px;margin:0}
 h1 span{position:relative}h1 span:after{content:"";position:absolute;left:4%;right:0;bottom:-4px;height:6px;transform:rotate(-3deg);border-radius:100%;background:#f7bd51}
-#lang{margin-left:auto;white-space:nowrap;align-self:flex-start;margin-top:26px;border:1px solid #7390a9;font-size:14px;font-weight:600;padding:6px 13px;border-radius:50px}
+.topLinks{display:flex;align-items:center;gap:18px;margin-left:auto;white-space:nowrap}
+.repoLink{font-size:.9375rem;font-weight:600;color:#fffaf0;display:inline-flex;align-items:center;gap:7px;text-decoration:none}
+.repoLink svg{width:18px;height:18px;color:#f7bd51}
+.repoLink:hover{color:#98f2da}
+#lang{appearance:none;background:#132743 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' fill='none' stroke='%23fffaf0' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") right .68rem center/1rem no-repeat;border:1px solid #7390a9;font-size:.875rem;font-weight:600;padding:6px 32px 6px 12px;border-radius:9px}
 #lang:hover{color:#98f2da;border-color:currentColor}
 main{display:grid;grid-template-columns:245px minmax(0,1fr);gap:38px;padding:30px 0 20px}
 nav{display:flex;flex-direction:column;gap:3px}
@@ -110,10 +114,12 @@ article h2{font-size:1.6rem;letter-spacing:-.02em}
 @media(max-width:740px){
   main{grid-template-columns:minmax(0,1fr)}
   header>div{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 10px;min-height:108px;padding:16px 0}
-  header>div>div{display:contents}
+  header>div>.titleBlock{display:contents}
+  .topLinks{grid-area:1/3/2/4;margin:0;gap:12px}
+  #lang{padding:5px 1.7rem 5px .56rem;background-position:right .44rem center;font-weight:500}
   #art{width:76px;grid-area:1/1/3/2}
   h1{grid-area:1/2/2/3;font-size:clamp(1.35rem,5vw,1.7rem)}
-  #lang{grid-area:1/3/2/4;position:static;align-self:center;margin:0}
+  #lang{position:static;align-self:center;margin:0}
   #tag{grid-area:2/2/3/4;font-size:.875rem;line-height:1.45;margin:0}
   article h2{font-size:1.32rem}
   #example{font-size:.96rem}
@@ -136,13 +142,92 @@ article h2{font-size:1.6rem;letter-spacing:-.02em}
   h1,#tag{grid-column-start:1}
   #edit{min-height:8.8rem}
 }
+#hint{margin-bottom:10px}
+#sampleTools{display:flex;align-items:baseline;gap:6px 20px;flex-wrap:wrap;margin:0 0 16px}
+#sampleTools summary,#share{font-size:.9rem;color:#086358;font-weight:600}
+#sampleTools summary:hover,#share:hover{text-decoration:underline}
+#share{display:inline-flex;gap:6px;align-items:center;line-height:1.5}
+#share svg{width:1.06rem;height:1.06rem}
+#demo[open]{width:100%}
+#resultBox{border-left:3px solid #198978;background:#eff8f6;padding:13px 17px;margin:9px 0 2px;border-radius:0 8px 8px 0}
+#result{margin:0;font-size:1rem;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;color:#142f39}
+#resultHint{margin:8px 0 0;color:#45665e;font-size:.875rem}
+#shareUrl{width:100%;border:1px solid #91b9b0;background:#eff8f6;border-radius:6px;padding:6px 10px}
+#customCoach{padding:7px 10px;border-radius:8px;background:#fff;border:1px solid #acbfce;max-width:100%;min-width:0;width:12rem}
+#resume{margin:0 0 12px}
+#resume label{display:inline-flex;align-items:center;gap:.55rem;cursor:pointer;font-size:.9375rem;font-weight:600;color:#18645b}
+#resume input{width:1.1rem;height:1.1rem;accent-color:#12685d;margin:0}
+#progress{width:100%;min-height:6rem;margin-top:9px;resize:vertical;padding:12px 14px;border:1px solid #accfc7;border-radius:9px;background:#f8fcfb}
+#progressHelp{margin:1px 0 0}
+button:disabled{opacity:.55;cursor:not-allowed}
+#followNotice{font-weight:600;color:#245647;font-size:.875rem}
+#followNotice:empty{display:none}
+#format .pair{flex-wrap:wrap}
+#languages,#translation,#format{row-gap:8px;column-gap:14px}
+#languages label{flex-wrap:wrap}
+#languages select{max-width:100%}
+#languages #coach{max-width:min(100%,18rem)}
+#action{min-width:0;max-width:100%;text-overflow:ellipsis}
+#notice{overflow-wrap:anywhere}
+@media(max-width:900px){
+  .modes{gap:8px 12px}
+  .pair button{padding-inline:9px}
+}
+@media(max-width:740px){
+  #format .pair{flex:1 1 100%}
+  #customCoach{width:100%}
+  #sampleTools{gap:6px 16px}
+  #format .pair button{flex-basis:5rem;white-space:normal;padding:6px 4px}
+  #lang{font-size:1rem}
+}
+@media(max-width:560px){
+  .repoLink{display:none}
+  #languages select{max-width:62%}
+  #languages #coach{max-width:62%}
+  #languages label{width:100%}
+  .pair button{padding:7px 3px}
+  #resultBox{padding:12px}
+  #format .pair button{font-size:.875rem}
+  #sampleTools summary,#share{font-size:.875rem}
+  aside .row{gap:8px}
+}
+@media(max-width:410px){
+  header>div{gap:6px 7px}
+  #art{width:42px}
+  h1{font-size:1.21rem}
+  #lang{font-size:.9rem;padding-inline:7px 24px}
+}
+@media(max-width:365px){#art{display:none}h1,#tag{grid-column-start:1}}
+@media(forced-colors:active){#lang{appearance:auto;background:none;padding-inline:6px}}
+/* Let the default request breathe, while keeping long drafts scrollable. */
+#edit{field-sizing:content;max-height:22rem;overflow-y:auto}
+#languages label span{text-wrap:balance}
+#shareNotice:empty{display:none}
+@media(max-width:560px){
+  #languages label:not([hidden]){display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center;gap:8px}
+  #languages select,#languages #coach{width:100%;max-width:100%}
+  #languages select{font-size:.9375rem}
+  #format .pair:not([hidden]){flex-wrap:nowrap}
+  #format .pair button{min-width:0;text-wrap:balance}
+  #edit{min-height:5.75rem}
+}
+@media(max-width:355px){
+  #format .pair:not([hidden]){display:grid;grid-template-columns:1fr;width:100%}
+  #languages label:not([hidden]){grid-template-columns:1fr;gap:4px}
+}
 </style>
 </head>
 <body>
 <header><div>
 <svg id="art" viewBox="740 10 380 310" aria-hidden="true"><!--MASCOT--></svg>
-<div><h1>Course <span>Skills</span></h1><p id="tag"></p></div>
-<button id="lang" type="button">中文</button>
+<div class="titleBlock"><h1>Course <span>Skills</span></h1><p id="tag"></p></div>
+<div class="topLinks">
+<a class="repoLink" href="https://github.com/ElephantLikeCode/course-skills" rel="noreferrer" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 2 3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5 1.2-7-5-5 7-1z"/></svg>GitHub</a>
+<select id="lang" aria-label="Interface language">
+<option value="en" lang="en">English</option><option value="zh" lang="zh-CN">简体中文</option>
+<option value="es" lang="es">Español</option><option value="ja" lang="ja">日本語</option>
+</select>
+</div>
 </div></header>
 <main>
 <nav id="list"></nav><select id="choice"></select>
@@ -155,13 +240,22 @@ article h2{font-size:1.6rem;letter-spacing:-.02em}
 <div class="pair" id="mode" role="group"><button id="chat"></button><button id="installed"></button></div>
 </div>
 <p class="small" id="hint"></p>
+<div id="sampleTools">
+  <details id="demo"><summary id="seeResult"></summary>
+    <div id="resultBox"><p id="result"></p><p id="resultHint"></p></div>
+  </details>
+  <button id="share"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m10 14 4-4m-5 0-2 1-3 3a5 5 0 0 0 7 7l3-3 1-2M9 8l1-2 3-3a5 5 0 0 1 7 7l-3 3-2 1"/></svg><span id="shareLabel"></span></button>
+  <input id="shareUrl" readonly hidden>
+  <span id="shareNotice" class="small" role="status"></span>
+</div>
 <div id="format" hidden>
 <span id="formatLabel"></span>
-<div class="pair" role="group" aria-labelledby="formatLabel"><button id="drill"></button><button id="packet"></button></div>
+<div class="pair" role="group" aria-labelledby="formatLabel"><button id="drill"></button><button id="paper"></button><button id="packet"></button></div>
 </div>
 <div id="languages">
 <label id="edition" hidden><span id="editionLabel"></span><select id="sourceLang"></select></label>
 <label><span id="coachLabel"></span><select id="coach"></select></label>
+<input id="customCoach" type="text" dir="auto" autocomplete="off" maxlength="64" hidden>
 </div>
 <div id="translation" hidden>
 <label for="target" id="targetLabel"></label>
@@ -169,8 +263,15 @@ article h2{font-size:1.6rem;letter-spacing:-.02em}
 <input id="customTarget" type="text" autocomplete="off" maxlength="64" aria-describedby="targetHelp" hidden>
 <span id="targetHelp"></span>
 </div>
+<div id="resume" hidden>
+  <label><input type="checkbox" id="include" autocomplete="off"><span id="resumeLabel"></span></label>
+  <div id="note" hidden>
+    <textarea id="progress" dir="auto" autocomplete="off" spellcheck="false" aria-describedby="progressHelp"></textarea>
+    <p id="progressHelp" class="small"></p>
+  </div>
+</div>
 <div class="row"><label class="label" for="edit" id="question"></label><button id="reset"></button></div>
-<textarea id="edit" autocomplete="off" spellcheck="false"></textarea>
+<textarea id="edit" dir="auto" autocomplete="off" spellcheck="false"></textarea>
 <details id="panel"><summary id="preview"></summary><pre tabindex="0" id="full"></pre></details>
 <div class="row actions">
 <button class="solid" id="copy"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></svg><span id="copyLabel"></span></button><button class="line" id="save"></button>
@@ -178,174 +279,156 @@ article h2{font-size:1.6rem;letter-spacing:-.02em}
 </div>
 <p id="how"></p>
 </section>
-<aside><div class="row"><strong id="next"></strong><select id="action" aria-labelledby="next" hidden></select><button id="again"></button></div><p id="follow"></p></aside>
+<aside><div class="row"><strong id="next"></strong><select id="action" aria-labelledby="next" hidden></select><button id="again"></button></div><p id="follow"></p><p id="followNotice" role="status"></p></aside>
 </article>
 </main>
-<footer><span id="privacy"></span><a href="https://github.com/ElephantLikeCode/course-skills" rel="noreferrer" target="_blank">GitHub · 1.0.0</a></footer>
+<footer><span id="privacy"></span><a href="https://github.com/ElephantLikeCode/course-skills" rel="noreferrer" target="_blank"><span id="bookmark"></span> · 1.1.0</a></footer>
+<script type="application/json" id="strings"><!--STRINGS--></script>
 <script type="application/json" id="data"><!--CATALOG--></script>
 <script>
 "use strict";
-const catalog=JSON.parse(document.getElementById("data").textContent);
 const byId=id=>document.getElementById(id);
-// Share a task and interface language only. Keep drafts and study preferences in memory.
-function taskFromHash(){
-  const id=location.hash.slice(1);
-  const index=catalog.findIndex(row=>row.id===id);
-  return index<0?0:index;
-}
-function chineseInterface(){
-  const code=new URLSearchParams(location.search).get("lang");
-  return code==="zh"||(code!=="en"&&navigator.language.startsWith("zh"));
-}
+const catalog=JSON.parse(byId("data").textContent);
+const strings=JSON.parse(byId("strings").textContent);
+const locales=Object.keys(strings);
+const write=(id,value)=>{byId(id).textContent=value};
 const online=location.protocol==="https:"||location.protocol==="http:";
-let zh=chineseInterface();
-let current=taskFromHash(), own=false, installed=false, packet=false;
-const descriptions={
-  "study-session":["Learn a new idea from your slides or return to the part that was unclear.","从头学一个概念，或接着上次没听懂的地方继续。"],
-  "lecture-translator":["Translate the slides and keep the instructor’s corrections, diagrams and terms.","按页翻译，保留老师的批注、图示和专业术语。"],
-  "math-walkthrough":["Find the first step that went wrong, using your own notation.","用你原来的符号，找出推导从哪一步开始出错。"],
-  "lecture-coverage":["Compare your notes with the slides to see what you missed.","对照课件，找出漏记的页面和仍有疑问的知识点。"],
-  "exam-lookup":["Turn your notes into a quick reference with linked examples.","把笔记整理成随时能查的规则、例题和索引。"],
-  "exam-simulator":["Use a question bank to practice at your pace or prepare a full set.","用题库逐题互动，也能一次整理整套题和详解。"],
-  "group-project-review":["Find out what each person still needs to submit or confirm.","核对小组报告、个人任务和互评，列出还需要谁做什么。"],
-  "presentation-coach":["Rehearse your part and decide what to trim to stay on time.","排练你负责的部分，保留重点，找出可以精简的内容。"],
-  "audit-submission":["Check the files and report against the assignment requirements.","根据作业要求检查文件位置、遗漏内容和报告里的说法。"],
-  "paper-reproduce":["Compare a report with the code and saved results before deciding what to rerun.","先对照报告、代码和旧结果，再判断哪些实验需要重跑。"]
-};
-const packetRequest=[
-  "List all unfinished questions and retries in scope at once. Keep the original wording, shared information and IDs. Put the worked solutions in a separate section at the end, in the same order.",
-  "一次列出范围内所有没做完和需要重练的题，保留原题、共用条件和编号。把答案与步骤单独放在最后，编号一一对应。"
-];
+
+function interfaceLanguage(){
+  const code=new URLSearchParams(location.search).get("lang");
+  if(locales.includes(code))return code;
+  const preferred=navigator.language.toLowerCase().split("-")[0];
+  return locales.includes(preferred)?preferred:"en";
+}
+function taskFromHash(){
+  return Math.max(0,catalog.findIndex(row=>row.id===location.hash.slice(1)));
+}
+let ui=interfaceLanguage(), current=taskFromHash();
+let own=false, installed=false, format="drill";
+let selectedTarget=null, coach="auto", edition="en";
+const edits=new Map(), selectedFollowups=new Map(), notes=new Map();
+const item=()=>catalog[current];
+const pick=values=>values[locales.indexOf(ui)];
+const t=(name,args={})=>strings[ui].ui[name].replace(/\{(\w+)\}/g,(_,key)=>args[key]);
+const languageName=code=>strings[ui].languages[code];
+const practice=()=>item().id==="exam-simulator";
+const translating=()=>item().id==="lecture-translator";
+const canResume=()=>own&&["study-session","exam-simulator","exam-lookup"].includes(item().id);
+const includeNote=()=>canResume()&&byId("include").checked;
+const key=()=>[item().id,own,practice()?format:""].join("/");
+const suggestion=()=>practice()&&format!=="drill"?t(format+"Request"):pick(own?item().own:item().ask);
+const status=msg=>write("notice",msg);
+
 function chooseTask(index){
   if(!catalog[index])return;
+  if(index!==current)byId("include").checked=false;
   current=index;
-  location.hash=catalog[index].id;
+  location.hash=item().id;
   render();
 }
-window.addEventListener("hashchange",()=>{
+function restoreNavigation(){
   const index=taskFromHash();
-  if(index!==current){current=index;render()}
-});
-const edits=new Map(), selectedFollowups=new Map();
-const lang=(en,cn)=>zh?cn:en;
-const pick=pair=>pair[Number(zh)];
-const item=()=>catalog[current];
-// Only a learner's own draft survives a UI change. Untouched suggestions still localize.
-const isPacket=()=>item().id==="exam-simulator"&&packet;
-const key=()=>[item().id,own,isPacket()].join("/");
-const suggestion=()=>pick(isPacket()?packetRequest:own?item().own:item().ask);
-const write=(id,value)=>{byId(id).textContent=value};
-const status=msg=>write("notice",msg);
-// An explicit choice survives a UI language switch. Without a choice, the target
-// follows the interface. Only the translation task uses this in-memory setting.
-const targets=[
-  ["en","English","英语"],["zh","Simplified Chinese","简体中文"],
-  ["es","Spanish","西班牙语"],["fr","French","法语"],["de","German","德语"],
-  ["ja","Japanese","日语"],["ko","Korean","韩语"],["pt","Portuguese","葡萄牙语"],
-  ["other","Other…","其他语言…"]
-];
-let selectedTarget=null, coach="auto", edition="en";
+  const next=online?interfaceLanguage():ui;
+  if(index===current&&next===ui)return;
+  if(index!==current)byId("include").checked=false;
+  ui=next; current=index; render();
+}
+window.addEventListener("hashchange",restoreNavigation);
+if(online)window.addEventListener("popstate",restoreNavigation);
+
+// Interface, source, explanation and translation target are separate choices.
 function sources(){
   const row=item();
-  return edition==="zh"&&Object.keys(row.zhMaterials).length?row.zhMaterials:row.materials;
+  const translated=row[edition+"Materials"];
+  return translated&&Object.keys(translated).length?translated:row.materials;
 }
 function renderLanguages(){
+  byId("lang").value=ui;
+  byId("lang").setAttribute("aria-label",t("interface"));
   const source=byId("sourceLang"), language=byId("coach");
   byId("edition").hidden=own||!Object.keys(item().zhMaterials).length;
-  write("editionLabel",lang("Sample text","示例原文"));
-  write("coachLabel",lang("Explain in","讲解语言"));
-  source.replaceChildren();
-  language.replaceChildren(new Option(lang("Auto · my question","自动 · 跟随提问"),"auto"));
-  for(const [code,en,cn] of targets){
-    if(code==="other")continue;
-    const name=lang(en,cn);
-    language.add(new Option(name,code));
-    if(code==="en"||code==="zh")source.add(new Option(name,code));
+  write("editionLabel",t("sampleText")); write("coachLabel",t("coach"));
+  source.replaceChildren(...locales.map(code=>new Option(languageName(code),code)));
+  language.replaceChildren(new Option(t("auto"),"auto"));
+  for(const code of Object.keys(strings[ui].languages)){
+    language.add(new Option(languageName(code),code));
   }
   source.value=edition;
   language.value=coach;
+  const custom=byId("customCoach");
+  custom.hidden=coach!=="other";
+  custom.placeholder=t("custom");
+  custom.setAttribute("aria-label",t("customCoach"));
 }
 function renderTarget(){
-  const active=item().id==="lecture-translator";
-  byId("translation").hidden=!active;
-  if(!active)return;
+  byId("translation").hidden=!translating();
+  if(!translating())return;
   const menu=byId("target"), custom=byId("customTarget");
   menu.replaceChildren();
-  for(const [code,en,cn] of targets)menu.add(new Option(lang(en,cn),code));
-  menu.value=selectedTarget??lang("en","zh");
+  for(const code of Object.keys(strings[ui].languages)){
+    menu.add(new Option(languageName(code),code));
+  }
+  menu.value=selectedTarget??ui;
   custom.hidden=menu.value!=="other";
-  custom.placeholder=lang("e.g. Italian","例如，意大利语");
-  custom.setAttribute("aria-label",lang("Custom target language","自定义目标语言"));
-  write("targetLabel",lang("Translate into","译为"));
-  write("targetHelp",!custom.hidden&&!custom.value.trim()
-    ?lang("Name a language here or in your request.","在此填写语言，或在问题中指定。")
-    :lang("A language in your request takes priority.","问题中指定的语言优先。"));
+  custom.placeholder=t("custom");
+  custom.setAttribute("aria-label",t("customTarget"));
+  write("targetLabel",t("target"));
+  write("targetHelp",t(!custom.hidden&&!custom.value.trim()?"nameTarget":"explicitTarget"));
 }
 function chosenLanguage(){
-  const name=byId("coach").selectedOptions[0].text;
-  return lang("Use "+name+" for explanations.","用"+name+"讲解。");
+  const language=coach==="other"?byId("customCoach").value.trim():languageName(coach);
+  return language?t("chosen",{language}):"";
 }
 function translationNote(){
-  const menu=byId("target");
-  const target=menu.value==="other"?byId("customTarget").value.trim():menu.selectedOptions[0].text;
-  return target
-    ?lang("Translate into "+target+" by default.","默认译为"+target+"。")
-    :lang("Ask for the translation target if my request leaves it unclear.","如果问题中没有指定目标语言，请先询问。");
+  const target=byId("target").value;
+  const language=target==="other"?byId("customTarget").value.trim():languageName(target);
+  return language?t("translation",{language}):t("askTarget");
 }
 function languageNote(){
-  let language=coach==="auto"
-    ?lang("Explain in the language of my question under “My request” (English if unclear).",
-          "按「我的要求」中我提问的语言讲解，不明确时用中文。")
-    :chosenLanguage();
-  if(coach==="auto"&&["study-session","exam-simulator"].includes(item().id)){
-    language+=lang(" On a brief continuation, keep my course’s coaching language."," 简短续学时沿用本课约定的讲解语言。");
-  }
-  const priority=lang("My explicit language choices take priority.","我明确指定的语言优先。");
-  if(item().id!=="lecture-translator"){
-    return [language,lang("Keep quotes verbatim and respect any required output language. No parallel translation unless asked.",
-                         "引用保留原文，讲稿等成品按各自的语言要求写。除非我要求，不用逐句双语对照。"),priority].join(" ");
-  }
-  return [translationNote(),language,priority,lang("Keep text already in the target language unless asked to edit it.",
-    "已是目标语言的文字保留原样，除非我要求修改。")].join(" ");
+  const parts=[];
+  if(translating())parts.push(translationNote());
+  if(coach==="auto"){
+    parts.push(t(includeNote()?"resumeAuto":"autoRule"));
+    if(!includeNote()&&(practice()||item().id==="study-session"))parts.push(t("continueRule"));
+  }else parts.push(chosenLanguage());
+  parts.push(t(translating()?"preserve":"quote"),t("priority"));
+  return parts.join(" ");
 }
+
 function preview(){
   const row=item(), question=byId("edit").value.trim(), chunks=[];
-  if(installed) chunks.push(lang("Use $","请使用 $")+row.id);
+  if(installed)chunks.push(t("use",{id:row.id}));
   chunks.push(languageNote());
-  if(!installed){
-    chunks.push(lang("Use the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.",
-      "按下面的技能说明和提供的材料，只做我要求的事。本地脚本可选。需要核查但无法验证的部分请注明。"));
-    chunks.push(row.guide);
-  }
-  if(isPacket()){
-    chunks.push(lang("Use Packet mode for this set unless my request says otherwise. The example checkpoint in the guide illustrates formatting only. Use my actual progress and preferences.",
-      "除非我另有要求，按整套出题（Packet）模式处理。技能说明里的进度示例只演示格式，请以我实际提供的进度和偏好为准。"));
-  }
+  if(!installed)chunks.push(t("intro"),row.guide);
+  if(practice()&&format!=="drill")chunks.push(t(format+"Rule"));
   if(!own){
-    chunks.push(lang("## Synthetic material for this exercise","## 本次练习的模拟资料"));
-    for(const [name,source] of Object.entries(sources())) chunks.push("### "+name+"\n\n"+source);
+    chunks.push("## "+t("materials"));
+    for(const [name,source] of Object.entries(sources()))chunks.push("### "+name+"\n\n"+source);
   }
-  chunks.push(lang("My request","我的要求")+"\n"+question);
+  const note=byId("progress").value.trim();
+  if(includeNote())chunks.push("## "+t("progress")+"\n"+t("progressRule")+"\n\n"+note);
+  chunks.push(t("myRequest")+"\n"+question);
   write("full",chunks.join("\n\n"));
-  const count=Object.keys(sources()).length;
-  write("preview",lang("Preview copy","预览完整内容")+" · "+(installed?"$"+row.id:lang("skill instructions","技能说明"))+(own?"":lang(" + "+count+" sample "+(count===1?"file":"files")," + "+count+" 份示例资料")));
+  const labels=[t("preview"), installed?"$"+row.id:t("guide")];
+  if(!own)labels.push(t("sampleFiles",{n:Object.keys(sources()).length}));
+  if(includeNote())labels.push(t("progress"));
+  write("preview",labels.join(" · "));
   byId("full").scrollTop=0;
-  byId("copy").disabled=byId("save").disabled=!question;
+  const missing=coach==="other"&&!byId("customCoach").value.trim();
+  const error=missing?"customMissing":includeNote()&&!note?"noNote":!question?"empty":"";
+  byId("copy").disabled=byId("save").disabled=!!error;
+  byId("again").disabled=missing;
   updateFollowup();
-  status(question?"":lang("Enter your question first.","请先填写你的问题。"));
+  status(error?t(error):"");
+  write("followNotice","");
 }
+
 function updateFollowup(){
   const menu=byId("action");
   const text=menu.hidden?item().follow:item().options[Number(menu.value)].text;
-  // A follow-up can be copied on its own after the learner changes the selector.
-  const language=coach==="auto"
-    ?lang("Keep using our current language for explanations.","沿用我们现在的讲解语言。")
-    :chosenLanguage();
-  const parts=[pick(text),language];
-  if(item().id==="lecture-translator"){
-    parts.push(selectedTarget===null
-      ?lang("Keep our current translation target.","沿用当前的翻译目标语言。")
-      :translationNote()+" "+lang("An explicit target in my request takes priority.","我在问题中明确指定的目标语言优先。"));
+  const parts=[pick(text),coach==="auto"?t("keep"):chosenLanguage()];
+  if(translating()){
+    parts.push(selectedTarget===null?t("keepTarget"):translationNote()+" "+t("overrideTarget"));
   }
   write("follow",parts.join(" "));
 }
@@ -353,40 +436,73 @@ function followups(row){
   const menu=byId("action");
   menu.replaceChildren();
   row.options.forEach((option,i)=>{
-    if(!option.local||(own&&installed))menu.add(new Option(pick(option.label),String(i)));
+    if(option.local&&!(own&&installed))return;
+    if(practice()&&format==="paper"&&option.id==="answers")return;
+    menu.add(new Option(pick(option.label),String(i)));
   });
   menu.hidden=!menu.options.length;
   if(menu.hidden)return;
-  // Select by task and stable option index, independent of translated labels.
   const saved=selectedFollowups.get(row.id);
   if(saved!==undefined){
     const available=Array.from(menu.options).some(option=>option.value===saved);
     if(available)menu.value=saved;
     else{
-      // A local save cannot travel to regular chat. Offer a portable checkpoint.
-      const fallback=row.options.findIndex(o=>!o.local&&o.text[0]===row.follow[0]);
+      const fallback=row.options.findIndex(o=>o.id==="checkpoint");
       if(fallback>=0)menu.value=String(fallback);
       selectedFollowups.set(row.id,menu.value);
     }
   }
   menu.onchange=()=>{
     selectedFollowups.set(row.id,menu.value);
-    updateFollowup();status("");
+    updateFollowup();write("followNotice","");
   };
+}
+
+// These are editorial examples, never part of the copied prompt or saved file.
+function renderSample(){
+  byId("sampleTools").hidden=own;
+  byId("demo").open=false;
+  byId("shareUrl").hidden=true;
+  write("shareNotice","");
+  write("result","");
+  if(own)return;
+  write("seeResult",t("result"));
+  write("resultHint",t("resultHint"));
+  write("shareLabel",t("share"));
+  byId("shareUrl").setAttribute("aria-label",t("share"));
+  if(!practice()){
+    write("result",pick(item().outcome));
+    return;
+  }
+  // Show the exact sample wording, even when the coaching language differs.
+  const lines=sources()["practice.md"].split("\n");
+  const question=id=>id+" · "+lines.find(s=>s.startsWith("| "+id+" |")).split("|")[4].trim();
+  const parts=[format==="drill"?t("practiceStart"):format==="paper"?t("practicePaper"):pick(item().outcome),question("A2")];
+  if(format!=="drill")parts.push(question("S1"));
+  if(format==="packet")parts.push(t("practiceKey"),t("answer"));
+  write("result",parts.join("\n\n"));
+}
+function renderProgress(){
+  byId("resume").hidden=!canResume();
+  byId("note").hidden=!includeNote();
+  byId("progress").value=includeNote()?(notes.get(item().id)??""):"";
+  byId("progress").setAttribute("aria-label",t("progress"));
+  byId("progress").placeholder=t("pasteNote");
+  write("resumeLabel",t("resume"));
+  write("progressHelp",t("privateNote"));
 }
 function render(){
   const row=item();
-  document.documentElement.lang=lang("en","zh-CN");
+  document.documentElement.lang=ui==="zh"?"zh-CN":ui;
   document.title="Course Skills · "+pick(row.label);
-  write("lang",lang("中文","English"));
-  write("tag",lang("Choose a task, copy the prompt and send it in your AI chat.","选一个学习任务，复制提示，粘贴到常用的 AI 对话里发送。"));
+  write("tag",t("tag"));
   const list=byId("list"), menu=byId("choice");
   list.replaceChildren();menu.replaceChildren();
-  for(const el of [list,menu]) el.setAttribute("aria-label",lang("Choose a task","选择任务"));
+  for(const el of [list,menu])el.setAttribute("aria-label",t("choose"));
   catalog.forEach((skill,i)=>{
     if(i===0||i===6){
       const h=document.createElement("h3");
-      h.textContent=i===0?lang("Study & exams","学习与备考"):lang("Projects","小组项目与提交");list.append(h);
+      h.textContent=t(i===0?"study":"projects");list.append(h);
     }
     const button=document.createElement("button");
     button.textContent=pick(skill.label);
@@ -395,70 +511,94 @@ function render(){
     list.append(button);menu.add(new Option(pick(skill.label),i,false,current===i));
   });
   write("id","$"+row.id);byId("id").hidden=!installed;
-  write("title",pick(row.label));write("example",pick(descriptions[row.id]));
-  byId("materials").setAttribute("aria-label",lang("Source","资料来源"));
-  byId("mode").setAttribute("aria-label",lang("Chat setup","使用方式"));
-  byId("format").hidden=row.id!=="exam-simulator";
-  write("formatLabel",lang("Practice format","练习方式"));
-  for(const [id,label,sel] of [
-    ["sample",lang("Try a sample","试用示例"),!own],["own",lang("My materials","我的资料"),own],
-    ["chat",lang("No installation","直接使用（免安装）"),!installed],["installed",lang("Skill installed","已安装技能"),installed],
-    ["drill",lang("One at a time","逐题练习"),!packet],["packet",lang("Full set","整套出题"),packet]]){
-    write(id,label);byId(id).setAttribute("aria-pressed",String(sel));
+  write("title",pick(row.label));write("example",pick(row.help));
+  byId("materials").setAttribute("aria-label",t("source"));
+  byId("mode").setAttribute("aria-label",t("mode"));
+  byId("format").hidden=!practice();
+  write("formatLabel",t("format"));
+  for(const [id,sel] of [
+    ["sample",!own],["own",own],["chat",!installed],["installed",installed],
+    ["drill",format==="drill"],["paper",format==="paper"],["packet",format==="packet"]]){
+    write(id,t(id));byId(id).setAttribute("aria-pressed",String(sel));
   }
-  write("hint",(installed?lang("Use an AI tool with this skill installed. ","请使用已安装此技能的 AI 工具。"):"")+
-    (own?lang("Attach your file or paste the relevant text in the same AI message.","请在 AI 对话里附上你的文件，或把相关内容和提示一起粘贴。"):
-         lang("A sample is included. You can try this without uploading a file.","已附示例资料。第一次用，直接复制下方提示就可以。")));
-  write("question",lang("Your request","你的问题"));write("reset",lang("Reset","恢复默认"));
-  write("copyLabel",lang("Copy for AI chat","复制到 AI 对话"));write("save",lang("Save .md","保存为 .md"));
-  write("how",lang("After copying, paste and send in a new AI chat. That’s where you’ll get the reply.","复制后在常用的 AI 里新建对话，粘贴并发送。回答会出现在那里。"));
-  write("next",lang("Follow up in the same chat","在同一对话中追问"));write("again",lang("Copy follow-up","复制追问"));
-  renderLanguages();renderTarget();
+  write("hint",(installed?t("useTool")+" ":"")+t(own?"attach":"included"));
+  write("question",t("request"));write("copyLabel",t("copy"));
+  for(const id of ["reset","save","how","next","again","privacy","bookmark"])write(id,t(id));
+  renderLanguages();renderTarget();renderProgress();renderSample();
   followups(row);
-  write("privacy",lang("Reloading clears your edits. Only share course materials you have permission to use.","刷新会清空修改。向 AI 发送前，请确认课程材料可以分享。"));
   byId("edit").value=edits.get(key())??suggestion();
   byId("panel").open=false;preview();
 }
+
 async function copy(id){
   const text=byId(id).textContent;
+  const notice=id==="full"?"notice":"followNotice";
   try{
     await navigator.clipboard.writeText(text);
-    status(id==="full"?(own?lang("Copied. Paste into your chat and add your materials.","已复制。请在 AI 对话里粘贴，并附上资料。"):lang("Copied. Paste and send in your chat.","已复制。请在 AI 对话里粘贴并发送。")):lang("Follow-up copied.","已复制追问。"));
+    write(notice,t(id==="full"?(own?"copiedOwn":"copiedSample"):"copiedNext"));
   }catch{
     if(id==="full")byId("panel").open=true;
     const selection=window.getSelection();
     const range=document.createRange();range.selectNodeContents(byId(id));
     selection.removeAllRanges();selection.addRange(range);
-    status(lang("Text selected. Use your device’s Copy command.","已选中文字，请使用设备的复制功能。"));
+    write(notice,t("manual"));
   }
 }
-byId("lang").onclick=()=>{
-  zh=!zh;
+// Whitelist public choices. Never forward query strings, filenames, edits or progress.
+byId("share").onclick=async()=>{
+  const link="https://skills.100elephants.top/?lang="+ui+"#"+item().id;
+  const field=byId("shareUrl");
+  field.hidden=true;
+  try{
+    await navigator.clipboard.writeText(link);
+    write("shareNotice",t("shared"));
+  }catch{
+    field.value=link;field.hidden=false;field.select();
+    write("shareNotice",t("manual"));
+  }
+};
+
+byId("lang").onchange=e=>{
+  ui=e.target.value;
   if(online){
     const hash=location.hash?"#"+item().id:"";
-    history.replaceState(null,"","?lang="+lang("en","zh")+hash);
+    history.replaceState(null,"","?lang="+ui+hash);
   }
   render();
 };
-// Going back to an earlier task can also restore an earlier interface language.
-if(online)window.addEventListener("popstate",()=>{
-  const next=chineseInterface();
-  if(next!==zh){zh=next;current=taskFromHash();render()}
-});
 byId("choice").onchange=e=>chooseTask(Number(e.target.value));
-for(const id of ["drill","packet"]){
-  byId(id).onclick=()=>{packet=id==="packet";render()};
+for(const id of ["drill","paper","packet"]){
+  byId(id).onclick=()=>{format=id;render()};
 }
 for(const id of ["sample","own","chat","installed"]){
-  byId(id).onclick=()=>{if(id==="chat"||id==="installed")installed=id==="installed";else own=id==="own";render()};
+  byId(id).onclick=()=>{
+    if(id==="chat"||id==="installed")installed=id==="installed";
+    else{
+      own=id==="own";
+      if(!own)byId("include").checked=false;
+    }
+    render();
+  };
 }
-byId("edit").oninput=e=>{
-  edits.set(key(),e.target.value);
-  if(item().id==="lecture-translator"&&selectedTarget===null)selectedTarget=byId("target").value;
+byId("include").onchange=()=>{
+  renderProgress();preview();
+  if(includeNote())byId("progress").focus();
+};
+byId("progress").oninput=e=>{
+  if(includeNote())notes.set(item().id,e.target.value);
   preview();
 };
-byId("sourceLang").onchange=e=>{edition=e.target.value;preview()};
-byId("coach").onchange=e=>{coach=e.target.value;preview()};
+byId("edit").oninput=e=>{
+  edits.set(key(),e.target.value);
+  if(translating()&&selectedTarget===null)selectedTarget=byId("target").value;
+  preview();
+};
+byId("sourceLang").onchange=e=>{edition=e.target.value;renderSample();preview()};
+byId("coach").onchange=e=>{
+  coach=e.target.value;renderLanguages();preview();
+  if(coach==="other")byId("customCoach").focus();
+};
+byId("customCoach").oninput=()=>preview();
 byId("target").onchange=e=>{
   selectedTarget=e.target.value;
   renderTarget();preview();
@@ -467,7 +607,8 @@ byId("target").onchange=e=>{
 byId("customTarget").oninput=()=>{renderTarget();preview()};
 byId("reset").onclick=()=>{
   edits.delete(key());selectedFollowups.delete(item().id);
-  if(item().id==="lecture-translator"){selectedTarget=null;byId("customTarget").value=""}
+  if(canResume()){notes.delete(item().id);byId("include").checked=false}
+  if(translating()){selectedTarget=null;byId("customTarget").value=""}
   render();
 };
 byId("copy").onclick=()=>copy("full");
@@ -475,7 +616,7 @@ byId("again").onclick=()=>copy("follow");
 byId("save").onclick=()=>{
   const link=document.createElement("a");
   link.href=URL.createObjectURL(new Blob([byId("full").textContent+"\n"],{type:"text/markdown;charset=utf-8"}));
-  link.download=item().id+lang("-en","-zh")+".md";link.click();
+  link.download=item().id+"-"+ui+".md";link.click();
   setTimeout(()=>URL.revokeObjectURL(link.href),3000);
 };
 render();

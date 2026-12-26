@@ -1,0 +1,228 @@
+{
+  "ui": {
+    "interface": "Interface language",
+    "tag": "Choose a task, copy the prompt and send it in your AI chat.",
+    "choose": "Choose a task",
+    "study": "Study & exams",
+    "projects": "Projects",
+    "source": "Source",
+    "mode": "Chat setup",
+    "sample": "Try a sample",
+    "own": "My materials",
+    "chat": "No installation",
+    "installed": "Skill installed",
+    "format": "Practice format",
+    "drill": "One at a time",
+    "paper": "All, no answers",
+    "packet": "Full set + key",
+    "useTool": "Use a chat with this skill installed.",
+    "attach": "Attach your file or paste the relevant text in the same AI message.",
+    "included": "Sample included. No upload needed.",
+    "sampleText": "Sample text",
+    "coach": "Explain in",
+    "auto": "Auto · my question",
+    "target": "Translate into",
+    "custom": "e.g. Italian",
+    "customCoach": "Custom explanation language",
+    "customTarget": "Custom translation language",
+    "customMissing": "Enter an explanation language or choose Auto.",
+    "nameTarget": "Name a language here or in your request.",
+    "explicitTarget": "A language in your request takes priority.",
+    "request": "Your request",
+    "reset": "Reset",
+    "copy": "Copy for AI chat",
+    "save": "Save .md",
+    "how": "Paste and send in your own AI chat to get a reply.",
+    "next": "Follow up in the same chat",
+    "again": "Copy follow-up",
+    "privacy": "Reloading clears your edits. Only share course materials you have permission to use.",
+    "preview": "Preview copy",
+    "guide": "skill instructions in English",
+    "sampleFiles": "sample files: {n}",
+    "empty": "Enter your question first.",
+    "copiedOwn": "Copied. Paste in your chat and add your materials.",
+    "copiedSample": "Copied. Paste and send in your chat.",
+    "copiedNext": "Follow-up copied.",
+    "manual": "Text selected. Use your device’s Copy command.",
+    "result": "See a sample result",
+    "resultHint": "Illustration of the default task in the interface language. It stays out of your prompt.",
+    "resume": "Include progress from a previous chat",
+    "progress": "Previous progress",
+    "pasteNote": "Paste your checkpoint here. Include the course, edition and last step you tried.",
+    "privateNote": "Included in copies and .md files while checked. Unchecking excludes it. Reload to clear.",
+    "noNote": "Paste your progress or uncheck this option.",
+    "bookmark": "Save this project on GitHub",
+    "share": "Copy sample link",
+    "shared": "Link copied. Only the task and interface language are included.",
+    "use": "Use ${id}",
+    "intro": "Use the supplied material and skill below. Answer only the task I asked for. Local scripts are optional. Flag any required checks you cannot perform.",
+    "autoRule": "Explain in the language of my question under “My request” (English if unclear).",
+    "chosen": "Use {language} for explanations.",
+    "continueRule": "On a brief continuation, keep my course’s coaching language.",
+    "priority": "My explicit language choices take priority.",
+    "quote": "Keep quotes verbatim and respect any required output language. No parallel translation unless asked.",
+    "translation": "Translate into {language} by default.",
+    "askTarget": "Ask for the translation target if my request leaves it unclear.",
+    "preserve": "Keep text already in the target language unless asked to edit it.",
+    "keep": "Keep using our current language for explanations.",
+    "keepTarget": "Keep our current translation target.",
+    "overrideTarget": "An explicit target in my request takes priority.",
+    "materials": "Synthetic material for this exercise",
+    "myRequest": "My request",
+    "packetRequest": "List all unfinished questions and retries in scope at once. Keep the original wording, shared information and IDs. Put the worked solutions in a separate section at the end, in the same order.",
+    "paperRequest": "Give me all unfinished questions and retries in scope at once. Keep the original wording, shared facts and IDs. No answers, solutions or hints. Wait for my attempts, then check only the parts I submit.",
+    "packetRule": "Use Packet mode for this set unless my request says otherwise. The example checkpoint in the guide illustrates formatting only. Use my actual progress and preferences.",
+    "paperRule": "Use questions-only mode unless I explicitly change it. Do not include an answer key, even at the end.",
+    "progressRule": "Use this note only as context for the same course. Check it against the supplied material. My current request and explicit settings take priority. If the next step is missing, ask only for what you need.",
+    "resumeAuto": "Keep the explanation language recorded for this course if available. Otherwise use the language of my request.",
+    "practiceStart": "Two items left. Here’s the first one.",
+    "practicePaper": "Two items left. Send your attempts when you’re ready.",
+    "practiceKey": "Separate answer key",
+    "answer": "A2 · (3 × 10 + 7 × 20) ÷ 10 = 17.\nS1 · No. The chance per marble is ½ × ½ = ¼ in one jar and ½ × ⅛ = 1/16 in the other."
+  },
+  "languages": {
+    "en": "English",
+    "zh": "Simplified Chinese",
+    "es": "Spanish",
+    "ja": "Japanese",
+    "fr": "French",
+    "de": "German",
+    "ko": "Korean",
+    "pt": "Portuguese",
+    "zh-Hant": "Traditional Chinese",
+    "other": "Other…"
+  },
+  "tasks": {
+    "study-session": {
+      "label": "Study a lesson",
+      "help": "Learn a new idea from your slides or return to the part that was unclear.",
+      "ask": "Use section 2 to explain why we cannot simply average the two group means here. Keep the original terms. Skip the quiz and leave a short note for next time.",
+      "own": "Start with the first idea in my materials, or resume from my notes if I include them. Use an example and cite the section. Wait for me before moving on. Do not quiz me unless I ask.",
+      "follow": "Leave a checkpoint for a new chat with my place, independent work, questions to revisit and next step. Record my coaching language separately. Preserve the original wording of any pending exercise unless I requested a translation.",
+      "outcome": "§2 · Each observation gets one vote. Group A contributes 2 × 90 = 180 and B contributes 8 × 70 = 560. The combined mean is 740 ÷ 10 = 74. A simple average of the two means would give the smaller group just as much weight.\nNext time: start at §3. No quiz.",
+      "actions": {
+        "continue": {
+          "label": "Pick up the lesson",
+          "text": "Go back to where we paused before my side question. Cover the next complete idea in the same edition, then wait for me."
+        },
+        "later": {
+          "label": "Keep this for later",
+          "text": "Keep the point I just asked about on a list for the end of this chapter. Note the source and what needs checking. Leave the study sheet unchanged for now."
+        },
+        "checkpoint": {
+          "label": "Checkpoint for chat"
+        },
+        "save": {
+          "label": "Ask to save progress",
+          "text": "Save my place in the current course folder, using my existing progress note or study-progress.md. Record the next section, independent work, deferred questions and any standing language preference. Preserve my practice progress. If local saving is unavailable, give me a note to copy."
+        }
+      }
+    },
+    "lecture-translator": {
+      "label": "Translate slides",
+      "help": "Translate the slides and keep the instructor’s corrections, diagrams and terms.",
+      "ask": "Translate the slides as taught and correct the earlier draft. Match pages by content, keep the figure labels and flag unreadable annotations.",
+      "own": "Translate the supplied pages. Keep slide references, terms, formulas, figure labels and handwritten corrections. Mark where anything is illegible.",
+      "follow": "Recheck the titles, negations, corrections and figure labels against the source.",
+      "outcome": "POST p. 2 · The graph term means “degree of a vertex”. Keep “degree 0”. The obscured word needs checking against the taught slide.\nPOST p. 3 · Keep the constant term. The instructor wrote x_i^2 + 3."
+    },
+    "math-walkthrough": {
+      "label": "Check a derivation",
+      "help": "Find the first step that went wrong, using your own notation.",
+      "ask": "Find the first invalid step in my draft. Use the same numbers to compare my method with my partner’s and check one entry by hand.",
+      "own": "Find the first risky step in my work. Give me one concrete hint using my notation. Let me try again before showing the solution.",
+      "follow": "Check my revised step against the original assumptions. Explain only the first remaining issue.",
+      "outcome": "§2 · The first mismatch is wᵀX. Its inner dimensions are 3 and 2. Xw gives a column, while wᵀXᵀ gives the same values in a row. The first coordinate is (2 + 2 + 6) ÷ 3 = 10/3. Keep the fixed origin."
+    },
+    "lecture-coverage": {
+      "label": "Find gaps in notes",
+      "help": "Compare your notes with the slides to see what you missed.",
+      "ask": "Reconcile the page counts from this log. Separate gaps, unresolved coverage, deliberate skips and learner questions.",
+      "own": "Compare my handouts together against the source decks. List unaccounted pages separately from questions I still have.",
+      "follow": "Give me the first thing to verify and the precise source location I need next.",
+      "outcome": "11 pages · 8 mapped, 1 skipped, 1 missing and 1 to verify.\nLecture A p. 5 has no entry. Check the subscript on p. 8. Page 3 is in the notes but the weighting question is still open."
+    },
+    "exam-lookup": {
+      "label": "Make a study sheet",
+      "help": "Turn your notes into a quick reference with linked examples.",
+      "ask": "Turn my open question into one rule, a worked example and a matching index entry for home study. Give all three the same ID.",
+      "own": "Organize my notes into a quick reference and worked examples. Link each rule, example and index entry with the same ID.",
+      "follow": "Check that every index entry leads to the right rule and example without inventing page numbers.",
+      "outcome": "M1 · Rule: weight each group mean by its count when observations are equally likely.\nM1 · Example: (2 × 90 + 8 × 70) ÷ 10 = 74.\nM1 · Index: unequal group sizes, lecture §2.",
+      "actions": {
+        "locate": {
+          "label": "Locate past questions",
+          "text": "Check my earlier questions against the actual sheet. Where is each one covered? Distinguish a formula from the explanation I asked for. Only check, no edits."
+        },
+        "gaps": {
+          "label": "Review gaps only",
+          "text": "I have very little time. Compare the supplied material with my sheet and explain only the points I cannot look up or have flagged as confusing. Keep the original terms."
+        },
+        "index": {
+          "label": "Check the index"
+        }
+      }
+    },
+    "exam-simulator": {
+      "label": "Practice questions",
+      "help": "Use a question bank to practice at your pace or prepare a full set.",
+      "ask": "Count the unfinished and retry items in scope. Keep the original wording. Ask just the first question and wait for me.",
+      "own": "Use my practice bank and latest progress. Count remaining and retry items. Keep the original wording and wait after each question.",
+      "follow": "Pause here. Give me a checkpoint for a new chat with the remaining original questions, shared facts, order and coaching language. Separate unchecked, assisted and independent work. If the old sheet won't be available, add enough to identify completed items too. No answers.",
+      "outcome": "Two questions in scope",
+      "actions": {
+        "clarify": {
+          "label": "Clarify the question",
+          "text": "I’m stuck on the wording of this part. What am I being asked to find? Explain the key words and stop before giving a method or answer."
+        },
+        "step": {
+          "label": "Check one step",
+          "text": "Check only the step I just wrote. If it is wrong, give me one hint. Leave the rest for me."
+        },
+        "answers": {
+          "label": "Separate the answer key",
+          "text": "Give me the unfinished parts and retries only. Keep their original wording and shared givens. Put worked answers in a separate section using the same IDs."
+        },
+        "checkpoint": {
+          "label": "Checkpoint for chat"
+        },
+        "save": {
+          "label": "Ask to save progress",
+          "text": "Pause here. Save my practice progress in the current course folder, using my existing note or study-progress.md. Include the last checked part, the next original question ID, retries and any standing language preference. Preserve my lesson position and points for the study sheet. If you cannot write locally, give me a note to copy."
+        }
+      }
+    },
+    "group-project-review": {
+      "label": "Check team duties",
+      "help": "Find out what each person still needs to submit or confirm.",
+      "ask": "I am A. What do I still owe? Separate confirmed submissions, unverified versions and optional changes.",
+      "own": "Compare my responsibilities with the team brief and receipts. What is still mine to submit or verify?",
+      "follow": "Make a short private checklist with one owner per action. Leave out peer comments.",
+      "outcome": "A · Submit the review of C. Two receipts for B cover one person. Your reflection is already submitted.\nTeam · G8 confirms an upload. Compare the uploaded report with Tuesday’s draft before claiming it was that version."
+    },
+    "presentation-coach": {
+      "label": "Time a presentation",
+      "help": "Rehearse your part and decide what to trim to stay on time.",
+      "ask": "Can the selected clips fit the time limit? Keep the introduction and handoff. How much time remains for the other required parts?",
+      "own": "Review my speaking section against my time limit. Propose the smallest cut that preserves the main result, limitation and handoff.",
+      "follow": "What still needs a timed read or the actual recording before I can decide where to cut?",
+      "outcome": "10 + 30 + 7.5 = 47.5 seconds, already 2.5 seconds over. The limitation is missing. Keeping the opening and handoff leaves 27.5 seconds for both the result and the limitation."
+    },
+    "audit-submission": {
+      "label": "Review the final ZIP",
+      "help": "Check the files and report against the assignment requirements.",
+      "ask": "Review the supplied ZIP contents against the brief. Which paths and report claims need fixing? Cite the evidence.",
+      "own": "Review my final ZIP against the latest instructions. Start with submission blockers and cite paths. Leave the originals intact.",
+      "follow": "Give me a checklist for the rebuilt ZIP. Keep unverified claims separate from confirmed errors.",
+      "outcome": "Move docs/README.md to the ZIP root. The plan in rehearsal.json totals 47.5 seconds and omits 5.limit, so both claims in report.md need correction."
+    },
+    "paper-reproduce": {
+      "label": "Verify a result",
+      "help": "Compare a report with the code and saved results before deciding what to rerun.",
+      "ask": "Inspect Table 1 against the saved result and source. Trace the tiny example by hand. Do not execute code. What does the evidence establish?",
+      "own": "Inspect the reported result and the supplied implementation. Explain which claims I can verify without a rerun and what a clean rerun would require. Do not run code yet.",
+      "follow": "Which version, split and metric should a fresh result record so it can be compared fairly?",
+      "outcome": "saved.json records V1. For V2 the fitted threshold is 1. The input 2 is misclassified, so the hand check gives 4/5 = 80%. Table 1 reports 100%. No code was run."
+    }
+  }
+}
